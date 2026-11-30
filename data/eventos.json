@@ -1,16 +1,6 @@
 {
- "asOf": "2026-11-25",
+ "asOf": "2026-11-30",
  "events": [
-  {
-   "d": "2026-11-27",
-   "k": "ex",
-   "src": {
-    "title": "NextEra Energy · dividendo",
-    "url": "https://www.investor.nexteraenergy.com/news-and-events/news-releases/2026/10-22-2026-195230923"
-   },
-   "t": "NEE",
-   "txt": "Dividendo de 0,6232 $ por ação. Pago a 15/12."
-  },
   {
    "d": "2026-11-30",
    "k": "ex",

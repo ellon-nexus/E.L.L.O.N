@@ -1,5 +1,229 @@
 [
  {
+  "asOf": "2026-11-30T07:29:41Z",
+  "capa_foto": "stock exchange trading floor",
+  "capa_titulo": "Bolsas em festa, juros a subir",
+  "id": "2026-11-30",
+  "ideas": [
+   {
+    "market": "NYSE/TSX · Canadá",
+    "name": "Enbridge",
+    "risks": "Setor sensível a juros e a decisões regulatórias, e a mudança de CEO em janeiro traz incerteza.",
+    "sources": [
+     {
+      "title": "Enbridge (PR Newswire via Finviz), 06/11/2026",
+      "url": "https://finviz.com/news/418260/enbridge-reports-strong-third-quarter-results-places-over-3-billion-of-gas-transmission-projects-into-service-and-reaffirms-2026-financial-guidance"
+     }
+    ],
+    "tag": "Energia · Dividendos",
+    "thesis": "No 3.º trimestre, o EBITDA ajustado subiu para 4.434 milhões de dólares canadianos (4.267 há um ano) e a empresa manteve a previsão de 20,2 a 20,8 mil milhões para 2026, com uma carteira de projetos de cerca de 38 mil milhões. O CEO Greg Ebel reforma-se em janeiro e é substituído por Michele Harradence.",
+    "ticker": "ENB"
+   },
+   {
+    "market": "NYSE · Brasil",
+    "name": "Petrobras",
+    "risks": "É uma estatal exposta a decisões políticas e ao preço do petróleo, que oscilou entre 72 e 114 dólares este ano; fontes diferentes dão valores de lucro diferentes.",
+    "sources": [
+     {
+      "title": "Brazil Energy Insight, 11/11/2026",
+      "url": "https://brazilenergyinsight.com/2026/11/11/petrobras-reports-net-income-of-brl-39-8-billion-in-the-third-quarter-of-2026/"
+     }
+    ],
+    "tag": "Energia · América Latina",
+    "thesis": "A petrolífera brasileira lucrou 39,8 mil milhões de reais no 3.º trimestre (47,9 mil milhões sem itens extraordinários), elevou a previsão de produção para 3,3 a 3,4 milhões de barris por dia e aprovou 15,3 mil milhões em dividendos e juros sobre capital.",
+    "ticker": "PBR"
+   },
+   {
+    "market": "Tóquio · Japão",
+    "name": "Toyota Motor",
+    "risks": "Depois de uma subida de 17% num só dia, parte das boas notícias pode já estar no preço, e o setor automóvel é cíclico.",
+    "sources": [
+     {
+      "title": "Business Day (Reuters), 05/11/2026",
+      "url": "https://www.businessday.co.za/world/international-companies/2026-11-05-toyota-unveils-89-billion-plan-as-profits-soar/"
+     }
+    ],
+    "tag": "Automóvel · Ásia",
+    "thesis": "A Toyota anunciou um plano de retorno aos acionistas de 14 biliões de ienes (89 mil milhões de dólares) até março de 2031, o dobro do período anterior, e subiu a previsão de lucro operacional para 3,9 biliões de ienes. As ações subiram 17% num dia, o maior ganho em quase 40 anos.",
+    "ticker": "7203"
+   },
+   {
+    "market": "Copenhaga · Dinamarca",
+    "name": "Novo Nordisk",
+    "risks": "O lucro líquido recuou 16% por imparidades e a previsão de vendas continua entre -2% e +2%.",
+    "sources": [
+     {
+      "title": "StockAnalysis, 04/11/2026",
+      "url": "https://stockanalysis.com/news/novo-nordisk-q3-2026-profit-beats-raises-outlook/"
+     }
+    ],
+    "tag": "Saúde · Europa",
+    "thesis": "O lucro operacional ajustado do 3.º trimestre subiu 27% para 31,7 mil milhões de coroas e a empresa elevou as previsões para 2026, com fluxo de caixa livre esperado entre 60 e 70 mil milhões (antes 45 a 55).",
+    "ticker": "NOVO B"
+   },
+   {
+    "market": "Euronext Lisboa · Portugal",
+    "name": "EDP",
+    "risks": "O compromisso é uma intenção da empresa e depende dos preços da energia, da regulação e dos juros; a fonte tem data de fevereiro.",
+    "sources": [
+     {
+      "title": "ECO, 25/02/2026",
+      "url": "https://eco.sapo.pt/2026/02/25/edp-propoe-subir-dividendo-de-2026-em-meio-centimo-para-os-205-centimos/"
+     }
+    ],
+    "tag": "Utilities · Portugal",
+    "thesis": "A elétrica propôs um dividendo de 0,205 € por ação relativo a 2025 e comprometeu-se com um mínimo de 21 cêntimos até 2028, com payout entre 60% e 70% dos lucros.",
+    "ticker": "EDP"
+   },
+   {
+    "market": "Cripto",
+    "name": "Ether (Ethereum)",
+    "risks": "Cripto é muito volátil, pode perder-se grande parte do valor e não paga dividendos.",
+    "sources": [
+     {
+      "title": "The Block, 07/11/2026",
+      "url": "https://theblock.co/news/markets/2026-11-07-bitcoin-etfs-flip-negative-for-2026-after-1-28-billion-outflow-week-worst-since-june-435984"
+     }
+    ],
+    "tag": "Cripto",
+    "thesis": "A 7 de novembro, os fundos americanos de ether registaram a sexta semana seguida de saídas (365 milhões de dólares só nessa semana), com o ether perto de 2.244 dólares, o que mostra o fraco apetite institucional.",
+    "ticker": "ETH"
+   }
+  ],
+  "legenda": "As bolsas fecharam a melhor semana desde abril de 2025, e a Ásia continua a subir: Kospi +3,6% e Nikkei +1,3%. Mas dezembro traz decisões que mexem com o bolso: a Fed deve subir juros a 9 e o BCE decide a 17, com a inflação na zona euro nos 4,0%. O petróleo ronda os 91 dólares e a OPEP+ deixou 2027 em aberto. Segue a Conjuntura Diária para perceberes o que isto muda na tua vida.\n\n#conjunturadiaria #economia #bolsa #mercados #juros #inflação #petróleo #euribor #investimentos #stockmarket",
+  "next": "amanhã de manhã",
+  "slides": [
+   {
+    "foto": "New York stock exchange facade",
+    "tag": "Wall Street",
+    "texto": "O S&P 500 subiu 1,6% na sexta e 5,6% na semana, para 7.297 pontos. Ainda está 6,7% abaixo do recorde de outubro.",
+    "tipo": "noticia",
+    "titulo": "Melhor semana desde abril de 2025"
+   },
+   {
+    "foto": "Tokyo skyline at dusk",
+    "tag": "Ásia",
+    "texto": "As bolsas asiáticas recuperaram depois das quedas da IA: Kospi nos 5.094 pontos, Nikkei nos 59.465 e Taiwan a ganhar 2,4%.",
+    "tipo": "noticia",
+    "titulo": "Kospi sobe 3,6% e Nikkei 1,3%"
+   },
+   {
+    "foto": "Federal Reserve building",
+    "tag": "Juros EUA",
+    "texto": "Os mercados dão 94,5% de probabilidade a uma subida de 0,25 pontos. Crédito mais caro nos EUA pode chegar a todo o mundo.",
+    "tipo": "noticia",
+    "titulo": "Fed deve subir juros a 9 de dezembro"
+   },
+   {
+    "foto": "Frankfurt skyline",
+    "tag": "Inflação",
+    "texto": "É o valor mais alto desde 2023, empurrado pela energia (+20,8%). O BCE decide a 17 de dezembro e pode subir juros: prestações da casa em risco.",
+    "tipo": "noticia",
+    "titulo": "Zona euro: inflação a 4,0%"
+   },
+   {
+    "foto": "oil refinery at sunset",
+    "tag": "Petróleo",
+    "texto": "O Brent subiu 0,7% para 91,48 dólares. Com a guerra EUA-Irão no 10.º mês, combustíveis e transportes continuam imprevisíveis.",
+    "tipo": "noticia",
+    "titulo": "OPEP+ sem metas para 2027"
+   }
+  ],
+  "sources": [
+   {
+    "title": "AP via News4JAX, 30/11/2026",
+    "url": "https://www.news4jax.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street/"
+   },
+   {
+    "title": "Univest (semana nos mercados dos EUA), 30/11/2026",
+    "url": "https://univest.in/blogs/us-markets-week-ahead-30-november-4-december-2026-ism-adp-jobs-report-fed-8-9-december-hike-odds-ist-timings-india-impact"
+   },
+   {
+    "title": "Live Trading News, 30/11/2026",
+    "url": "https://www.livetradingnews.com/the-week-ahead-on-wall-street-30-november-2026-the-bounce-is-under-way"
+   },
+   {
+    "title": "StockAnalysis (Eurostat), 04/11/2026",
+    "url": "https://stockanalysis.com/news/eurozone-inflation-rises-october-2026/"
+   },
+   {
+    "title": "YourStory, outubro de 2026",
+    "url": "https://yourstory.com/2026/10/rbi-hikes-interest-rate-for-the-first-time-in-nearly-four-years-signals-more-to-come"
+   },
+   {
+    "title": "World Oil, 01/11/2026",
+    "url": "https://worldoil.com/news/2026/11/1/opec-subgroup-keeps-oil-production-quotas-unchanged-for-december/"
+   },
+   {
+    "title": "Al Jazeera (Reuters), 19/11/2026",
+    "url": "https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo"
+   },
+   {
+    "title": "The Block, 07/11/2026",
+    "url": "https://theblock.co/news/markets/2026-11-07-bitcoin-etfs-flip-negative-for-2026-after-1-28-billion-outflow-week-worst-since-june-435984"
+   },
+   {
+    "title": "Enbridge (PR Newswire via Finviz), 06/11/2026",
+    "url": "https://finviz.com/news/418260/enbridge-reports-strong-third-quarter-results-places-over-3-billion-of-gas-transmission-projects-into-service-and-reaffirms-2026-financial-guidance"
+   },
+   {
+    "title": "Brazil Energy Insight, 11/11/2026",
+    "url": "https://brazilenergyinsight.com/2026/11/11/petrobras-reports-net-income-of-brl-39-8-billion-in-the-third-quarter-of-2026/"
+   },
+   {
+    "title": "Business Day (Reuters), 05/11/2026",
+    "url": "https://www.businessday.co.za/world/international-companies/2026-11-05-toyota-unveils-89-billion-plan-as-profits-soar/"
+   },
+   {
+    "title": "StockAnalysis, 04/11/2026",
+    "url": "https://stockanalysis.com/news/novo-nordisk-q3-2026-profit-beats-raises-outlook/"
+   },
+   {
+    "title": "ECO, 25/02/2026",
+    "url": "https://eco.sapo.pt/2026/02/25/edp-propoe-subir-dividendo-de-2026-em-meio-centimo-para-os-205-centimos/"
+   },
+   {
+    "title": "StockAnalysis, 13/11/2026",
+    "url": "https://stockanalysis.com/news/spacex-tesla-merger-talks-december-texas-scrutiny/"
+   },
+   {
+    "title": "StockAnalysis, 18/11/2026",
+    "url": "https://stockanalysis.com/news/huang-agrees-to-testify-senate-banking/"
+   },
+   {
+    "title": "Trading-Treff (Realty Income), 08/11/2026",
+    "url": "https://trading-treff.de/trading/realty-income-aktie-rbc-schraubt-das-kursziel-auf-61-dollar"
+   }
+  ],
+  "summary": "Dezembro entra com a bolsa em modo de festa: depois de um salto de 5,6% do S&P 500, a melhor semana desde abril de 2025, a Ásia abriu dezembro a subir, com a Coreia do Sul a ganhar 3,6%. Mas a festa tem um relógio a contar: a Reserva Federal americana reúne-se a 8 e 9 de dezembro e os mercados dão quase como certa uma subida de juros, e na zona euro a inflação está nos 4,0% e o BCE decide a 17. Para quem tem crédito à habitação com taxa variável, é o aviso de que a prestação pode voltar a pesar. O petróleo ronda os 91 dólares, a OPEP+ saiu de uma reunião sem dizer quanto vai produzir em 2027 e a guerra entre os EUA e o Irão entra no décimo mês, o que mantém a gasolina e a eletricidade sob pressão.",
+  "themes": [
+   {
+    "t": "Dinheiro mais caro dos dois lados do Atlântico",
+    "txt": "Nos EUA, a inflação de preços de consumo pessoal (PCE) sem energia nem alimentos chegou aos 3,3% em outubro e os futuros apontam para uma subida de 0,25 pontos na Fed a 9 de dezembro, para 4%-4,25%. Na zona euro, a inflação foi de 4,0% em outubro, a mais alta desde 2023, e o presidente do Bundesbank, Joachim Nagel, disse que uma subida em dezembro é «muito provavelmente necessária». Para as famílias portuguesas, juros mais altos significam prestações da casa e crédito pessoal mais caros, mas também melhores remunerações em depósitos e certificados."
+   },
+   {
+    "t": "A Ásia volta a subir depois do susto",
+    "txt": "Depois de semanas de quedas ligadas às dúvidas sobre a rentabilidade da inteligência artificial, as bolsas asiáticas ganharam fôlego: o Kospi sul-coreano subiu 3,6% para 5.094 pontos, o Nikkei japonês 1,3% para 59.465 e a bolsa de Taiwan 2,4%. A China ficou quase parada, com o Hang Seng a +0,1% e Xangai a +0,2%. É um alívio para os exportadores de chips e eletrónica, mas a volatilidade continua alta."
+   },
+   {
+    "t": "Petróleo: a OPEP+ deixa 2027 em aberto",
+    "txt": "O Brent subiu 0,7% para 91,48 dólares depois de a OPEP+ terminar a reunião ministerial sem divulgar metas de produção para 2027. Desde fevereiro, o barril já oscilou entre 72 e 114 dólares, e perto do fim de outubro os futuros chegaram aos 118 em Londres, com o Estreito de Ormuz condicionado pela guerra com o Irão. Para o consumidor, a incerteza traduz-se em preços de combustíveis e de transporte que podem mudar de semana para semana."
+   },
+   {
+    "t": "Índia aperta o crédito para travar a inflação",
+    "txt": "O banco central indiano subiu os juros em outubro, para 5,50%, pela primeira vez em quase quatro anos, e disse que cortes não estão no horizonte. A inflação passou a meta de 4% e o crude que a Índia compra custou em média 116 dólares em setembro, contra 82 em julho. Está prevista nova decisão a 4 de dezembro, com a rupia perto de 93 por dólar, o que encarece importações e combustíveis para centenas de milhões de pessoas."
+   },
+   {
+    "t": "A maior estreia da história em bolsa",
+    "txt": "A Anthropic estreou-se a 19 de novembro no Nasdaq, com preço de IPO de 83 dólares e uma operação de cerca de 81 mil milhões, a maior de sempre. Abriu a 111,50 dólares, mas na sexta-feira subiu 11% para 91,88, bem abaixo do máximo de 115 do primeiro dia. Serve de termómetro ao apetite por empresas de inteligência artificial, que também explica boa parte das oscilações das bolsas em novembro."
+   },
+   {
+    "t": "Criptomoedas: novembro de saídas",
+    "txt": "O bitcoin fechou a sexta-feira nos 59.866 dólares, mais de metade abaixo do recorde de 124.752, e os fundos americanos de bitcoin tiveram, segundo a Live Trading News, saídas líquidas recorde de 5,8 mil milhões de dólares em novembro. Já a 7 de novembro os fundos de ether somavam a sexta semana seguida de saídas. É um mercado muito volátil e que, ao contrário de ações como as que pagam dividendos, não gera rendimento."
+   }
+  ]
+ },
+ {
   "asOf": "2026-11-25T07:20:00Z",
   "capa_foto": "stock exchange trading floor",
   "capa_titulo": "A bolsa vira e a Ásia cai 6%",
