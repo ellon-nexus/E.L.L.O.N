@@ -1,5 +1,207 @@
 [
  {
+  "asOf": "2026-12-01T09:08:32Z",
+  "capa_foto": "city skyline at dawn",
+  "capa_titulo": "Inflação do euro e bolsas a recuperar",
+  "id": "2026-12-01",
+  "ideas": [
+   {
+    "market": "Seul · Coreia do Sul",
+    "name": "SK Hynix",
+    "risks": "Os chips de memória são muito cíclicos, dependem do investimento em IA e o mercado coreano oscila com força.",
+    "sources": [
+     {
+      "title": "AP via News4JAX, 01/12/2026",
+      "url": "https://www.news4jax.com/business/2026/12/01/asian-shares-trade-mixed-after-technology-stocks-led-gains-on-wall-street/"
+     }
+    ],
+    "tag": "Semicondutores · Ásia",
+    "thesis": "A Coreia do Sul exportou um recorde de 121,64 mil milhões de dólares em novembro, mais do dobro do ano anterior, e a SK Hynix subiu 1,9% numa sessão em que o Kospi ganhou 1,2%.",
+    "ticker": "000660"
+   },
+   {
+    "market": "Tóquio · Japão",
+    "name": "SoftBank Group",
+    "risks": "É muito exposta a avaliações de empresas de IA e uma só sessão de subida não diz nada sobre os resultados.",
+    "sources": [
+     {
+      "title": "AP via News4JAX, 01/12/2026",
+      "url": "https://www.news4jax.com/business/2026/12/01/asian-shares-trade-mixed-after-technology-stocks-led-gains-on-wall-street/"
+     }
+    ],
+    "tag": "Tecnologia · Ásia",
+    "thesis": "A SoftBank subiu 4,7% numa sessão em que o Nikkei avançou 0,5% para 60.356 pontos, o que mostra o apetite do mercado japonês por empresas ligadas à IA.",
+    "ticker": "9984"
+   },
+   {
+    "market": "Nasdaq · EUA",
+    "name": "Seagate Technology",
+    "risks": "Já subiu muito num só dia, o negócio é cíclico e depende da procura de centros de dados.",
+    "sources": [
+     {
+      "title": "Eurasia Business News, 30/11/2026",
+      "url": "https://eurasiabusinessnews.com/2026/11/30/stock-market-today-november-30-2026-tech-stocks-keep-regaining-ground/"
+     }
+    ],
+    "tag": "Armazenamento · Tecnologia",
+    "thesis": "A fabricante de discos subiu entre 8,9% e 10,5% na sessão de segunda-feira, em linha com a Western Digital (+9% a +10%), num dia em que a tecnologia puxou Wall Street.",
+    "ticker": "STX"
+   },
+   {
+    "market": "Nasdaq · EUA",
+    "name": "Palo Alto Networks",
+    "risks": "A leitura é só de um dia, a avaliação costuma ser exigente e falta ver os próximos resultados.",
+    "sources": [
+     {
+      "title": "Eurasia Business News, 30/11/2026",
+      "url": "https://eurasiabusinessnews.com/2026/11/30/stock-market-today-november-30-2026-tech-stocks-keep-regaining-ground/"
+     }
+    ],
+    "tag": "Cibersegurança",
+    "thesis": "Subiu entre 7% e 10,9% na segunda-feira, um dos maiores ganhos do dia no S&P 500; o setor tende a beneficiar da procura por segurança com a expansão da IA.",
+    "ticker": "PANW"
+   },
+   {
+    "market": "Cripto",
+    "name": "Bitcoin",
+    "risks": "Cripto é muito volátil, pode perder-se grande parte do valor e não tem dividendos.",
+    "sources": [
+     {
+      "title": "Eurasia Business News, 30/11/2026",
+      "url": "https://eurasiabusinessnews.com/2026/11/30/stock-market-today-november-30-2026-tech-stocks-keep-regaining-ground/"
+     },
+     {
+      "title": "RootData (CoinDesk), 16/11/2026",
+      "url": "https://www.rootdata.com/news/831632"
+     }
+    ],
+    "tag": "Cripto",
+    "thesis": "O Bitcoin ronda os 58 a 60 mil dólares, com a oitava semana seguida de quedas e mais de 23% perdidos em novembro, segundo a CoinDesk; a 14/11 chegou a cair abaixo dos 62 mil.",
+    "ticker": "BTC"
+   }
+  ],
+  "legenda": "Dezembro começa com a tecnologia a puxar Wall Street e a Coreia do Sul com exportações recorde. Mas hoje sai a inflação da zona euro, e o BCE decide os juros a 17 de dezembro: a prestação da casa está em jogo. Entretanto, o petróleo ronda os 90 dólares e o Iraque admite sair da OPEP. Segue a Conjuntura Diária para perceberes o que isto muda na tua vida.\n\n#conjunturadiaria #economia #bolsa #mercados #inflação #juros #petróleo #bitcoin #investimentos #stockmarket",
+  "next": "amanhã de manhã",
+  "slides": [
+   {
+    "foto": "New York stock exchange facade",
+    "tag": "Wall Street",
+    "texto": "O Nasdaq subiu 1,4% e o S&P 500 0,6% na segunda-feira, a primeira série de dois ganhos em três semanas. O S&P continua cerca de 6% abaixo do recorde.",
+    "tipo": "noticia",
+    "titulo": "Tecnologia puxa a bolsa para cima"
+   },
+   {
+    "foto": "container port at night",
+    "tag": "Coreia",
+    "texto": "Em novembro exportou 121,64 mil milhões de dólares, mais do dobro do ano anterior, com a procura de chips para IA. O Kospi subiu 1,2%.",
+    "tipo": "noticia",
+    "titulo": "Exportações recorde na Coreia do Sul"
+   },
+   {
+    "foto": "Frankfurt skyline",
+    "tag": "Inflação",
+    "texto": "Espera-se cerca de 3,7% em novembro, depois de 4,0% em outubro. O BCE decide os juros a 17 de dezembro, o que conta para a prestação da casa.",
+    "tipo": "noticia",
+    "titulo": "Inflação do euro: número sai hoje"
+   },
+   {
+    "foto": "oil refinery at sunset",
+    "tag": "Petróleo",
+    "texto": "O Iraque quer subir a quota de 4,9 para 5,9 milhões de barris por dia. O Brent ronda os 90 dólares e caminha para a primeira queda mensal desde junho.",
+    "tipo": "noticia",
+    "titulo": "Iraque admite sair da OPEP"
+   },
+   {
+    "foto": "digital coins on dark background",
+    "tag": "Cripto",
+    "texto": "Ronda os 59 mil dólares e acumula a oitava semana seguida de quedas, segundo a CoinDesk. Os juros mais altos tiram brilho a ativos sem rendimento.",
+    "tipo": "noticia",
+    "titulo": "Bitcoin perde 23% em novembro"
+   }
+  ],
+  "sources": [
+   {
+    "title": "AP via News4JAX, 01/12/2026",
+    "url": "https://www.news4jax.com/business/2026/12/01/asian-shares-trade-mixed-after-technology-stocks-led-gains-on-wall-street/"
+   },
+   {
+    "title": "ATFX, 01/12/2026",
+    "url": "https://www.atfxcapital.com/en/analysis/market-news/20261201-daily-market-highlight"
+   },
+   {
+    "title": "FinScans (ActionForex), 01/12/2026",
+    "url": "https://finscans.com/news/2026/12/01/euro-area-inflation-tracks-at-37-as-iraq-opec-exit-risks"
+   },
+   {
+    "title": "Eurasia Business News, 30/11/2026",
+    "url": "https://eurasiabusinessnews.com/2026/11/30/stock-market-today-november-30-2026-tech-stocks-keep-regaining-ground/"
+   },
+   {
+    "title": "European Business Magazine, 04/11/2026",
+    "url": "https://europeanbusinessmagazine.com/eurozone-inflation-hits-4/"
+   },
+   {
+    "title": "Direção-Geral do Tesouro (França), Portugal, 04/11/2026",
+    "url": "https://www.tresor.economie.gouv.fr/Articles/2026/11/04/breves-economiques-et-financieres-du-portugal-n-113"
+   },
+   {
+    "title": "Gabinete Nacional de Estatística da China, PMI de outubro, 01/11/2026",
+    "url": "https://www.stats.gov.cn/english/PressRelease/./202611/t20261103_1965735.html"
+   },
+   {
+    "title": "InvestingLive, OPEP+, novembro de 2026",
+    "url": "https://investinglive.com/commodities/opec-holds-december-targets-steady-for-third-month-as-hormuz-disruption-persists/"
+   },
+   {
+    "title": "RootData (CoinDesk), 16/11/2026",
+    "url": "https://www.rootdata.com/news/831632"
+   },
+   {
+    "title": "Axios, 17/11/2026",
+    "url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates"
+   },
+   {
+    "title": "Electrek (Bloomberg), 12/11/2026",
+    "url": "https://electrek.co/2026/11/12/spacex-tesla-merger-announcement-december-report/"
+   },
+   {
+    "title": "Trading-Treff, 08/11/2026",
+    "url": "https://trading-treff.de/trading/realty-income-aktie-rbc-schraubt-das-kursziel-auf-61-dollar"
+   }
+  ],
+  "summary": "Hoje o dia tem um número à espera: a inflação da zona euro de novembro, que sai esta manhã e deve rondar os 3,7%, depois dos 4,0% de outubro. É o valor que ajuda a decidir se o BCE sobe os juros a 17 de dezembro, o que mexe com a prestação da casa de quem tem taxa variável. Ontem, a tecnologia puxou Wall Street para cima: o Nasdaq ganhou 1,4% e o S&P 500 0,6%, mas o índice ainda está cerca de 6% abaixo do recorde e novembro foi o mês mais agitado em anos. Na Ásia, a Coreia do Sul bateu um recorde de exportações com a procura de chips, enquanto a China mostra uma indústria a perder força. E o petróleo, perto dos 90 dólares, ganhou um novo motivo de incerteza: o Iraque admite sair da OPEP.",
+  "themes": [
+   {
+    "t": "Inflação no euro: o número de hoje",
+    "txt": "A estimativa rápida da inflação de novembro sai esta manhã e o mercado espera cerca de 3,7%, abaixo dos 4,0% de outubro, quando a energia custava mais 20,8% do que um ano antes. Na Alemanha, a inflação de novembro ficou nos 2,7%. No início do mês, os mercados davam cerca de 84% de probabilidade a uma subida dos juros do BCE a 16 e 17 de dezembro. Um número mais baixo alivia a pressão, mas para quem paga a casa a taxa variável a Euribor continua a ser a que conta."
+   },
+   {
+    "t": "Portugal: preços sobem, casas também",
+    "txt": "Os dados de início de novembro mostram uma economia a crescer 2,4% no 3.º trimestre, com o desemprego em 5,6% em setembro, mas com a inflação a acelerar para 3,8% em outubro. O Banco de Portugal sobe a previsão de crescimento de 2026 para 2,3% e mantém a de inflação em 3,1%. Na habitação, os preços subiram 18,4% no 2.º trimestre, enquanto as vendas de casas caíram 9% entre janeiro e setembro: está tudo mais caro e há menos gente a conseguir comprar."
+   },
+   {
+    "t": "Coreia e Japão: os chips pagam a festa",
+    "txt": "A Coreia do Sul exportou um recorde de 121,64 mil milhões de dólares em novembro, mais do dobro do ano anterior, graças à procura de chips para inteligência artificial. O Kospi subiu 1,2% para 5.284 pontos e o Nikkei 0,5% para 60.356, com a SoftBank a ganhar 4,7%. O iene continua fraco, a cerca de 160 por dólar, o que encarece as importações japonesas, como a energia."
+   },
+   {
+    "t": "China: a fábrica do mundo abranda",
+    "txt": "O índice oficial da indústria chinesa caiu para 49,3 pontos em outubro (50,1 em setembro); abaixo de 50 significa contração. As novas encomendas também ficaram abaixo dos 50 e o emprego nas fábricas recuou. As bolsas de Hong Kong e Xangai caíram 0,7% e 0,6% ontem. Para quem compra eletrónica ou roupa, uma China mais fraca pode significar menos pressão nos preços, mas também menos procura por matérias-primas."
+   },
+   {
+    "t": "IA em bolsa: um atraso que vale 16%",
+    "txt": "A Anthropic subiu 15,9% em bolsa depois de o seu presidente, Dario Amodei, dizer que vai atrasar em pelo menos seis semanas o treino do próximo modelo; o mercado leu a pausa como sinal de menos gastos. A ação ainda estava abaixo do preço da oferta inicial, de 83 dólares, na semana anterior. Hoje, o patrão da Nvidia, Jensen Huang, responde no Congresso americano a perguntas sobre alegados desvios de chips para a China."
+   },
+   {
+    "t": "Petróleo: a OPEP pode perder mais um sócio",
+    "txt": "O Brent ronda os 90 dólares e caminha para a primeira queda mensal desde junho. Mas o Iraque admite suspender ou abandonar a OPEP, depois de um desentendimento com a Arábia Saudita, e quer subir a quota de 4,9 para 5,9 milhões de barris por dia. O grupo alargado já manteve as metas três meses seguidos. Se o cartel se desunir, o petróleo pode ficar mais barato, e os combustíveis também, mas a guerra no Médio Oriente mantém tudo imprevisível."
+   },
+   {
+    "t": "Ouro e cripto em baixa",
+    "txt": "O ouro, perto de 3.630 dólares por onça, caminha para o terceiro mês seguido de descidas, com o dólar e os juros americanos mais altos (a obrigação a 10 anos ronda os 4,95%). O Bitcoin ronda os 59 mil dólares, com a oitava semana seguida de quedas e mais de 23% perdidos em novembro, e o Ether anda perto dos 1.660 dólares. Quando os juros sobem, os ativos que não pagam rendimento perdem atrativo."
+   }
+  ]
+ },
+ {
   "asOf": "2026-11-30T07:29:41Z",
   "capa_foto": "stock exchange trading floor",
   "capa_titulo": "Bolsas em festa, juros a subir",
