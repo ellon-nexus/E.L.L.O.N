@@ -1,5 +1,184 @@
 [
  {
+  "asOf": "2026-12-02T07:27:37Z",
+  "capa_foto": "vintage stock exchange trading floor",
+  "capa_titulo": "Morreu Buffett e a inflação do euro abranda",
+  "id": "2026-12-02",
+  "ideas": [
+   {
+    "market": "Tóquio · Japão",
+    "name": "Tokyo Electron",
+    "risks": "É um setor muito cíclico, dependente dos investimentos dos fabricantes de chips, e uma só sessão não diz nada sobre os resultados.",
+    "sources": [
+     {
+      "title": "AP via WSLS, 02/12/2026",
+      "url": "https://www.wsls.com/business/2026/12/02/asian-stocks-mostly-rise-after-a-tech-led-rebound-on-wall-street/"
+     }
+    ],
+    "tag": "Equipamento de chips · Ásia",
+    "thesis": "Subiu 5,9% numa sessão em que o Nikkei ganhou 1,8%, e a Advantest, também do setor, subiu 5,7%, o que mostra o apetite do mercado japonês por quem fornece máquinas à indústria de chips.",
+    "ticker": "8035"
+   },
+   {
+    "market": "NYSE · EUA",
+    "name": "Dell Technologies",
+    "risks": "Já tem oscilado muito, as margens do hardware são apertadas e o entusiasmo com a IA pode inverter-se depressa.",
+    "sources": [
+     {
+      "title": "The Motley Fool, 01/12/2026",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+     }
+    ],
+    "tag": "Servidores · IA",
+    "thesis": "Subiu cerca de 7,5% na terça-feira com a procura de servidores e equipamento para centros de dados, num dia em que o Nasdaq avançou 1,3%.",
+    "ticker": "DELL"
+   },
+   {
+    "market": "NYSE · EUA",
+    "name": "Bloom Energy",
+    "risks": "Um salto destes numa sessão pode desfazer-se, a notícia é por confirmar e a empresa é muito volátil.",
+    "sources": [
+     {
+      "title": "The Motley Fool, 01/12/2026",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+     }
+    ],
+    "tag": "Energia · Centros de dados",
+    "thesis": "Disparou 18,09% depois de reportagens a ligarem a um projeto de centro de dados da SpaceX, o que mostra a procura de energia própria por quem constrói infraestruturas de IA.",
+    "ticker": "BE"
+   },
+   {
+    "market": "NYSE · EUA",
+    "name": "Berkshire Hathaway (classe B)",
+    "risks": "A reação inicial pode ser exagerada ou mudar de sentido, e a dimensão da empresa limita o crescimento.",
+    "sources": [
+     {
+      "title": "AP via WSLS, 02/12/2026",
+      "url": "https://www.wsls.com/business/2026/12/02/asian-stocks-mostly-rise-after-a-tech-led-rebound-on-wall-street/"
+     },
+     {
+      "title": "CTV News (Reuters), 01/12/2026",
+      "url": "https://www.ctvnews.ca/business/article/warren-buffett-dead-at-96-berkshire-hathaway-says/"
+     }
+    ],
+    "tag": "Holding · Longo prazo",
+    "thesis": "A Berkshire anunciou a morte de Warren Buffett aos 96 anos e a ação B recuou 1,1% fora de horas; vale a pena estudar como a empresa gere a sucessão e o seu enorme conjunto de participações.",
+    "ticker": "BRK.B"
+   },
+   {
+    "market": "Cripto",
+    "name": "Bitcoin",
+    "risks": "Cripto é muito volátil, pode perder-se grande parte do valor e não tem dividendos.",
+    "sources": [
+     {
+      "title": "Trading Economics, novembro de 2026",
+      "url": "https://tradingeconomics.com/btcusd:cur/news/510124"
+     }
+    ],
+    "tag": "Cripto",
+    "thesis": "Segundo a Trading Economics, o Bitcoin andou perto dos 60 mil dólares em novembro, mais de 50% abaixo do pico acima de 126 mil dólares de outubro de 2025, e a subida dos juros pesa nos ativos sem rendimento.",
+    "ticker": "BTC"
+   }
+  ],
+  "legenda": "Morreu Warren Buffett, aos 96 anos, e o mundo dos investimentos fica mais pobre de histórias. Entretanto, a inflação da zona euro abrandou para 3,7%, mas o BCE deve voltar a subir os juros a 17 de dezembro, o que pesa nas prestações da casa. Wall Street recuperou com a tecnologia e a Ásia seguiu os chips. Segue a Conjuntura Diária para perceberes o que isto muda na tua vida.\n\n#conjunturadiaria #economia #bolsa #mercados #inflação #juros #BCE #warrenbuffett #investimentos #stockmarket",
+  "next": "amanhã de manhã",
+  "slides": [
+   {
+    "foto": "old stock exchange building",
+    "tag": "Última hora",
+    "texto": "A Berkshire Hathaway anunciou a morte do investidor depois do fecho de Wall Street. As ações classe B caíram 1,1% fora de horas.",
+    "tipo": "ultima_hora",
+    "titulo": "Morreu Warren Buffett, aos 96 anos"
+   },
+   {
+    "foto": "Frankfurt skyline at dusk",
+    "tag": "Inflação",
+    "texto": "Caiu de 4,0% em outubro, abaixo dos 3,9% previstos. Mas o mercado dá como quase certa nova subida dos juros do BCE a 17 de dezembro: a prestação da casa continua em risco.",
+    "tipo": "noticia",
+    "titulo": "Inflação do euro abranda para 3,7%"
+   },
+   {
+    "foto": "New York skyline",
+    "tag": "Wall Street",
+    "texto": "O S&P 500 subiu 0,8% e o Nasdaq 1,3%. Mas o juro a 10 anos nos EUA subiu para 5,06%, o que encarece as hipotecas.",
+    "tipo": "noticia",
+    "titulo": "Tecnologia empurra bolsa, juros longos assustam"
+   },
+   {
+    "foto": "Tokyo skyline at night",
+    "tag": "Ásia",
+    "texto": "O Nikkei ganhou 1,8% e o Kospi 2,2%, com a SK Hynix a subir 5,1%. Hong Kong foi na direção contrária: -1,2%.",
+    "tipo": "noticia",
+    "titulo": "Chips animam Tóquio e Seul"
+   }
+  ],
+  "sources": [
+   {
+    "title": "RTÉ (Reuters), 01/12/2026",
+    "url": "https://www.rte.ie/news/business/2026/1201/1601278-euro-zone-flash-inflation-november-reading/"
+   },
+   {
+    "title": "OnInvest, 01/12/2026",
+    "url": "https://en.oninvest.com/article/eurozone-inflation-eases-off-three-year-high-as-december-ecb-hike-is-fully-priced-in"
+   },
+   {
+    "title": "AP via WSLS, 02/12/2026",
+    "url": "https://www.wsls.com/business/2026/12/02/asian-stocks-mostly-rise-after-a-tech-led-rebound-on-wall-street/"
+   },
+   {
+    "title": "AP via KIRO 7, 02/12/2026",
+    "url": "https://www.kiro7.com/news/business/asian-stocks-mostly/NMKGP4ADC4ZRZLPWLBHJ3QAUJM/"
+   },
+   {
+    "title": "The Motley Fool, 01/12/2026",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+   },
+   {
+    "title": "CTV News (Reuters), 01/12/2026",
+    "url": "https://www.ctvnews.ca/business/article/warren-buffett-dead-at-96-berkshire-hathaway-says/"
+   },
+   {
+    "title": "Al Jazeera, 13/11/2026",
+    "url": "https://aljazeera.com/news/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate"
+   },
+   {
+    "title": "Let's Data Science, 17/11/2026",
+    "url": "https://letsdatascience.com/news/ousted-nvidia-ceo-jensen-huang-agrees-to-testify-dec-1-a09df9c6"
+   },
+   {
+    "title": "Trading Economics, novembro de 2026",
+    "url": "https://tradingeconomics.com/btcusd:cur/news/510124"
+   }
+  ],
+  "summary": "Morreu Warren Buffett, aos 96 anos, o investidor que durante seis décadas mostrou a milhões de pessoas que a paciência rende mais do que a pressa. A notícia chegou depois do fecho de Wall Street, que ontem teve o melhor dia em semanas com a tecnologia a puxar. Do outro lado do Atlântico, a inflação da zona euro abrandou para 3,7%, mas isso não livra ninguém de nova subida dos juros em dezembro. Para quem tem casa com taxa variável, é aí que a conta pesa. E na Ásia os chips voltaram a ser os heróis do dia, enquanto Hong Kong ficou para trás.",
+  "themes": [
+   {
+    "t": "Inflação abranda, juros continuam a subir",
+    "txt": "A inflação da zona euro caiu para 3,7% em novembro (4,0% em outubro), abaixo dos 3,9% que os analistas esperavam, sobretudo porque a energia deixou de encarecer tão depressa. Mesmo assim, o mercado dá quase como certa (cerca de 96%) uma nova subida dos juros do BCE a 17 de dezembro, depois das de junho e setembro, que levaram a taxa de 2,0% para 2,5%. Para quem paga prestação da casa indexada à Euribor, o alívio nos preços do supermercado e da luz pode ser comido pelo crédito. Os países não estão todos no mesmo sítio: a Alemanha está nos 2,7%, a França nos 3,2%, a Espanha nos 4,1% e a Itália nos 5,6%."
+   },
+   {
+    "t": "Morreu Warren Buffett",
+    "txt": "A Berkshire Hathaway anunciou, depois do fecho dos mercados de terça-feira, que Warren Buffett morreu aos 96 anos. As ações classe B da empresa recuaram 1,1% fora de horas, segundo a AP. Buffett ficou conhecido por comprar bons negócios e ficar com eles muitos anos, com participações como a Apple, a Coca-Cola e a American Express. Para o pequeno aforrador, a lição que deixa é simples: juntar com regularidade e não vender em pânico."
+   },
+   {
+    "t": "Wall Street recupera, mas as taxas longas assustam",
+    "txt": "O S&P 500 subiu 0,8% e o Nasdaq 1,3% na terça-feira, com a procura por empresas de inteligência artificial. O S&P ainda está 5,3% abaixo do máximo de início de outubro. O senão: o rendimento das obrigações americanas a 10 anos subiu para 5,06%, depois de dados fortes da indústria e de ofertas de emprego, o que reforça a aposta numa subida dos juros da Reserva Federal a 9 de dezembro. Juros longos mais altos encarecem hipotecas e pesam nas empresas do setor imobiliário."
+   },
+   {
+    "t": "Ásia: chips em festa, Hong Kong a perder",
+    "txt": "O Nikkei, de Tóquio, subiu 1,8% para 61.420 pontos e o Kospi, da Coreia do Sul, 2,2% para 5.400, com a Tokyo Electron (+5,9%), a Advantest (+5,7%) e a SK Hynix (+5,1%) à cabeça. Em Hong Kong o Hang Seng caiu 1,2% e em Xangai o índice quase não mexeu. Na Austrália, a economia cresceu apenas 0,3% no terceiro trimestre, abaixo do esperado, por causa do consumo mais fraco das famílias e de salários a abrandar. O iene continua perto de 161 por dólar, um sinal de moeda japonesa fraca, o que encarece importações de energia no Japão."
+   },
+   {
+    "t": "Petróleo nos 92 dólares e a guerra no Irão no fundo",
+    "txt": "O Brent ronda os 92,33 dólares e o crude americano os 86,55. A energia continua a ser a grande razão pela qual a inflação europeia está tão alta: em novembro custava 18,1% mais do que um ano antes, ainda que abaixo dos 21,0% de outubro. Como a zona euro importa quase todo o combustível que usa, uma nova guerra no Golfo mexe diretamente com a bomba de gasolina, com o gás e com a fatura da luz."
+   },
+   {
+    "t": "Washington aperta o cerco à Nvidia por causa da China",
+    "txt": "A Nvidia está no centro de uma investigação do Congresso americano sobre se a China teve acesso a chips avançados que não devia. Segundo a AP, o presidente executivo respondeu ontem a deputados no Capitólio e disse não saber de desvios de chips; o Senado marcou uma audiência pública para 3 de dezembro. Pequim diz que o endurecimento do controlo das exportações ameaça as cadeias de abastecimento globais. É um exemplo de como a política pode pesar mais do que os resultados numa empresa de tecnologia."
+   }
+  ]
+ },
+ {
   "asOf": "2026-12-01T09:08:32Z",
   "capa_foto": "city skyline at dawn",
   "capa_titulo": "Inflação do euro e bolsas a recuperar",

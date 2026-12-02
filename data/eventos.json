@@ -1,16 +1,6 @@
 {
- "asOf": "2026-12-01",
+ "asOf": "2026-12-02",
  "events": [
-  {
-   "d": "2026-12-01",
-   "k": "pay",
-   "src": {
-    "title": "Essential Utilities · dividendo",
-    "url": "https://finviz.com/news/405624/essential-utilities-declares-december-2026-dividend"
-   },
-   "t": "WTRG",
-   "txt": "Pagamento do dividendo de 0,3606 $ por ação."
-  },
   {
    "d": "2026-12-15",
    "k": "pay",
