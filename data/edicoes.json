@@ -1,5 +1,238 @@
 [
  {
+  "asOf": "2026-12-03T07:28:06Z",
+  "capa_foto": "house keys on kitchen table",
+  "capa_titulo": "A prestação da casa volta a subir",
+  "id": "2026-12-03",
+  "ideas": [
+   {
+    "market": "Seul · Coreia do Sul",
+    "name": "HD Hyundai Electric",
+    "risks": "Um salto destes pode desfazer-se se as encomendas não aparecerem ou se os centros de dados forem adiados.",
+    "sources": [
+     {
+      "title": "The Korea Times, 03/12/2026",
+      "url": "https://www.koreatimes.co.kr/economy/20261203/kospi-rises-for-6th-day-to-hit-5500"
+     },
+     {
+      "title": "Seoul Economic Daily, 03/12/2026",
+      "url": "https://en.sedaily.com/market/2026/12/03/cable-power-equipment-stocks-rally-for-second-day-on-us"
+     }
+    ],
+    "tag": "Redes elétricas",
+    "thesis": "Subiu 20% esta quinta-feira depois de o Congresso dos EUA aprovar a reforma do licenciamento de infraestruturas de energia, que pode acelerar encomendas de equipamento para redes.",
+    "ticker": "267260"
+   },
+   {
+    "market": "Nasdaq · EUA",
+    "name": "American Electric Power",
+    "risks": "É um negócio regulado e de muito investimento, sensível a juros altos e a decisões dos reguladores.",
+    "sources": [
+     {
+      "title": "Seoul Economic Daily, 03/12/2026",
+      "url": "https://en.sedaily.com/market/2026/12/03/cable-power-equipment-stocks-rally-for-second-day-on-us"
+     },
+     {
+      "title": "POWER Magazine, 02/12/2026",
+      "url": "https://www.powermag.com/congress-approves-bipartisan-energy-permitting-bill-sends-measure-to-trump/"
+     }
+    ],
+    "tag": "Utility",
+    "thesis": "Segundo um analista da Kiwoom citado em Seul, 76% do plano de transporte de eletricidade da empresa para 2027-2031 vai para rede regional e estabilidade, menos dependente de um único tipo de cliente.",
+    "ticker": "AEP"
+   },
+   {
+    "market": "Bruxelas / Nasdaq · Europa",
+    "name": "argenx",
+    "risks": "Falta a aprovação dos reguladores e as biotecnológicas podem cair muito com um contratempo clínico ou comercial.",
+    "sources": [
+     {
+      "title": "GuruFocus, 02/12/2026",
+      "url": "https://www.gurufocus.com/news/9234860/argenx-argx-shares-jump-as-experimental-nerve-therapy-matches-ivig-in-phase-3-trial"
+     },
+     {
+      "title": "StockTitan, 02/12/2026",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"
+     }
+    ],
+    "tag": "Biotecnologia",
+    "thesis": "Subiu 16% na quarta-feira depois de um ensaio de fase 3 com 154 doentes em que o novo tratamento para uma doença rara dos nervos igualou a terapia habitual e cumpriu os objetivos principais.",
+    "ticker": "ARGX"
+   },
+   {
+    "market": "NYSE · EUA",
+    "name": "Snowflake",
+    "risks": "O setor está muito volátil: no mesmo dia a MongoDB caiu 19% apesar de crescer e subir previsões.",
+    "sources": [
+     {
+      "title": "StockTitan, 02/12/2026",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"
+     }
+    ],
+    "tag": "Software · Dados",
+    "thesis": "As receitas de produto do trimestre cresceram 45%, para 1,68 mil milhões de dólares, e a ação subia mais de 7% depois do fecho.",
+    "ticker": "SNOW"
+   },
+   {
+    "market": "Cripto",
+    "name": "Bitcoin",
+    "risks": "É muito volátil, pode perder-se grande parte do valor e não tem dividendos.",
+    "sources": [
+     {
+      "title": "CriptoTendencia, 03/12/2026",
+      "url": "https://criptotendencia.com/2026/12/03/bitcoin-cae-por-debajo-de-los-57-000-entre-alertas-poscuanticas-y-envios-a-exchanges/"
+     },
+     {
+      "title": "Startup Fortune, 02/12/2026",
+      "url": "https://startupfortune.com/bitcoin-climbs-back-above-60000-after-anthropics-encryption-scare-fades/"
+     }
+    ],
+    "tag": "Cripto",
+    "thesis": "Caiu abaixo dos 57 mil dólares na madrugada de quinta-feira (cerca de -5% em 24 horas), sem causa confirmada, depois de um novembro em que os fundos cotados nos EUA perderam um valor recorde de 6,2 mil milhões.",
+    "ticker": "BTC"
+   }
+  ],
+  "legenda": "Dezembro traz uma prestação da casa mais alta para muitas famílias. O petróleo continua caro, o desemprego subiu em Portugal e os EUA querem construir redes elétricas mais depressa. Qual destas notícias mexe mais com o teu mês? Segue a Conjuntura Diária.\n\n#conjunturadiaria #economia #euribor #créditohabitação #petróleo #emprego #energia #mercados #finance #stockmarket",
+  "next": "amanhã de manhã",
+  "slides": [
+   {
+    "foto": "house keys on kitchen table",
+    "tag": "Crédito",
+    "texto": "Num crédito de 150 mil euros a 30 anos (spread 1%), a revisão a 12 meses pode somar cerca de 93 euros por mês; a 6 meses, 42; a 3 meses, 23.",
+    "tipo": "noticia",
+    "titulo": "Prestação da casa sobe em dezembro"
+   },
+   {
+    "foto": "oil tanker at sea",
+    "tag": "Petróleo",
+    "texto": "Rondava os 72 antes da guerra no Irão. A insegurança no Estreito de Ormuz mantém a pressão sobre o preço de abastecer.",
+    "tipo": "noticia",
+    "titulo": "Brent perto de 95 dólares"
+   },
+   {
+    "foto": "empty office desks morning",
+    "tag": "Emprego",
+    "texto": "Eram 5,5% em setembro. Nos menores de 25 anos chega aos 19,3%. A zona euro está nos 6,6%.",
+    "tipo": "noticia",
+    "titulo": "Desemprego em Portugal sobe para 5,7%"
+   },
+   {
+    "foto": "high voltage power lines sunset",
+    "tag": "Energia",
+    "texto": "O Congresso aprovou novas regras de licenciamento. Em Seul, a HD Hyundai Electric disparou 20%. Nas faturas, qualquer efeito demora anos.",
+    "tipo": "noticia",
+    "titulo": "EUA aceleram obras da rede elétrica"
+   },
+   {
+    "foto": "computer circuit board macro",
+    "tag": "Tecnologia",
+    "texto": "A audiência é às 15h de Lisboa, sobre chips que terão chegado à China. A ação caiu 3% na quarta-feira e o resultado pode mexer com fundos de ações.",
+    "tipo": "noticia",
+    "titulo": "Nvidia responde hoje no Senado dos EUA"
+   },
+   {
+    "foto": "sao paulo city skyline",
+    "tag": "Brasil",
+    "texto": "É a primeira queda trimestral desde 2021, com famílias a gastar menos e investimento em baixa.",
+    "tipo": "noticia",
+    "titulo": "Economia brasileira encolhe 0,4%"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Pplware, 02/12/2026",
+    "url": "https://pplware.sapo.pt/informacao/credito-a-habitacao-prestacao-da-casa-volta-a-subir-em-dezembro-aumentos-podem-ultrapassar-os-124-euros/"
+   },
+   {
+    "title": "AP via WSLS, 03/12/2026",
+    "url": "https://www.wsls.com/business/2026/12/03/asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us/"
+   },
+   {
+    "title": "Jornal Económico, 03/12/2026",
+    "url": "https://jornaleconomico.sapo.pt/noticias/wall-street-cautelosa-a-espera-de-huang-e-dados-de-servicos-e-europa-a-merce-do-discurso-de-lagarde/"
+   },
+   {
+    "title": "ECO, 02/12/2026",
+    "url": "https://eco.sapo.pt/2026/12/02/desemprego-sobe-em-portugal-mas-mantem-se-abaixo-da-media-da-ue/"
+   },
+   {
+    "title": "BCE, audição no Parlamento Europeu, 30/11/2026",
+    "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261130~d2ee564cfe.de.html"
+   },
+   {
+    "title": "The New Arab, 02/12/2026",
+    "url": "https://www.newarab.com/news/tankers-attacked-gulf-us-iran-talks-uncertain"
+   },
+   {
+    "title": "POWER Magazine, 02/12/2026",
+    "url": "https://www.powermag.com/congress-approves-bipartisan-energy-permitting-bill-sends-measure-to-trump/"
+   },
+   {
+    "title": "The Korea Times, 03/12/2026",
+    "url": "https://www.koreatimes.co.kr/economy/20261203/kospi-rises-for-6th-day-to-hit-5500"
+   },
+   {
+    "title": "The Rio Times, 03/12/2026",
+    "url": "https://www.riotimesonline.com/brazil-gdp-growth-rate-december-2026/"
+   },
+   {
+    "title": "CNBC Africa, 01/12/2026",
+    "url": "https://www.cnbcafrica.com/2026/south-africas-economy-returns-to-growth-in-third-quarter"
+   },
+   {
+    "title": "BusinessDay Nigéria, 01/12/2026",
+    "url": "https://businessday.ng/business-economy/article/nigerias-fastest-gdp-growth-in-five-years-beats-wbank-imf-forecast/"
+   },
+   {
+    "title": "Longbridge, 03/12/2026",
+    "url": "https://longbridge.com/en/news/307553868"
+   },
+   {
+    "title": "ClickOnDetroit (AP), 03/12/2026",
+    "url": "https://www.clickondetroit.com/business/2026/12/03/jensen-huang-to-testify-publicly-as-nvidia-scrutiny-deepens-on-capitol-hill/"
+   },
+   {
+    "title": "Electrek, 02/12/2026",
+    "url": "https://electrek.co/2026/12/02/tesla-tsla-annual-meeting-denholm-iss-glass-lewis-spacex-merger/"
+   },
+   {
+    "title": "Academia das Finanças, 27/11/2026",
+    "url": "https://academiafinancas.com/combustiveis-proxima-semana-30-novembro/"
+   },
+   {
+    "title": "The Rio Times, resumo global, 03/12/2026",
+    "url": "https://www.riotimesonline.com/global-economy-briefing-december-3-2026/"
+   }
+  ],
+  "summary": "Quem tem crédito à habitação vai sentir dezembro na conta: com as médias da Euribor de novembro, um empréstimo de 150 mil euros indexado a 12 meses pode passar a custar mais cerca de 93 euros por mês. O petróleo continua caro, com o Brent perto dos 95 dólares por causa da guerra no Irão e da insegurança no Estreito de Ormuz, o que limita o alívio na bomba. Nos Estados Unidos, o Congresso aprovou uma lei para licenciar mais depressa centrais e linhas elétricas, e as fabricantes coreanas desse equipamento dispararam. Hoje à tarde, o presidente da Nvidia responde em público no Senado sobre chips que chegaram à China.",
+  "themes": [
+   {
+    "t": "A prestação da casa sobe este mês",
+    "txt": "A média da Euribor subiu de outubro para novembro nos três prazos: 2,787% a 3 meses, 3,027% a 6 meses e 3,311% a 12 meses. Num crédito de 150 mil euros a 30 anos, com spread de 1%, a revisão pode trazer mais 23, 42 ou 93 euros por mês, conforme o prazo. São exemplos: o valor certo depende do que falta pagar e do contrato de cada um. O BCE volta a decidir os juros a 17 de dezembro e diz que não se compromete com um caminho antecipado."
+   },
+   {
+    "t": "Petróleo perto de 95 dólares e Ormuz sob tensão",
+    "txt": "O Brent estava nos 95,10 dólares esta manhã, quando rondava os 72 antes da guerra no Irão começar, no fim de fevereiro. Um navio de gás natural foi atingido à saída do Golfo, segundo o monitor marítimo britânico, e o presidente dos EUA disse que não procura um acordo com Teerão. Esta semana a previsão em Portugal apontava para descidas de cerca de 7 cêntimos no gasóleo e 4 na gasolina, mas um petróleo caro torna esse alívio frágil."
+   },
+   {
+    "t": "Emprego: Portugal sobe para 5,7%",
+    "txt": "O desemprego em Portugal passou de 5,5% para 5,7% em outubro e o dos jovens chegou aos 19,3%. Continua abaixo da média da zona euro, que subiu para 6,6%, com a Espanha nos 10,3% e a França nos 8,3%. Na China, um inquérito privado aos serviços mostra a atividade a crescer, mas as empresas cortaram pessoal pela primeira vez desde abril."
+   },
+   {
+    "t": "EUA querem construir redes elétricas mais depressa",
+    "txt": "O Congresso americano aprovou uma reforma do licenciamento de centrais, linhas de transporte e outras obras, que segue para assinatura do presidente, esperada hoje. A ideia é responder à procura de eletricidade, incluindo a dos centros de dados. Em Seul a reação foi imediata: o índice Kospi subiu 3,17% e a HD Hyundai Electric, que faz equipamento para redes, ganhou 20%. O efeito nas faturas, se vier, demora anos."
+   },
+   {
+    "t": "Nvidia no Senado",
+    "txt": "O presidente da Nvidia testemunha hoje às 10h de Washington (15h em Lisboa) sobre o controlo das exportações de chips, depois de ter reconhecido perante deputados relatos de contrabando para a China. A ação caiu 3% na quarta-feira e pesou no Nasdaq (-0,4%), enquanto o Dow subiu 0,6%. Na Europa, as principais bolsas ganharam mais de 1%. Como a Nvidia pesa muito nos índices, o que ali se disser pode mexer com fundos e PPR de ações."
+   },
+   {
+    "t": "Brasil encolhe, Nigéria e África do Sul crescem",
+    "txt": "A economia brasileira recuou 0,4% no terceiro trimestre, a primeira queda desde 2021, com as famílias a consumir menos e o investimento em baixa. A Nigéria cresceu 4,99% em termos homólogos, o melhor ritmo em cinco anos, embora a pobreza continue a atingir muita gente. A África do Sul voltou a crescer, 0,4% face ao trimestre anterior."
+   }
+  ]
+ },
+ {
   "asOf": "2026-12-02T07:27:37Z",
   "capa_foto": "vintage stock exchange trading floor",
   "capa_titulo": "Morreu Buffett e a inflação do euro abranda",
