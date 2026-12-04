@@ -1,5 +1,236 @@
 [
  {
+  "asOf": "2026-12-04T07:28:21Z",
+  "capa_foto": "fuel pump nozzle at night",
+  "capa_titulo": "Bitcoin afunda e combustíveis voltam a subir",
+  "id": "2026-12-04",
+  "ideas": [
+   {
+    "market": "Londres",
+    "name": "National Grid",
+    "risks": "Dívida líquida de 48,6 mil milhões de libras, decisões dos reguladores, juros altos e câmbio da libra.",
+    "sources": [
+     {
+      "title": "National Grid, resultados semestrais (TradingView/Reuters), 05/11/2026",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-11-05:newsml_RSE8670Ba:0-reg-national-grid-plc-national-grid-plc-half-year-results-2026-27/"
+     }
+    ],
+    "tag": "Utility · Dividendos",
+    "thesis": "No semestre até setembro, o lucro operacional ajustado subiu 13% e o dividendo intercalar 4%, para 16,97 pence. A empresa quer investir pelo menos 70 mil milhões de libras em redes até 2031 e fazer crescer o dividendo com a inflação.",
+    "ticker": "NG."
+   },
+   {
+    "market": "Frankfurt",
+    "name": "Siemens Energy",
+    "risks": "Expectativas e avaliação elevadas, com parte da história dependente da procura de eletricidade dos centros de dados.",
+    "sources": [
+     {
+      "title": "Ad-hoc-news, 17/11/2026",
+      "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/siemens-energy-s-164-billion-backlog-meets-a-2-30-dividend-test/70527387"
+     }
+    ],
+    "tag": "Redes elétricas · Europa",
+    "thesis": "Fechou o ano fiscal de 2026 com receitas de 44,2 mil milhões de euros (+15,5% comparável), carteira de encomendas recorde de 164 mil milhões e proposta de dividendo de 2,30 euros por ação.",
+    "ticker": "ENR"
+   },
+   {
+    "market": "Índia (ADR em Nova Iorque)",
+    "name": "ICICI Bank",
+    "risks": "A margem financeira baixou para 4,18%, juros mais altos podem travar o crédito e há risco cambial da rupia.",
+    "sources": [
+     {
+      "title": "FinChannel, 17/10/2026",
+      "url": "https://finchannel.com/icici-bank-profit-rises-20-1-beating-estimates-as-lending-expands/138489/american-business-trends/banks/2026/10/"
+     },
+     {
+      "title": "Business Standard, 04/12/2026",
+      "url": "https://www.business-standard.com/markets/news/sensex-zooms-800-pts-despite-rbi-s-50-bps-hike-what-bolstered-d-st-bulls-126120400293_1.html"
+     }
+    ],
+    "tag": "Banca · Índia",
+    "thesis": "No trimestre até setembro o lucro subiu 20,1%, acima do esperado, o crédito concedido cresceu 30% e o crédito malparado bruto desceu para 1,20%. Hoje os bancos indianos subiram depois da decisão do banco central.",
+    "ticker": "IBN"
+   },
+   {
+    "market": "Londres",
+    "name": "Rolls-Royce",
+    "risks": "Depende das horas de voo das companhias aéreas, sensíveis ao preço do combustível e ao conflito no Médio Oriente.",
+    "sources": [
+     {
+      "title": "Rolls-Royce, comunicado, 12/11/2026",
+      "url": "https://www.rolls-royce.com/media/press-releases/2026/12-11-2026-rr-holdings-plc-trading-update.aspx"
+     },
+     {
+      "title": "Irish Times, 03/12/2026",
+      "url": "https://www.irishtimes.com/business/markets/2026/12/03/financials-take-a-hit-as-defence-and-ai-stocks-advance/"
+     }
+    ],
+    "tag": "Aviação e defesa",
+    "thesis": "Em novembro manteve a previsão para 2026 (lucro operacional de 4,7 a 4,9 mil milhões de libras) e anunciou uma recompra de ações de 1,5 mil milhões. Quinta-feira subiu 3,6%, num dia forte para a defesa.",
+    "ticker": "RR."
+   },
+   {
+    "market": "Austrália / Londres / Nova Iorque",
+    "name": "BHP Group",
+    "risks": "O custo já subiu 1,6 mil milhões, o retorno demora anos e os preços das matérias-primas são voláteis.",
+    "sources": [
+     {
+      "title": "BusinessDay, 04/12/2026",
+      "url": "https://www.businessday.co.za/companies/2026-12-04-bhp-commits-43bn-to-argentina-copper-gold-project/"
+     }
+    ],
+    "tag": "Cobre · Mineração",
+    "thesis": "Aprovou 4,3 mil milhões de dólares para a sua metade da primeira fase do projeto de cobre e ouro Vicuña, na Argentina, com produção prevista a partir da segunda metade de 2030.",
+    "ticker": "BHP"
+   },
+   {
+    "market": "Cripto",
+    "name": "Bitcoin",
+    "risks": "É muito volátil, pode perder-se grande parte do valor investido e não paga dividendos; mudar a sua segurança exige acordo de toda a rede.",
+    "sources": [
+     {
+      "title": "KuCoin, 04/12/2026",
+      "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-4-2026"
+     },
+     {
+      "title": "CoinDesk, 03/12/2026",
+      "url": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk"
+     }
+    ],
+    "tag": "Cripto",
+    "thesis": "Caiu de cerca de 60.200 para perto de 50.800 dólares, um mínimo de dois anos, depois do alerta sobre cifras; os programadores contam propor em janeiro de 2027 uma assinatura resistente a computadores quânticos.",
+    "ticker": "BTC"
+   }
+  ],
+  "legenda": "A bitcoin caiu para mínimos de dois anos depois de um alerta sobre a segurança das cifras digitais. Em Portugal, gasolina e gasóleo devem subir na próxima semana. A Índia já subiu os juros e o Japão prepara-se para o mesmo. Desliza para veres o que muda para o teu bolso.\n\n#economia #mercados #bitcoin #combustiveis #juros #inflacao #finance #markets #investing #conjunturadiaria",
+  "next": "segunda-feira de manhã",
+  "slides": [
+   {
+    "foto": "digital padlock on circuit board",
+    "tag": "Cripto",
+    "texto": "Desceu cerca de 10% num dia, até perto de 50.800 dólares, após um alerta dos EUA sobre IA e a segurança das cifras. As autoridades dizem não haver ameaça imediata e generalizada.",
+    "tipo": "ultima_hora",
+    "titulo": "Bitcoin cai para mínimos de dois anos"
+   },
+   {
+    "foto": "car refueling at gas station",
+    "tag": "Combustíveis",
+    "texto": "Estimativas: mais 3 a 3,5 cêntimos na gasolina e 1 a 2 no gasóleo. O gasóleo, em média a 1,981 €, pode voltar a passar os 2 € por litro.",
+    "tipo": "noticia",
+    "titulo": "Gasolina e gasóleo sobem na próxima semana"
+   },
+   {
+    "foto": "busy market street in India",
+    "tag": "Índia",
+    "texto": "A taxa passa para 6% para travar os preços. Num empréstimo de 4 milhões de rupias a 25 anos, a prestação pode subir cerca de 1.325 rupias por mês.",
+    "tipo": "noticia",
+    "titulo": "Índia sobe os juros em meio ponto"
+   },
+   {
+    "foto": "cargo containers at busy port",
+    "tag": "Comércio",
+    "texto": "A média está em cerca de 25%. Pequim opõe-se e admite responder. Uma nova guerra comercial pode encarecer produtos e afetar exportadores.",
+    "tipo": "noticia",
+    "titulo": "EUA admitem tarifas de 45% à China"
+   },
+   {
+    "foto": "japanese supermarket food shelves",
+    "tag": "Japão",
+    "texto": "Os fabricantes preveem aumentar 4.144 produtos até abril. O banco central deve subir os juros para 1,5% a 18 de dezembro.",
+    "tipo": "noticia",
+    "titulo": "Japão vai ter comida mais cara"
+   },
+   {
+    "foto": "open pit copper mine landscape",
+    "tag": "Cobre",
+    "texto": "BHP e Lundin avançam com o projeto Vicuña, de cobre e ouro. O metal é essencial para redes elétricas, mas a produção só começa na 2.ª metade de 2030.",
+    "tipo": "noticia",
+    "titulo": "Mina de 8,7 mil milhões na Argentina"
+   }
+  ],
+  "sources": [
+   {
+    "title": "CBS News (EUA): alerta da NSA, 03/12/2026",
+    "url": "https://www.cbsnews.com/news/nsa-post-quantum-security-ai-quantum-computing/"
+   },
+   {
+    "title": "CoinDesk: IA e criptografia, 03/12/2026",
+    "url": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk"
+   },
+   {
+    "title": "Executive Digest (Portugal): combustíveis, 03/12/2026",
+    "url": "https://executivedigest.sapo.pt/acabou-a-tregua-nos-combustiveis-gasoleo-e-gasolina-invertem-tendencia-e-vao-subir-de-preco-na-proxima-semana/"
+   },
+   {
+    "title": "CNN Portugal: combustíveis, 03/12/2026",
+    "url": "https://cnnportugal.iol.pt/precos-combustiveis/gasoleo/depois-de-varias-semanas-a-descer-precos-dos-combustiveis-voltam-a-subir/20261203/6b116cd50cf22114c9129d0c"
+   },
+   {
+    "title": "India Infoline (Índia): decisão do banco central, 04/12/2026",
+    "url": "https://www.indiainfoline.com/news/economy/rbi-hikes-repo-rate-by-50-basis-points-key-highlights-inflation-and-home-loan-emi-impact"
+   },
+   {
+    "title": "Reuters via WKZO (Japão): Banco do Japão, 04/12/2026",
+    "url": "https://wkzo.com/2026/12/04/boj-sees-rising-inflation-risks-but-no-wage-price-spiral-sources-say/"
+   },
+   {
+    "title": "Malay Mail (Ásia): tarifas dos EUA sobre a China, 03/12/2026",
+    "url": "https://www.malaymail.com/news/money/2026/12/03/us-tariffs-on-china-could-hit-45pc-trade-chief-says-and-beijing-is-not-happy/245779"
+   },
+   {
+    "title": "BusinessDay (África do Sul): cobre na Argentina, 04/12/2026",
+    "url": "https://www.businessday.co.za/companies/2026-12-04-bhp-commits-43bn-to-argentina-copper-gold-project/"
+   },
+   {
+    "title": "Irish Times (Europa): fecho das bolsas, 03/12/2026",
+    "url": "https://www.irishtimes.com/business/markets/2026/12/03/financials-take-a-hit-as-defence-and-ai-stocks-advance/"
+   },
+   {
+    "title": "Jornal de Negócios: fecho de Lisboa, 03/12/2026",
+    "url": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/bolsa-de-lisboa-fecha-no-vermelho-jeronimo-martins-tomba-quase-5"
+   },
+   {
+    "title": "Saxo: abertura na Ásia, 04/12/2026",
+    "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--4-december-2026-04122026"
+   },
+   {
+    "title": "Morningstar: emprego nos EUA, 12/2026",
+    "url": "https://www.morningstar.com/economy/november-jobs-report-expected-show-slower-steady-hiring"
+   }
+  ],
+  "summary": "Um aviso das autoridades de segurança dos EUA sobre a inteligência artificial e os códigos que protegem dados fez a bitcoin cair cerca de 10% num dia, para mínimos de dois anos. Mais perto do bolso, em Portugal a trégua nos combustíveis acabou: gasolina e gasóleo devem subir na próxima semana. Do outro lado do mundo, a Índia subiu os juros em meio ponto e o Japão prepara-se para fazer o mesmo, porque a comida e a energia continuam a encarecer. Os EUA admitem agravar as tarifas sobre a China para cerca de 45%, e às 13h30 de Lisboa sai o número do emprego americano, o último grande dado antes da decisão da Reserva Federal.",
+  "themes": [
+   {
+    "t": "O cadeado digital levou um aviso",
+    "txt": "A agência de segurança nacional dos EUA (NSA) pediu aos serviços sensíveis que acelerem a mudança para sistemas de cifra mais fortes, depois de empresas de IA terem comunicado descobertas que enfraquecem alguns dos atuais. Um comunicado conjunto de agências americanas diz que não há uma ameaça imediata e generalizada, e a CoinDesk não encontrou prova pública de que permita roubar bitcoins. Para o cidadão comum, o conselho prático é o de sempre: manter telemóvel, computador e aplicações do banco atualizados."
+   },
+   {
+    "t": "Gasolina e gasóleo voltam a subir",
+    "txt": "Depois de várias semanas de descidas, as estimativas apontam para mais 3 a 3,5 cêntimos por litro na gasolina e 1 a 2 cêntimos no gasóleo na próxima semana. Com o gasóleo simples em média nos 1,981 euros, pode voltar a passar os 2 euros. O Brent fechou quinta-feira nos 92,94 dólares (-2,5%), com os ataques a petroleiros no Estreito de Ormuz de um lado e o receio de excesso de oferta do outro."
+   },
+   {
+    "t": "Índia e Japão apertam o crédito",
+    "txt": "O banco central indiano subiu hoje a taxa em meio ponto, para 6%, e a Bolsa de Mumbai reagiu em alta, com os bancos à frente. Num exemplo de empréstimo da casa de 4 milhões de rupias a 25 anos, a prestação pode subir cerca de 1.325 rupias por mês. No Japão, segundo a Reuters, é quase certo que os juros passem para 1,5% a 18 de dezembro, e os fabricantes de alimentos já preveem aumentar 4.144 produtos até abril."
+   },
+   {
+    "t": "Tarifas sobre a China podem chegar a 45%",
+    "txt": "O representante do Comércio dos EUA disse que está em cima da mesa subir a tarifa média sobre produtos chineses de cerca de 25% para cerca de 45%. Pequim opõe-se e admite responder. Segundo o Wall Street Journal, há também novas tarifas a caminho para dezenas de países, incluindo os da União Europeia, o que pode mexer com exportadores e preços."
+   },
+   {
+    "t": "Argentina ganha uma mina de cobre gigante",
+    "txt": "A BHP e a Lundin Mining aprovaram a primeira fase do projeto Vicuña, de 8,7 mil milhões de dólares, mais 1,6 mil milhões do que a estimativa inicial. A produção só começa na segunda metade de 2030. O cobre é essencial para redes elétricas e carros elétricos, e novas minas demoram anos a fazer diferença."
+   },
+   {
+    "t": "Europa com defesa em alta, Lisboa em baixa",
+    "txt": "As bolsas europeias fecharam quinta-feira com ganhos ligeiros, puxadas pela defesa e pela tecnologia, e Londres bateu um recorde de fecho. Lisboa foi no sentido contrário (-0,81%), com a Jerónimo Martins a cair 4,76% depois de o BNP Paribas recomendar a venda. Hoje de manhã, a Coreia do Sul voltava a subir cerca de 1,8% e Tóquio quase não mexia."
+   },
+   {
+    "t": "Na tua carteira",
+    "txt": "Quinta-feira foi um dia calmo: o fundo do S&P 500 ficou praticamente igual, a Essential Utilities subiu 1,3% e a Canadian Natural caiu 1,5% num dia de petróleo em baixa. A Nvidia recuou 0,8% no dia em que o seu presidente foi ouvido no Senado. A SpaceX tem a 8 de dezembro o último grande desbloqueio de ações antigas, o que pode trazer oscilações."
+   }
+  ]
+ },
+ {
   "asOf": "2026-12-03T07:28:06Z",
   "capa_foto": "house keys on kitchen table",
   "capa_titulo": "A prestação da casa volta a subir",
