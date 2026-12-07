@@ -1,5 +1,214 @@
 [
  {
+  "asOf": "2026-12-07T08:00:00Z",
+  "capa_foto": "stock exchange trading screens",
+  "capa_titulo": "Fed e BCE preparam subida de juros e bitcoin cai",
+  "id": "2026-12-07",
+  "ideas": [
+   {
+    "market": "Nova Iorque",
+    "name": "Broadcom",
+    "risks": "Um analista (Ming-Chi Kuo) diz que a Google pode cortar cerca de 20% das encomendas de um chip em 2027 (não confirmado), as margens estão a descer e a avaliação é elevada.",
+    "sources": [
+     {
+      "title": "Motley Fool, 02/12/2026",
+      "url": "https://fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9"
+     }
+    ],
+    "tag": "Chips · Inteligência artificial",
+    "thesis": "Apresenta contas a 9 de dezembro, depois do fecho; prevê 34,8 mil milhões de dólares de receitas, 21,7 mil milhões só de chips de IA (cerca de 62% do total). As ações fecharam a 317,18 dólares na sexta-feira, contra um máximo de 52 semanas de 495.",
+    "ticker": "AVGO"
+   },
+   {
+    "market": "Taiwan / Nova Iorque (ADR)",
+    "name": "Taiwan Semiconductor (TSMC)",
+    "risks": "Depende dos grandes clientes de IA, está exposta a tensões entre a China e Taiwan, e a margem bruta caiu para 66,4% no 3.º trimestre com os custos da nova tecnologia.",
+    "sources": [
+     {
+      "title": "TSMC, relatório 6-K à SEC, 10/11/2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000796/tsm-revenue20261110.htm"
+     },
+     {
+      "title": "TIKR, 11/2026",
+      "url": "https://www.tikr.com/pt/blog/tsmc-just-booked-a-record-nt587-billion-month-nvidias-november-17-report-is-the-next-test"
+     }
+    ],
+    "tag": "Chips · Ásia",
+    "thesis": "A receita de outubro foi de 586,9 mil milhões de dólares taiwaneses, mais 59,7% do que um ano antes, e de janeiro a outubro subiu 43,3%. A empresa fabrica chips para boa parte da indústria de inteligência artificial.",
+    "ticker": "TSM"
+   },
+   {
+    "market": "Lisboa",
+    "name": "EDP",
+    "risks": "A dívida líquida subiu 9%, para 16,8 mil milhões de euros, com juros mais altos, e parte dos ganhos veio de venda de ativos, que não se repete.",
+    "sources": [
+     {
+      "title": "Forbes Portugal (Lusa), 06/11/2026",
+      "url": "https://www.forbespt.com/?p=198681"
+     }
+    ],
+    "tag": "Utility · Renováveis",
+    "thesis": "O lucro dos primeiros nove meses de 2026 foi de 1.191 milhões de euros, mais 22%, e o EBITDA recorrente subiu 11%, para 4.166 milhões. Beneficiou das renováveis e do início de novos períodos regulatórios das redes ibéricas.",
+    "ticker": "EDP"
+   },
+   {
+    "market": "Madrid",
+    "name": "Iberdrola",
+    "risks": "Investimento elevado exige financiamento num contexto de juros em subida, e os resultados dependem de decisões dos reguladores e do câmbio.",
+    "sources": [
+     {
+      "title": "Iberdrola, resultados 9 meses, 21/10/2026",
+      "url": "https://www.iberdrola.com/sala-comunicacao/noticia/detalhe/iberdrola-aumenta-lucro-liquido-10-5-8-bi-gracas-investimentos-recordes-10-bi-nove-primeiros-meses-2026"
+     }
+    ],
+    "tag": "Utility · Redes elétricas",
+    "thesis": "Nos nove meses até setembro o lucro líquido subiu 10%, para 5,8 mil milhões de euros, com um investimento recorde de 10,08 mil milhões, 6,2 mil milhões em redes. Prevê crescer pelo menos 10% o lucro ajustado em 2026 e tem rating BBB+.",
+    "ticker": "IBE"
+   },
+   {
+    "market": "Cripto",
+    "name": "Ethereum",
+    "risks": "É muito volátil, pode perder-se grande parte do valor investido e não paga dividendos; os indicadores técnicos continuam fracos e depende do apetite por risco.",
+    "sources": [
+     {
+      "title": "Mitrade, 02/12/2026",
+      "url": "https://www.mitrade.com/insights/news/live-news/article-3-2288963-20261202"
+     }
+    ],
+    "tag": "Cripto",
+    "thesis": "Negoceia perto de 1.650 dólares, depois de cair cerca de 26% em novembro, o pior mês desde fevereiro de 2025; os fundos americanos de ethereum tiveram saídas de 1,5 mil milhões de dólares no mês.",
+    "ticker": "ETH"
+   }
+  ],
+  "legenda": "A bitcoin caiu para perto de 46 mil dólares, menos de metade do que valia há um ano. Esta semana a Fed deve subir os juros e o BCE deve seguir-lhe o passo a 17 de dezembro. Em Portugal, a gasolina volta a subir cerca de 4 cêntimos. Desliza para veres o que muda no teu bolso.\n\n#economia #mercados #bitcoin #juros #combustiveis #inflacao #fed #bce #finance #markets #investing #conjunturadiaria",
+  "next": "amanhã de manhã",
+  "slides": [
+   {
+    "foto": "digital coins on dark background",
+    "tag": "Cripto",
+    "texto": "Valia cerca de 77 mil dólares há um mês e 92 mil há um ano. Em novembro, os fundos americanos de bitcoin tiveram saídas recorde de 6,2 mil milhões de dólares.",
+    "tipo": "noticia",
+    "titulo": "Bitcoin cai para perto de 46 mil dólares"
+   },
+   {
+    "foto": "central bank building exterior",
+    "tag": "Juros",
+    "texto": "A subida esperada é de 0,25 pontos, para 4%–4,25%. O BCE deve seguir a 17 de dezembro, o que pode encarecer as prestações da casa com taxa variável.",
+    "tipo": "noticia",
+    "titulo": "Fed deve subir os juros esta quarta-feira"
+   },
+   {
+    "foto": "empty office desks",
+    "tag": "Emprego",
+    "texto": "O desemprego ficou em 4,0%, mas a inflação de base de 3,3% mantém os juros a subir. Os mercados temem um cenário de economia fraca e preços altos.",
+    "tipo": "noticia",
+    "titulo": "EUA perdem 6 mil empregos em novembro"
+   },
+   {
+    "foto": "car refueling at gas station",
+    "tag": "Combustíveis",
+    "texto": "Deve custar cerca de 1,86 €/litro e o gasóleo 2,00 €. O Governo aumentou o desconto no imposto para suavizar a subida, mas o petróleo a 91 dólares pesa.",
+    "tipo": "noticia",
+    "titulo": "Gasolina sobe 4 cêntimos esta semana"
+   },
+   {
+    "foto": "computer chip close up",
+    "tag": "Tecnologia",
+    "texto": "A gigante da IA adiou o relatório trimestral por causa de uma investigação interna ao presidente executivo. O Nasdaq caiu 2,4% na sexta-feira.",
+    "tipo": "noticia",
+    "titulo": "Nvidia falha prazo das contas e cai 8%"
+   },
+   {
+    "foto": "container port cranes sunset",
+    "tag": "América Latina",
+    "texto": "O PIB brasileiro caiu 0,4% no 3.º trimestre e a economia chilena encolheu 1,7% em outubro. Menos atividade costuma significar menos emprego e salários mais lentos.",
+    "tipo": "noticia",
+    "titulo": "Brasil e Chile mostram economias a encolher"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Reuters via BusinessDay (África do Sul), 06/12/2026",
+    "url": "https://www.businessday.co.za/world/americas/2026-12-06-wall-st-week-ahead-fed-rate-decision-puts-stock-markets-shaky-recovery-to-the-test/"
+   },
+   {
+    "title": "ATFX (Ásia), 07/12/2026",
+    "url": "https://www.atfxcapital.com/en/analysis/market-news/20261207-daily-market-highlight"
+   },
+   {
+    "title": "FXStreet (Europa), 04/12/2026",
+    "url": "https://www.fxstreet.com/analysis/week-ahead-five-central-banks-decide-but-us-cpi-might-steal-the-show-202612041203"
+   },
+   {
+    "title": "IC Markets (Europa), 07/12/2026",
+    "url": "https://www.icmarkets.com.au/blog/europe-fundamental-forecast-07-december-2026-ic-markets/"
+   },
+   {
+    "title": "EFE via Revista Mercado (Espanha): BCE, 16/11/2026",
+    "url": "https://revistamercado.do/internacional/bce-subida-tasas-interes-diciembre-2027-vujcic/"
+   },
+   {
+    "title": "Fortune (EUA): bitcoin, 04/12/2026",
+    "url": "https://fortune.com/article/price-of-bitcoin-12-04-2026/"
+   },
+   {
+    "title": "ECO (Portugal): combustíveis, 05/12/2026",
+    "url": "https://eco.sapo.pt/2026/12/05/gasoleo-vai-voltar-a-superar-os-dois-euros-por-litro-gasolina-tambem-sobe-para-a-semana/"
+   },
+   {
+    "title": "Comparaja (Portugal): Euribor de novembro",
+    "url": "https://www.comparaja.pt/credito-habitacao/noticias/euribor-medias-de-novembro-2026-voltam-a-subir"
+   },
+   {
+    "title": "Gulf News (Médio Oriente): ataques no Golfo, 23/11/2026",
+    "url": "https://gulfnews.com/amp/story/world%2Fmena%2Firan-attacks-on-gulf-shipping-hit-highest-levels-since-conflict-began-why-strait-of-hormuz-is-on-alert-1.500757611"
+   },
+   {
+    "title": "The Standard (Hong Kong): Nvidia, 04/12/2026",
+    "url": "https://www.thestandard.com.hk/finance/article/350521/Nvidia-delays-quarterly-filing-as-board-probes-CEO-Huang-export-control-practices"
+   },
+   {
+    "title": "Rio Times (América Latina), 03/12/2026",
+    "url": "https://riotimesonline.com/latin-american-pulse-for-thursday-december-3-2026"
+   },
+   {
+    "title": "Direção-Geral do Tesouro (França): Nigéria e Gana, 30/11/2026",
+    "url": "https://www.tresor.economie.gouv.fr/Articles/2026/11/30/actualites-economiques-nigeria-ghana-semaine-du-23-novembre-2026"
+   },
+   {
+    "title": "TIKR: SpaceX e Tesla, 24/11/2026",
+    "url": "https://www.tikr.com/blog/tesla-spacex-talks-are-moving-at-warp-speed-spacexs-ipo-lock-up-ends-dec-8"
+   }
+  ],
+  "summary": "Esta é uma semana em que meio mundo decide quanto vai custar o dinheiro. A Reserva Federal americana deve subir os juros na quarta-feira, cinco bancos centrais anunciam decisões e o BCE só deverá agir a 17 de dezembro, mas os mercados já o dão como certo. Para quem tem crédito da casa com taxa variável, cada subida acaba por chegar à prestação, e as médias da Euribor já subiram em novembro. Entretanto, a gasolina volta a encarecer em Portugal, a bitcoin continua a perder valor e a Nvidia, a estrela da inteligência artificial, falhou o prazo para entregar as contas.",
+  "themes": [
+   {
+    "t": "Cinco bancos centrais, uma semana tensa",
+    "txt": "A Fed deve subir os juros em 0,25 pontos na quarta-feira, para 4%–4,25%, e o que mais conta é o que disser sobre 2027: os investidores contam com mais duas subidas. A Nova Zelândia e o Canadá também podem subir, a Austrália deve manter e a Suíça tem cerca de 24% de probabilidade de agir. Na Europa, o BCE reúne-se a 16 e 17 de dezembro, com a inflação da zona euro em 4% em outubro. Em Portugal, a Euribor a 6 meses, a mais usada nos créditos da casa, teve em novembro uma média de 3,033%, mais 0,058 pontos do que em outubro."
+   },
+   {
+    "t": "Gasolina mais cara, gasóleo de novo nos 2 euros",
+    "txt": "Os preços dos combustíveis em Portugal sobem esta semana: a gasolina deve rondar 1,86 euros por litro (mais cerca de 4 cêntimos) e o gasóleo 2,00 euros (mais cerca de 1,5 cêntimos), segundo estimativas do ACP. O Governo aumentou o desconto temporário no imposto sobre os combustíveis para amortecer a subida. A causa está longe: os ataques a petroleiros no Golfo mantêm o risco no estreito de Ormuz, por onde passa muito petróleo, e o Brent ronda os 91 dólares."
+   },
+   {
+    "t": "Bitcoin a meio caminho de perder metade do valor",
+    "txt": "A bitcoin negoceia perto de 46 mil dólares, contra cerca de 77 mil há um mês e 92 mil há um ano. Em novembro, os fundos americanos de bitcoin tiveram saídas recorde de 6,2 mil milhões de dólares, e a ethereum caiu cerca de 26% no mês. Quando os juros sobem, ativos arriscados e sem rendimento, como as criptomoedas, tendem a perder atração. Quem poupa a pensar em cripto deve ter em conta que pode perder grande parte do valor."
+   },
+   {
+    "t": "Nvidia falha o prazo e a inteligência artificial treme",
+    "txt": "A Nvidia disse que não entregará a tempo o relatório trimestral à autoridade dos mercados americana, por causa de uma investigação do conselho de administração às práticas de exportação do presidente executivo. As ações caíram 8% na sexta-feira e o Nasdaq perdeu 2,4%. Esta segunda-feira há algum alívio: o procurador-geral dos EUA disse não ter provas de crime. Quarta-feira a Broadcom, outro gigante dos chips, apresenta contas, e o mercado quer saber se a procura por inteligência artificial aguenta."
+   },
+   {
+    "t": "Austrália, Nova Zelândia e Japão: preços e crescimento em tensão",
+    "txt": "A inflação australiana ficou quase nos 5% em outubro, um máximo de três anos, e o banco central deve manter os juros em 4,85% esta terça-feira. A Nova Zelândia, com desemprego de 5,7%, é a mais apertada: espera-se mais uma subida, para 3%. No Japão, a economia estagnou no 3.º trimestre e o iene está perto de 160,7 por dólar, um nível que torna as importações de energia e comida mais caras para as famílias."
+   },
+   {
+    "t": "América Latina e África: abrandamento e juros altos",
+    "txt": "O PIB do Brasil caiu 0,4% no 3.º trimestre e a economia do Chile encolheu 1,7% em outubro; a presidente do banco central chileno vai sair em fevereiro. Na Argentina, o desemprego era de 7,9% no 2.º trimestre e o Estado tem menos cerca de 80 mil funcionários do que em novembro de 2023. Na Nigéria, o banco central manteve os juros em 23% depois de cortar em setembro, com a inflação em 14,1% e a moeda no valor mais baixo em oito meses."
+   }
+  ]
+ },
+ {
   "asOf": "2026-12-04T07:28:21Z",
   "capa_foto": "fuel pump nozzle at night",
   "capa_titulo": "Bitcoin afunda e combustíveis voltam a subir",
