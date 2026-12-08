@@ -1,5 +1,195 @@
 [
  {
+  "asOf": "2026-12-08T09:00:00Z",
+  "capa_foto": "oil tanker at sea",
+  "capa_titulo": "Ormuz, juros e Brasil: o que muda no teu bolso",
+  "id": "2026-12-08",
+  "ideas": [
+   {
+    "market": "Nova Iorque",
+    "name": "Costco",
+    "risks": "Um resultado abaixo do esperado pode penalizar a ação, e o consumo pode abrandar com juros mais altos; o dividendo é pequeno face ao preço.",
+    "sources": [
+     {
+      "title": "StockTitan, 08/12/2026",
+      "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026"
+     }
+    ],
+    "tag": "Consumo",
+    "thesis": "Apresenta contas quinta-feira, 10 de dezembro, depois do fecho, com lucro esperado de 4,88 $ por ação (4,34 $ há um ano). As vendas de novembro foram de 74,36 mil milhões de dólares, mais 12,7%.",
+    "ticker": "COST"
+   },
+   {
+    "market": "Nova Iorque",
+    "name": "Adobe",
+    "risks": "A mudança de liderança traz incerteza sobre a estratégia, e as ações de software podem reagir com força a qualquer desilusão.",
+    "sources": [
+     {
+      "title": "StockTitan, 08/12/2026",
+      "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026"
+     }
+    ],
+    "tag": "Software",
+    "thesis": "Reporta quarta-feira, 9 de dezembro, depois do fecho, com lucro esperado de 5,11 $ por ação (4,55 $ há um ano). É o primeiro relatório sob o novo presidente executivo, Anil Chakravarthy.",
+    "ticker": "ADBE"
+   },
+   {
+    "market": "Nova Iorque",
+    "name": "Synopsys",
+    "risks": "Os resultados dependem do investimento da indústria de chips, e o movimento da ação após as contas pode ser grande para qualquer lado.",
+    "sources": [
+     {
+      "title": "StockTitan, 08/12/2026",
+      "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026"
+     }
+    ],
+    "tag": "Chips · Software",
+    "thesis": "Apresenta contas hoje, 8 de dezembro, depois do fecho; o mercado espera 3,09 $ por ação, contra 1,90 $ há um ano. Vende software usado para desenhar chips.",
+    "ticker": "SNPS"
+   },
+   {
+    "market": "Nova Iorque (Brasil)",
+    "name": "iShares MSCI Brazil (ETF)",
+    "risks": "A inflação de 4,63% está acima do teto da meta, a dívida pública é de 83,7% do PIB e o real é volátil, o que afeta o valor em euros.",
+    "sources": [
+     {
+      "title": "Rio Times, 07/12/2026",
+      "url": "https://www.riotimesonline.com/brazil-economy-2026-state-of/"
+     }
+    ],
+    "tag": "ETF · América Latina",
+    "thesis": "O Brasil tem a Selic nos 13,75% após cinco cortes de março a setembro, e os analistas do boletim Focus esperam 13,00% no fim de 2027. O PIB caiu 0,4% no 3.º trimestre, e o banco central decide quarta-feira.",
+    "ticker": "EWZ"
+   },
+   {
+    "market": "Cripto",
+    "name": "Bitcoin",
+    "risks": "É muito volátil, pode perder-se grande parte do valor investido e não paga dividendos; as saídas dos fundos e o medo extremo mostram a fragilidade do momento.",
+    "sources": [
+     {
+      "title": "CryptoTicker, 07/12/2026",
+      "url": "https://cryptoticker.io/en/crypto-market-december-7-2026/"
+     }
+    ],
+    "tag": "Cripto",
+    "thesis": "Recuperou para cerca de 48 300 dólares depois de um mínimo de 40 800 dólares no sábado; continua 62% abaixo do máximo de outubro de 2025. A Fed decide quarta-feira, uma decisão que costuma mexer com os ativos de risco.",
+    "ticker": "BTC"
+   }
+  ],
+  "legenda": "O petróleo caiu quase 19% em novembro, mas voltou a subir com novos ataques a petroleiros no Estreito de Ormuz. Em Portugal, a gasolina ronda 1,86 € por litro. A Fed decide amanhã sobre os juros e o BCE reúne-se a 16 e 17 de dezembro, o que pode pesar nas prestações da casa. No Brasil, a economia encolheu 0,4% no 3.º trimestre. Desliza para veres o que muda no teu dia a dia.\n\n#economia #mercados #juros #petroleo #euribor #combustiveis #brasil #fed #markets #economy #conjunturadiaria",
+  "next": "amanhã de manhã",
+  "slides": [
+   {
+    "foto": "oil tanker at sea",
+    "tag": "Petróleo",
+    "texto": "O Brent caiu quase 19% em novembro, mas voltou a passar os 96 dólares a 2 de dezembro, depois de cinco petroleiros baterem em minas. Em Portugal, a gasolina ronda 1,86 € por litro.",
+    "tipo": "noticia",
+    "titulo": "Petróleo sobe e desce com minas em Ormuz"
+   },
+   {
+    "foto": "government building columns",
+    "tag": "Juros",
+    "texto": "A Fed deve subir os juros 0,25 pontos, para 4%–4,25%. Na quinta saem os preços de novembro nos EUA: a inflação de base deve ficar nos 2,9% ao ano.",
+    "tipo": "noticia",
+    "titulo": "Fed decide amanhã e a inflação sai na quinta"
+   },
+   {
+    "foto": "city skyline at dusk",
+    "tag": "Brasil",
+    "texto": "O PIB caiu 0,4% no 3.º trimestre, a primeira quebra desde 2021, e a inflação de 4,63% passa o teto da meta. O banco central decide quarta-feira.",
+    "tipo": "noticia",
+    "titulo": "Economia brasileira encolhe com juros nos 13,75%"
+   },
+   {
+    "foto": "house keys on table",
+    "tag": "Crédito casa",
+    "texto": "O BCE já subiu os juros duas vezes este ano e o mercado espera nova subida a 16 e 17 de dezembro. A Euribor a 6 meses, a mais usada no crédito à habitação, estava em 3,057%.",
+    "tipo": "noticia",
+    "titulo": "Euribor a 6 meses fecha novembro nos 3,06%"
+   },
+   {
+    "foto": "stock exchange trading screens",
+    "tag": "Empresas",
+    "texto": "A Broadcom prevê cerca de 34,8 mil milhões de dólares de receitas, mais 93%. O Costco reporta quinta-feira, depois de vendas de 74,36 mil milhões em novembro (+12,7%).",
+    "tipo": "noticia",
+    "titulo": "Semana de contas: Broadcom, Adobe e Costco"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Investing.com, 07/12/2026",
+    "url": "https://www.investing.com/news/stock-market-news/fed-decision-and-cpi-key-economic-events-for-the-week-of-dec-811-2026-93CH-5071731"
+   },
+   {
+    "title": "StockTitan, 08/12/2026",
+    "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026"
+   },
+   {
+    "title": "Nation Thailand, 12/2026",
+    "url": "https://www.nationthailand.com/news/world/40074120"
+   },
+   {
+    "title": "Al-Monitor, 02/12/2026",
+    "url": "https://www.al-monitor.com/originals/2026/12/oil-breaches-96-hormuz-tensions-unsettle-markets-despite-supply-gains"
+   },
+   {
+    "title": "Rio Times, 07/12/2026",
+    "url": "https://www.riotimesonline.com/brazil-economy-2026-state-of/"
+   },
+   {
+    "title": "ComparaJá, 02/12/2026",
+    "url": "https://www.comparaja.pt/credito-habitacao/noticias/euribor-medias-de-novembro-2026-voltam-a-subir"
+   },
+   {
+    "title": "Dinheiro Vivo (Lusa), 04/12/2026",
+    "url": "https://dinheirovivo.dn.pt/economia/gasleo-sobe-15-cntimos-e-gasolina-4-cntimos-na-prxima-semana"
+   },
+   {
+    "title": "CryptoTicker, 07/12/2026",
+    "url": "https://cryptoticker.io/en/crypto-market-december-7-2026/"
+   },
+   {
+    "title": "Motley Fool, 06/12/2026",
+    "url": "https://www.fool.com/investing/2026/12/06/nvidia-s-q-10-report-is-late-here-s-what-you-need-to-know/"
+   },
+   {
+    "title": "TIKR, 24/11/2026",
+    "url": "https://www.tikr.com/blog/tesla-spacex-talks-are-moving-at-warp-speed-spacexs-ipo-lock-up-ends-dec-8"
+   },
+   {
+    "title": "FXStreet, 04/12/2026",
+    "url": "https://www.fxstreet.com/news/rbi-set-to-raise-interest-rates-in-december-with-hike-size-in-focus-202612040030"
+   }
+  ],
+  "summary": "Um petroleiro que bate numa mina no Golfo Pérsico pode acabar no teu depósito de combustível: em novembro o petróleo caiu quase 19%, mas na primeira semana de dezembro voltou a subir com novos ataques no Estreito de Ormuz, e em Portugal a gasolina ronda 1,86 € por litro. Os bancos centrais continuam a ditar o custo do dinheiro: a Fed decide amanhã, o BCE reúne-se a 16 e 17 de dezembro e a Euribor a 6 meses está perto de 3,06%, o que pesa nas prestações da casa com taxa variável. Do outro lado do Atlântico, o Brasil mostra que juros altos travam a economia: o PIB recuou 0,4% no 3.º trimestre. Nas empresas, a semana traz contas da Broadcom, da Adobe e do Costco, que dizem muito sobre a procura por inteligência artificial e sobre o consumo.",
+  "themes": [
+   {
+    "t": "Ormuz: o petróleo sobe e desce como um elevador",
+    "txt": "O Brent perdeu quase 19% em novembro, o primeiro mês de queda desde junho, porque os países do Golfo continuaram a exportar, cerca de 12,5 milhões de barris por dia na semana até 27 de novembro. A 2 de dezembro o Brent voltou a passar os 96 dólares depois de a Guarda Revolucionária iraniana dizer que cinco petroleiros bateram em minas. Em Portugal, a estimativa do ACP aponta para a gasolina a 1,858 €/litro e o gasóleo a 1,994 €/litro esta semana, depois de várias semanas a descer."
+   },
+   {
+    "t": "Brasil encolhe e Índia acelera, os dois com preços altos",
+    "txt": "O PIB do Brasil caiu 0,4% no 3.º trimestre, a primeira quebra desde 2021, com a Selic nos 13,75% e a inflação em 4,63%, acima do teto da meta. O real perdeu valor depois das eleições (de 5,04 para 5,97 por dólar em um mês, 5,71 a 4 de dezembro) e o banco central decide quarta-feira. Na Índia o cenário é o inverso na atividade, com um crescimento de 7,9% no 3.º trimestre, mas a inflação de 6,09% em outubro está acima da banda de tolerância; o banco central decidiu a 4 de dezembro, com 31 de 40 economistas a esperarem uma subida de 0,25 pontos."
+   },
+   {
+    "t": "Euribor: nem toda a prestação sobe ao mesmo tempo",
+    "txt": "O BCE subiu os juros em junho (a primeira vez desde 2023) e a 10 de setembro, manteve em outubro, e o mercado espera nova subida a 16 e 17 de dezembro. A 30 de novembro a Euribor estava em 2,789% a 3 meses, 3,057% a 6 meses e 3,331% a 12 meses, e as médias de novembro subiram nos três prazos. Quem tem crédito da casa sente isto só na data de revisão do contrato, e o prazo de 6 meses é o mais usado, em cerca de 40% dos créditos."
+   },
+   {
+    "t": "EUA: três dias que decidem o preço do dinheiro",
+    "txt": "A Fed anuncia quarta-feira, às 19h de Lisboa, a decisão sobre os juros: o mercado conta com uma subida de 0,25 pontos, para 4%–4,25%, e a conferência de imprensa do presidente Kevin Warsh é o momento a seguir. Na quinta saem os preços de novembro, com a inflação de base prevista em 2,9% ao ano, contra 2,6% antes. A Nova Zelândia e o Canadá devem subir juros esta semana, a Austrália deve manter nos 4,85% e a Suíça fica em 0%."
+   },
+   {
+    "t": "Semana de contas: chips, software e supermercados",
+    "txt": "A Synopsys apresenta hoje contas depois do fecho e a Lululemon também, com lucro esperado de 0,98 dólares por ação, contra 2,59 há um ano. Na quarta é a vez da Broadcom, que apontou para cerca de 34,8 mil milhões de dólares de receitas (mais 93%), e da Adobe, na estreia do novo presidente executivo. Na quinta, o Costco, que já disse ter vendido 74,36 mil milhões de dólares em novembro, mais 12,7%, é um bom termómetro do consumo."
+   },
+   {
+    "t": "Cripto: recupera, mas o medo domina",
+    "txt": "A bitcoin tocou perto de 40 800 dólares no sábado, depois de mais de 4 mil milhões de dólares em posições alavancadas fecharem à força, e recuperou para cerca de 48 300 dólares. Continua 62% abaixo do máximo de 126 080 dólares de 6 de outubro de 2025, os fundos americanos tiveram saídas de cerca de 1,8 mil milhões na semana e o índice de medo e ganância estava em 6 em 100. Quem pensa em cripto deve lembrar que é muito volátil e que se pode perder grande parte do valor."
+   }
+  ]
+ },
+ {
   "asOf": "2026-12-07T08:00:00Z",
   "capa_foto": "stock exchange trading screens",
   "capa_titulo": "Fed e BCE preparam subida de juros e bitcoin cai",
@@ -5684,88 +5874,6 @@
    {
     "t": "Energia e defesa",
     "txt": "Petróleo e gás lideraram a semana (+2,4% a +3,1% nos setores) com as tensões no Golfo. A defesa também subiu: a Lockheed ganhou cerca de 10% com uma carteira de encomendas recorde."
-   }
-  ]
- },
- {
-  "asOf": "2026-10-25T15:30:00Z",
-  "ideas": [
-   {
-    "market": "NYSE (ADR)",
-    "name": "Taiwan Semiconductor",
-    "risks": "Concentração geopolítica em Taiwan, volatilidade dos semicondutores e sobreposição com a NVIDIA que já tens.",
-    "sources": [
-     {
-      "title": "Yahoo Finance/Zacks, 09/10/2026",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/october-market-outlook-3-sectors-180000664.html"
-     }
-    ],
-    "thesis": "Fabrica os chips de IA de quase todo o setor; receitas de julho e agosto +44,7% e +53,3% face ao ano anterior. Zacks Rank #2 (comprar).",
-    "ticker": "TSM"
-   },
-   {
-    "market": "NYSE",
-    "name": "Entergy",
-    "risks": "Custos de financiamento mais altos com juros elevados; regulação.",
-    "sources": [
-     {
-      "title": "Yahoo Finance/Zacks, 09/10/2026",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/october-market-outlook-3-sectors-180000664.html"
-     }
-    ],
-    "thesis": "Utility regulada dos EUA com plano de 67 mil milhões de dólares de investimento em 2026–2029 para servir centros de dados e eletrificação; perfil parecido com a NEE e a WTRG que já tens. Zacks Rank #2.",
-    "ticker": "ETR"
-   },
-   {
-    "market": "NYSE",
-    "name": "HF Sinclair",
-    "risks": "Margens de refinação muito voláteis; uma descida rápida do petróleo ou acordo com o Irão inverte o tema.",
-    "sources": [
-     {
-      "title": "Yahoo Finance/Zacks, 09/10/2026",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/october-market-outlook-3-sectors-180000664.html"
-     },
-     {
-      "title": "Newsquawk, 23/10/2026",
-      "url": "https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---23rd-october-2026"
-     }
-    ],
-    "thesis": "Refinadora que beneficia do petróleo e combustíveis caros; a estimativa de lucro por ação de 2026 subiu 6,02 dólares para 18,15 em 60 dias. Zacks Rank #1.",
-    "ticker": "DINO"
-   }
-  ],
-  "next": "segunda-feira de manhã",
-  "sources": [
-   {
-    "title": "Oppenheimer · Shake, Wobble, and Roll (19/10/2026)",
-    "url": "https://www.oppenheimer.com/news-media/2026/market-strategy/10-19-2026"
-   },
-   {
-    "title": "Newsquawk European Market Wrap (23/10/2026)",
-    "url": "https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---23rd-october-2026"
-   },
-   {
-    "title": "Yahoo Finance/Zacks · October Market Outlook (09/10/2026)",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/october-market-outlook-3-sectors-180000664.html"
-   }
-  ],
-  "summary": "Os mercados estão numa pausa dentro de um ano positivo: o S&P 500 caiu 1,9% na semana de 16/10 mas sobe 11,9% em 2026, e a Oppenheimer mantém o alvo de 8100 pontos para o fim do ano com lucros de 2026 a crescer 35,8%. Os riscos imediatos são a inflação nos EUA, o petróleo acima de 100 dólares e as tensões com o Irão; na Europa, a França entrou em contração e a Moody's pode cortar o rating. Na próxima semana há decisão da Fed e o indicador de inflação PCE.",
-  "themes": [
-   {
-    "t": "Inteligência artificial",
-    "txt": "Continua a puxar pelos lucros (a NVIDIA cresceu 106% nas receitas do trimestre), mas os semicondutores estão voláteis: o índice SOX caiu 6,7% a 22/10."
-   },
-   {
-    "t": "Energia",
-    "txt": "Com o Brent entre 112 e 115 dólares e o Estreito de Ormuz perturbado, refinadoras e produtoras com custos disciplinados beneficiam."
-   },
-   {
-    "t": "Utilities",
-    "txt": "A procura elétrica dos centros de dados dá lucros mais previsíveis; o risco são juros altos por mais tempo."
-   },
-   {
-    "t": "Europa",
-    "txt": "Mais fraca: PMI da zona euro abaixo do esperado, França em contração, luxo pressionado pela China (Kering −16% a 23/10)."
    }
   ]
  }

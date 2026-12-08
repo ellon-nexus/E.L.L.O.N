@@ -1,6 +1,17 @@
 {
- "asOf": "2026-12-07",
+ "asOf": "2026-12-08",
  "events": [
+  {
+   "d": "2026-12-09",
+   "est": true,
+   "k": "earnings",
+   "src": {
+    "title": "Motley Fool, 06/12/2026",
+    "url": "https://www.fool.com/investing/2026/12/06/nvidia-s-q-10-report-is-late-here-s-what-you-need-to-know/"
+   },
+   "t": "NVDA",
+   "txt": "Prazo previsto para a entrega do relatório trimestral (10-Q), adiado por causa de uma investigação do conselho."
+  },
   {
    "d": "2026-12-15",
    "k": "ex",
