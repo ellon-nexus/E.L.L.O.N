@@ -1,16 +1,15 @@
 {
- "asOf": "2026-12-08",
+ "asOf": "2026-12-09",
  "events": [
   {
    "d": "2026-12-09",
-   "est": true,
    "k": "earnings",
    "src": {
-    "title": "Motley Fool, 06/12/2026",
-    "url": "https://www.fool.com/investing/2026/12/06/nvidia-s-q-10-report-is-late-here-s-what-you-need-to-know/"
+    "title": "StockTitan, 04/12/2026",
+    "url": "https://www.stocktitan.net/articles/nvidia-late-10-q-material-weaknesses-december-2026"
    },
    "t": "NVDA",
-   "txt": "Prazo previsto para a entrega do relatório trimestral (10-Q), adiado por causa de uma investigação do conselho."
+   "txt": "Prazo para entregar o relatório trimestral (10-Q), adiado a 4/12 com cinco dias de tolerância; a Nvidia diz que pretende entregá-lo até hoje."
   },
   {
    "d": "2026-12-15",
@@ -40,7 +39,7 @@
     "url": "https://finviz.com/news/420493/137th-common-stock-monthly-dividend-increase-declared-by-realty-income"
    },
    "t": "O",
-   "txt": "Pagamento do dividendo mensal de 0,2740 $ por ação."
+   "txt": "Pagamento do dividendo mensal de 0,2740 $ por ação (registo a 30/11)."
   },
   {
    "d": "2026-12-21",

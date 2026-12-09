@@ -1,5 +1,203 @@
 [
  {
+  "asOf": "2026-12-09T07:30:00Z",
+  "capa_foto": "federal reserve building",
+  "capa_titulo": "Fed sobe juros hoje e a Ásia treme",
+  "id": "2026-12-09",
+  "ideas": [
+   {
+    "market": "Nova Iorque (ETF)",
+    "name": "Global X Cybersecurity ETF",
+    "risks": "Um salto de um dia não é uma tendência: a fonte não indica a causa de várias subidas, o setor é muito volátil e a subida dos juros pode pesar nas avaliações.",
+    "sources": [
+     {
+      "title": "VistaPGlobal, 08/12/2026",
+      "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+     }
+    ],
+    "tag": "Cibersegurança",
+    "thesis": "Subiu cerca de 5% a 6% na terça-feira, num dia em que o software e a cibersegurança lideraram Wall Street: a Okta ganhou cerca de 10%, a CrowdStrike cerca de 6%, a Palo Alto quase 5% e a SailPoint cerca de 11% depois de subir a previsão de resultado operacional. Um ETF reparte o risco por várias empresas do setor.",
+    "ticker": "BUG"
+   },
+   {
+    "market": "Nova Iorque (Índia)",
+    "name": "iShares MSCI India ETF",
+    "risks": "A inflação está acima do limite de tolerância, juros mais altos podem travar o crédito e o consumo, e o valor em euros depende do câmbio da rupia e do dólar.",
+    "sources": [
+     {
+      "title": "Moneylife, 04/12/2026",
+      "url": "https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html"
+     }
+    ],
+    "tag": "ETF · Índia",
+    "thesis": "A Índia cresceu 7,9% entre julho e setembro e o banco central subiu a previsão do ano para 7,5%, mesmo depois de ter subido os juros de 5,5% para 6% a 4 de dezembro para travar uma inflação de 6,1%. É uma das economias grandes que crescem mais depressa.",
+    "ticker": "INDA"
+   },
+   {
+    "market": "Nasdaq",
+    "name": "Alphabet",
+    "risks": "O investimento em IA é muito pesado, a ação reage com força às notícias do setor e um dividendo pequeno dá pouco rendimento enquanto se espera.",
+    "sources": [
+     {
+      "title": "VistaPGlobal, 08/12/2026",
+      "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+     }
+    ],
+    "tag": "Tecnologia",
+    "thesis": "No 3.º trimestre as receitas subiram 25% para 127,6 mil milhões de dólares e o resultado operacional 30%, para 40,6 mil milhões, com as receitas do Google Cloud a mais do que duplicarem. A ação cotava perto de 284,55 dólares na terça-feira.",
+    "ticker": "GOOGL"
+   },
+   {
+    "market": "Nova Iorque (ETF)",
+    "name": "SPDR Gold Shares",
+    "risks": "O ouro não paga dividendos nem juros, pode cair quando os juros reais sobem e o ETF é em dólares, por isso o valor em euros também varia com o câmbio.",
+    "sources": [
+     {
+      "title": "Wisevoter, 09/12/2026",
+      "url": "https://wisevoter.com/world/2026/12/09/asian-stocks-fall-ahead-fed-december-decision"
+     }
+    ],
+    "tag": "Ouro",
+    "thesis": "O ouro negoceia perto de 3750 dólares por onça, quase sem mexer, num dia em que o mercado dá como feita a subida dos juros da Fed e em que os analistas avisam que uma escalada entre os EUA e o Irão pode abalar os mercados. Serve de contrapeso a uma carteira só de ações.",
+    "ticker": "GLD"
+   },
+   {
+    "market": "Cripto",
+    "name": "Ether",
+    "risks": "É muito volátil, podes perder grande parte do valor, não paga dividendos e as saídas dos fundos mostram que os compradores ainda não voltaram; o receio de que a IA ameace a criptografia também pesa.",
+    "sources": [
+     {
+      "title": "BitcoinWorld, 09/12/2026",
+      "url": "https://bitcoinworld.co.in/ethereum-1400-rebound-etf-outflows/"
+     },
+     {
+      "title": "Cointelegraph, 07/12/2026",
+      "url": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision"
+     }
+    ],
+    "tag": "Cripto",
+    "thesis": "Valia cerca de 1417 dólares a 8 de dezembro, menos 26% em novembro e menos 15% desde 1 de dezembro, com 15 sessões seguidas de saídas nos fundos cotados (33,6 milhões de dólares a 7/12). O RSI de 14 dias está em 27,7, abaixo de 30, o que os analistas chamam sobrevenda.",
+    "ticker": "ETH"
+   }
+  ],
+  "legenda": "A Reserva Federal dos EUA decide esta noite, às 19h de Lisboa, e o mercado conta com uma subida dos juros para 4%–4,25%. A Ásia abriu em baixa, com a bolsa de Taiwan abalada por um aviso da Nvidia sobre exportações de chips. O petróleo desce para perto dos 91 dólares, mas sem acordo à vista entre o Irão e os EUA. Na Índia, os juros subiram para 6% para travar a inflação. Desliza para veres o que muda no teu dia a dia.\n\n#economia #mercados #juros #fed #petroleo #india #chips #markets #economy #interestrates",
+  "next": "amanhã de manhã",
+  "slides": [
+   {
+    "foto": "marble columns government building",
+    "tag": "Juros",
+    "texto": "A Fed anuncia às 19h de Lisboa e o mercado dá cerca de 95% de hipóteses de subida de 0,25 pontos, para 4%–4,25%. Com os juros dos EUA a subir, o dinheiro fica mais caro também para o resto do mundo.",
+    "tipo": "noticia",
+    "titulo": "Fed decide esta noite: subida quase certa"
+   },
+   {
+    "foto": "semiconductor wafer close up",
+    "tag": "Chips",
+    "texto": "A bolsa de Taiwan chegou a perder 5% na segunda-feira, depois de a Nvidia dizer que revê se as exportações de chips cumprem as regras dos EUA. Hoje, a Coreia do Sul e o Japão recuam mais de 1%.",
+    "tipo": "noticia",
+    "titulo": "Taiwan cai até 5% com aviso sobre chips"
+   },
+   {
+    "foto": "mumbai skyline at dusk",
+    "tag": "Índia",
+    "texto": "O banco central indiano subiu os juros 0,5 pontos a 4 de dezembro: a inflação chegou a 6,1% em outubro, puxada por comida e combustíveis, mesmo com a economia a crescer 7,9% entre julho e setembro.",
+    "tipo": "noticia",
+    "titulo": "Índia sobe juros para 6% para travar os preços"
+   },
+   {
+    "foto": "oil refinery at dusk",
+    "tag": "Petróleo",
+    "texto": "O Brent caiu mais de 4% na semana passada, com as reservas de petróleo dos EUA no máximo de dois meses. Sem acordo entre o Irão e os EUA sobre Ormuz, o preço dos combustíveis pode voltar a subir de repente.",
+    "tipo": "noticia",
+    "titulo": "Petróleo perto dos 91 dólares, mas sem paz à vista"
+   },
+   {
+    "foto": "gold coin on dark table",
+    "tag": "Cripto",
+    "texto": "A bitcoin tocou os 40 900 dólares no sábado, o nível mais baixo desde janeiro de 2024, e vale cerca de 46% menos do que no início do ano. O índice de medo está em 3 em 100. É um ativo muito volátil.",
+    "tipo": "noticia",
+    "titulo": "Cripto em medo extremo: bitcoin perto de 47 mil dólares"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Kiplinger · December Fed Meeting (08/12/2026)",
+    "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+   },
+   {
+    "title": "StockTitan · Nvidia atrasa o 10-Q (04/12/2026)",
+    "url": "https://www.stocktitan.net/articles/nvidia-late-10-q-material-weaknesses-december-2026"
+   },
+   {
+    "title": "VistaPGlobal · Resumo de Wall Street (08/12/2026)",
+    "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+   },
+   {
+    "title": "Wisevoter · Bolsas asiáticas (09/12/2026)",
+    "url": "https://wisevoter.com/world/2026/12/09/asian-stocks-fall-ahead-fed-december-decision"
+   },
+   {
+    "title": "Morningstar/Dow Jones · Taiwan (07/12/2026)",
+    "url": "https://www.morningstar.com/news/dow-jones/202612061131/taiwan-stocks-fall-after-nvidia-says-re-evaluating-shipments"
+   },
+   {
+    "title": "The Standard (Hong Kong) · Wall Street (08/12/2026)",
+    "url": "https://www.thestandard.com.hk/finance/article/350704/Wall-Street-drops-as-AI-growth-worries-mount-Tesla-tumbles"
+   },
+   {
+    "title": "Moneylife (Índia) · RBI sobe juros (04/12/2026)",
+    "url": "https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html"
+   },
+   {
+    "title": "BabyPips · Japão e Banco do Japão (20/11/2026)",
+    "url": "https://www.babypips.com/analysis/headline-japan-gdp-stall-boj-december-hike-2026-11-20"
+   },
+   {
+    "title": "The Irish Times · BCE (15/11/2026)",
+    "url": "https://www.irishtimes.com/business/2026/11/15/markets-still-pricing-in-two-more-ecb-rate-hikes/"
+   },
+   {
+    "title": "ComparaJá (Lusa) · Euribor e BCE (02/12/2026)",
+    "url": "https://www.comparaja.pt/credito-habitacao/noticias/euribor-medias-de-novembro-2026-voltam-a-subir"
+   },
+   {
+    "title": "Times of Israel/AFP · EUA, Irão e Ormuz (01/12/2026)",
+    "url": "https://www.timesofisrael.com/qatar-touts-efforts-to-revive-us-iran-talks-despite-months-long-deadlock/amp/"
+   },
+   {
+    "title": "BP Money (Brasil) · Agenda da semana, Copom (06/12/2026)",
+    "url": "https://bpmoney.com.br/economia/ultima-super-quarta-2026-copom-fed-ipca-agenda-semana/"
+   }
+  ],
+  "summary": "Esta noite, às 19h de Lisboa, a Reserva Federal dos EUA anuncia uma subida dos juros que o mercado dá como quase certa (cerca de 95%), de 3,75%–4% para 4%–4,25%, e isso conta para qualquer pessoa com crédito ou poupanças, porque os juros americanos puxam os de todos os outros. Ao mesmo tempo, o susto da inteligência artificial mudou de continente: a Nvidia adiou o relatório trimestral (o prazo acaba hoje) e disse estar a rever o cumprimento das regras de exportação de chips em Taiwan, a bolsa taiwanesa chegou a cair 5% na segunda-feira e esta manhã a Coreia do Sul e o Japão perdem mais de 1%. Em Wall Street houve alívio ontem, com o S&P 500 a subir 0,48% para 7257 pontos graças ao software e à cibersegurança. O petróleo, pelo contrário, acalmou: o Brent ronda os 91 dólares, depois de cair mais de 4% na semana passada, o que dá algum descanso às bombas de gasolina, enquanto o BCE reúne-se a 16 e 17 de dezembro com nova subida de juros em cima da mesa.",
+  "themes": [
+   {
+    "t": "Fed: a noite em que o dinheiro fica mais caro",
+    "txt": "A decisão sai às 14h em Nova Iorque (19h em Lisboa) e a conferência de imprensa do presidente Kevin Warsh meia hora depois. A inflação nos EUA está nos 3,8% ao ano (PCE de outubro), mas o emprego fraquejou: a economia perdeu 6000 postos de trabalho em novembro e o desemprego está nos 4%. O Presidente Trump pede uma descida «gigante» dos juros, o que torna a reação ao anúncio ainda mais difícil de prever. Amanhã saem os preços de novembro, e o juro a 10 anos já está nos 5%, o que encarece crédito e dívida em todo o mundo."
+   },
+   {
+    "t": "Taiwan e Nvidia: um aviso sobre exportações abala a Ásia",
+    "txt": "A bolsa de Taiwan chegou a cair 5% na segunda-feira, depois de a Nvidia dizer que está a «reavaliar» envios de produtos controlados a partir da ilha para garantir que cumprem as regras dos EUA. A TSMC perdeu 3,5% e fornecedores como a ASE (−5,2%) ou a King Yuan (mais de −9%) caíram ainda mais, num índice que já acumula perto de 18% de perdas no trimestre. Hoje as bolsas da Coreia do Sul (−1,4%), Taiwan (−1,1%), Japão (−1,2%) e Hong Kong (−0,8%) abriram em baixa, e nos EUA o Departamento de Justiça revelou uma acusação por desvio de servidores com chips da Nvidia para a China. Para o consumidor, o risco é que qualquer estrangulamento nos chips acabe, mais tarde, em preços mais altos de telemóveis, computadores e carros."
+   },
+   {
+    "t": "Índia: juros sobem meio ponto para travar a inflação",
+    "txt": "O banco central indiano subiu a taxa de referência de 5,5% para 6% a 4 de dezembro, depois de a inflação ter chegado a 6,1% em outubro, acima do limite de tolerância de 6%, com a comida e os combustíveis a pesar mais. A economia cresce depressa (7,9% entre julho e setembro, e a previsão para o ano foi subida para 7,5%), por isso o banco central pode dar-se ao luxo de travar. Para as famílias indianas isso significa crédito mais caro, e para o resto do mundo é um sinal de que a inflação de alimentos e energia continua a ser um problema global."
+   },
+   {
+    "t": "Japão e Europa: dois bancos centrais a caminho de subir",
+    "txt": "O Banco do Japão reúne-se a 17 e 18 de dezembro e, segundo uma sondagem da Reuters de 18 de novembro, 86% dos economistas esperam uma subida de 1,25% para 1,5%, mesmo depois de a economia ter estagnado no 3.º trimestre (−0,1% em termos anualizados, a primeira contração em um ano). Na Europa, a economia cresceu 0,4% no mesmo trimestre, a inflação ronda o dobro da meta de 2% e os mercados contam com pelo menos mais duas subidas do BCE, a primeira na reunião de 16 e 17 de dezembro. Em Portugal, onde cerca de 40% dos créditos à habitação com taxa variável estão indexados à Euribor a 6 meses, cada subida do BCE acaba por chegar à prestação na data de revisão."
+   },
+   {
+    "t": "Médio Oriente: o petróleo cede, a paz continua por fazer",
+    "txt": "O Brent fechou ontem nos 90,75 dólares e o crude americano nos 82,29, depois de uma semana de quedas, com os receios de excesso de oferta de volta e as reservas dos EUA no máximo de dois meses. A diplomacia continua parada: o Qatar e o Paquistão tentam reanimar as conversas entre os EUA e o Irão, mas o desacordo sobre o Estreito de Ormuz mantém-se, e na semana passada dois petroleiros bateram em minas. Um analista do Commonwealth Bank da Austrália avisa que uma escalada pode levar o Brent aos 100–115 dólares, enquanto um acordo nos próximos três a seis meses o faria descer."
+   },
+   {
+    "t": "Cripto: medo extremo e o ether a sofrer mais",
+    "txt": "A bitcoin tocou os 40 900 dólares no sábado, o nível mais baixo desde janeiro de 2024, e recuperou para cerca de 47 700 dólares, mas continua cerca de 46% abaixo do início do ano; os fundos americanos de bitcoin tiveram saídas de cerca de 1,8 mil milhões na semana e o índice de medo e ganância está em 3 em 100. O ether valia perto de 1417 dólares ontem, menos 26% em novembro e menos 15% desde 1 de dezembro, com 15 sessões seguidas de saídas nos fundos. Uma preocupação nova pesa no setor: o receio de que avanços da inteligência artificial ameacem a criptografia que protege estas moedas, ainda sem provas de que isso seja possível. Lembra-te de que a cripto é muito volátil e que se pode perder grande parte do valor."
+   }
+  ]
+ },
+ {
   "asOf": "2026-12-08T09:00:00Z",
   "capa_foto": "oil tanker at sea",
   "capa_titulo": "Ormuz, juros e Brasil: o que muda no teu bolso",
@@ -5697,183 +5895,6 @@
    {
     "t": "Cripto",
     "txt": "A bitcoin está perto dos 80 mil dólares, com a terceira semana seguida de quedas. Os ETF de bitcoin tiveram entradas líquidas de cerca de 301 milhões na semana de 19 a 23/10; os de ether perderam cerca de 221 milhões."
-   }
-  ]
- },
- {
-  "asOf": "2026-10-26T07:38:35Z",
-  "ideas": [
-   {
-    "market": "Borsa Italiana (ADR na NYSE)",
-    "name": "Eni",
-    "risks": "Os lucros dependem muito do preço do petróleo; a política de recompra só vale até 90 dólares por barril e a química (Versalis) dá prejuízo.",
-    "sources": [
-     {
-      "title": "Eni · resultados do 3.º trimestre, 23/10/2026",
-      "url": "https://www.eni.com/en-IT/media/press-release/2026/10/2026-third-quarter-results.html"
-     }
-    ],
-    "tag": "Energia",
-    "thesis": "Lucro ajustado de 2,8 mil milhões de euros no 3.º trimestre, mais do dobro de há um ano, e produção +7%. Subiu a recompra de ações de 2026 para 3,8 mil milhões e paga um dividendo extraordinário de 0,46 € a 9/12, além do ordinário de 1,1 € (+5%).",
-    "ticker": "ENI"
-   },
-   {
-    "market": "Bolsa de Madrid",
-    "name": "Iberdrola",
-    "risks": "Os custos financeiros subiram 45% com os juros mais altos do BCE e a dívida líquida aumentou para 54,6 mil milhões.",
-    "sources": [
-     {
-      "title": "Iberdrola · apresentação dos 9 meses, 21/10/2026",
-      "url": "https://www.iberdrola.com/documents/20125/6230700/results-269M.pdf"
-     }
-    ],
-    "tag": "Utilities",
-    "thesis": "Lucro ajustado de 5141 milhões de euros nos 9 meses (+8,8%), puxado pelas redes elétricas (+15% no EBITDA). Investiu 10 087 milhões (+13%), subiu a meta de lucro de 2026 para mais de 10% e o dividendo intercalar para 0,275 € (+8,7%).",
-    "ticker": "IBE"
-   },
-   {
-    "market": "NYSE",
-    "name": "Philip Morris International",
-    "risks": "Custos de energia mais altos com o conflito no Médio Oriente, regulação (ex.: proibição de sabores na Polónia) e litígios.",
-    "sources": [
-     {
-      "title": "Philip Morris · resultados do 3.º trimestre (SEC), 21/10/2026",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001413329/000162828026066596/earningsreleasepm-ex991xq3.htm"
-     }
-    ],
-    "tag": "Dividendos",
-    "thesis": "Receitas de 11,4 mil milhões de dólares no 3.º trimestre (+7,1% orgânico) e produtos sem fumo já acima de 40% das vendas. Subiu o dividendo 8,8% para 1,60 dólares por trimestre.",
-    "ticker": "PM"
-   },
-   {
-    "market": "NYSE",
-    "name": "Elevance Health",
-    "risks": "Perdeu 487 mil membros num ano; custos médicos e mudanças nas regras do Medicaid e Medicare podem pesar.",
-    "sources": [
-     {
-      "title": "Yahoo Finance, 21/10/2026",
-      "url": "https://finance.yahoo.com/healthcare/articles/elevance-health-shares-rise-third-135355030.html"
-     }
-    ],
-    "tag": "Saúde",
-    "thesis": "Lucro ajustado de 6,99 dólares por ação no 3.º trimestre, contra 4,70 esperados, e meta de 2026 subida para pelo menos 29 dólares. Diz estar confiante em pelo menos 12% de crescimento do lucro em 2027.",
-    "ticker": "ELV"
-   },
-   {
-    "market": "NYSE",
-    "name": "Northrop Grumman",
-    "risks": "A margem operacional caiu 0,5 pontos e a meta não conta com uma paralisação prolongada do governo dos EUA ou cortes no orçamento.",
-    "sources": [
-     {
-      "title": "Northrop Grumman · resultados do 3.º trimestre (SEC), 20/10/2026",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001133421/000113342126000037/noc-09302026xearningsrelea.htm"
-     }
-    ],
-    "tag": "Defesa",
-    "thesis": "Vendas de 11 122 milhões de dólares no 3.º trimestre (+7%) e carteira de encomendas recorde de 109 597 milhões (+15% desde o fim de 2025). Subiu a meta de lucro por ação de 2026 para 29,35–29,75 dólares.",
-    "ticker": "NOC"
-   },
-   {
-    "market": "Nasdaq",
-    "name": "First Trust NASDAQ Cybersecurity ETF",
-    "risks": "Um inquérito não são resultados; depois das subidas da semana as avaliações estão altas.",
-    "sources": [
-     {
-      "title": "24/7 Wall St., 23/10/2026",
-      "url": "https://247wallst.com/investing/2026/10/23/cybersecurity-stocks-rise-as-evercore-survey-flags-strengthening-demand-okta-crowdstrike-and-palo-alto-climb-4/"
-     }
-    ],
-    "tag": "Cibersegurança",
-    "thesis": "Um inquérito da Evercore ISI a parceiros do setor não vê «nenhum precipício na procura», com gastos em segurança de dados e IA, identidade e cloud. Okta, CrowdStrike e Palo Alto subiram 4% a 23/10; um ETF dilui o risco de escolher uma só empresa.",
-    "ticker": "CIBR"
-   },
-   {
-    "market": "Bolsa de Londres (ADR na NYSE)",
-    "name": "Barclays",
-    "risks": "Prevê perdas com crédito no topo do intervalo de 0,50%–0,60% em 2026 e está exposto ao consumo no Reino Unido e nos EUA.",
-    "sources": [
-     {
-      "title": "Barclays · resultados do 3.º trimestre (SEC), 22/10/2026",
-      "url": "https://www.sec.gov/Archives/edgar/data/0000312069/000165495426009079/a9532z.htm"
-     }
-    ],
-    "tag": "Bancos",
-    "thesis": "Lucro antes de impostos de 2322 milhões de libras no 3.º trimestre (+12%) e rentabilidade (RoTE) de 11,7%. Anunciou nova recompra de 500 milhões e já distribuiu 2,8 mil milhões no ano (+46%); diversifica o BCP que já tens.",
-    "ticker": "BARC"
-   }
-  ],
-  "next": "segunda-feira de manhã",
-  "sources": [
-   {
-    "title": "Gotrade · Week Ahead: Fed Decision, US GDP and Big Tech Earnings (26/10/2026)",
-    "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-10-26/"
-   },
-   {
-    "title": "TradingKey · US Stock Weekly Report (26/10/2026)",
-    "url": "https://tradingkey.com/tools/market-update/us-stock-market-this-week-20261026"
-   },
-   {
-    "title": "Babypips · Fundies Cheat Sheet, Oct 26–30 (25/10/2026)",
-    "url": "https://www.babypips.com/analysis/fundies-cheat-sheet-2026-10-26-fed-big-tech-oil-saudi"
-   },
-   {
-    "title": "Schaeffer's · The Week Ahead (22/10/2026)",
-    "url": "https://www.schaeffersresearch.com/content/news/2026/10/22/the-week-ahead-wall-street-awaits-october-fed-decision"
-   },
-   {
-    "title": "Benzinga · Mike Wilson, Morgan Stanley (20/10/2026)",
-    "url": "https://www.benzinga.com/markets/prediction-markets/26/10/62475470/mike-wilson-market-correction-sp500-8500"
-   },
-   {
-    "title": "investingLive · BCE e Morgan Stanley (26/10/2026)",
-    "url": "https://investinglive.com/central-banks/ecb-set-to-hold-at-2-50-as-morgan-stanley-sees-december-as-natural-moment-for-next-hike/"
-   },
-   {
-    "title": "Diário de Coimbra · prestações de novembro (21/10/2026)",
-    "url": "https://www.diariocoimbra.pt/2026/10/21/novembro-trara-aumento-nas-prestacoes-da-habitacao-mesmo-com-estabilizacao-das-euribor/"
-   },
-   {
-    "title": "idealista · Euribor de outubro 2026",
-    "url": "https://www.idealista.pt/news/euribor/mensal/mes-atual/"
-   },
-   {
-    "title": "ComparaJá · Euribor hoje (25/10/2026)",
-    "url": "https://www.comparaja.pt/credito-habitacao/euribor-hoje"
-   },
-   {
-    "title": "SpaceX · resultados do 3.º trimestre (20/10/2026)",
-    "url": "https://s21.q4cdn.com/184289198/files/content_files/SpaceX-Reports-Third-Quarter-2026-Results.pdf"
-   },
-   {
-    "title": "NextEra Energy · resultados do 3.º trimestre (SEC, 21/10/2026)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0000753308/000075330826000077/neeq32026exhibit99.htm"
-   },
-   {
-    "title": "Comcast · resultados do 3.º trimestre (SEC, 22/10/2026)",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001166691/000162828026066783/ex991-9302026.htm"
-   },
-   {
-    "title": "RTTNews/Reuters · encomendas chinesas à NVIDIA (20/10/2026)",
-    "url": "https://www.rttnews.com/3700721/bytedance-alibaba-tencent-order-over-35-bln-of-nvidia-chips-reports.aspx?type=alleco"
-   }
-  ],
-  "summary": "Semana mista em Wall Street: o S&P 500 fechou a 7623,68 pontos, cerca de 0,5% abaixo da semana anterior, com o juro a 10 anos dos EUA perto dos 5% e o petróleo acima dos 100 dólares. A época de resultados continua forte, com os lucros do S&P 500 a crescer cerca de 29,5% no 3.º trimestre (FactSet). Esta semana decidem a Fed (28/10, espera-se manutenção em 3,75%–4,00%) e o BCE (29/10, espera-se manutenção em 2,5%), e publicam contas Microsoft, Alphabet, Amazon e o BCP. A Euribor a 6 meses está nos 3,01% e as prestações da casa revistas em novembro vão subir.",
-  "themes": [
-   {
-    "t": "Juros e bancos centrais",
-    "txt": "Os futuros dão cerca de 90% de hipóteses de a Fed manter os juros a 28/10, mas cerca de 80% de nova subida em dezembro. O Morgan Stanley espera que o BCE mantenha em outubro e veja dezembro como o momento natural para mexer."
-   },
-   {
-    "t": "Casa e Euribor",
-    "txt": "A Euribor a 6 meses passou de 2,92% a 14/10 para 3,01% a 25/10 e a média de outubro (2,975%) é a mais alta do ano. A DECO avisa que quem tem revisão em novembro paga mais; nos novos créditos, 87% já são de taxa mista, com taxa média de 2,86%."
-   },
-   {
-    "t": "Inteligência artificial",
-    "txt": "Mike Wilson (Morgan Stanley) acha que a correção está «nas últimas entradas» e vê o S&P 500 em 8300 a meio de 2027, mas defende que a próxima fase favorece quem usa IA, não tanto quem fabrica chips. A Meta caiu quase 7% a 22/10 com dúvidas sobre o investimento financiado com dívida."
-   },
-   {
-    "t": "Energia e defesa",
-    "txt": "Petróleo e gás lideraram a semana (+2,4% a +3,1% nos setores) com as tensões no Golfo. A defesa também subiu: a Lockheed ganhou cerca de 10% com uma carteira de encomendas recorde."
    }
   ]
  }
