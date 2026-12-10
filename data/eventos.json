@@ -1,16 +1,6 @@
 {
- "asOf": "2026-12-09",
+ "asOf": "2026-12-10",
  "events": [
-  {
-   "d": "2026-12-09",
-   "k": "earnings",
-   "src": {
-    "title": "StockTitan, 04/12/2026",
-    "url": "https://www.stocktitan.net/articles/nvidia-late-10-q-material-weaknesses-december-2026"
-   },
-   "t": "NVDA",
-   "txt": "Prazo para entregar o relatório trimestral (10-Q), adiado a 4/12 com cinco dias de tolerância; a Nvidia diz que pretende entregá-lo até hoje."
-  },
   {
    "d": "2026-12-15",
    "k": "ex",
@@ -63,6 +53,16 @@
   },
   {
    "d": "2026-12-31",
+   "k": "ex",
+   "src": {
+    "title": "Realty Income (PR Newswire via 6ix), 08/12/2026",
+    "url": "https://6ix.com/news/138th-common-stock-monthly-dividend-increase-declared-by-realty-income"
+   },
+   "t": "O",
+   "txt": "Data de registo e ex-dividendo do dividendo mensal, que sobe para 0,2745 $ por ação."
+  },
+  {
+   "d": "2026-12-31",
    "k": "pay",
    "src": {
     "title": "State Street, calendário de distribuições 2026",
@@ -80,6 +80,16 @@
    },
    "t": "CNQ",
    "txt": "Pagamento do dividendo trimestral de 0,625 dólares canadianos por ação."
+  },
+  {
+   "d": "2027-01-15",
+   "k": "pay",
+   "src": {
+    "title": "Realty Income (PR Newswire via 6ix), 08/12/2026",
+    "url": "https://6ix.com/news/138th-common-stock-monthly-dividend-increase-declared-by-realty-income"
+   },
+   "t": "O",
+   "txt": "Pagamento do dividendo mensal de 0,2745 $ por ação (registo a 31/12)."
   }
  ]
 }

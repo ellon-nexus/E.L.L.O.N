@@ -1,5 +1,203 @@
 [
  {
+  "asOf": "2026-12-10T07:35:00Z",
+  "capa_foto": "euro coins and house keys",
+  "capa_titulo": "O dinheiro ficou mais caro. E agora?",
+  "id": "2026-12-10",
+  "ideas": [
+   {
+    "market": "Nasdaq (EUA)",
+    "name": "Broadcom",
+    "risks": "Depende do ritmo do investimento em centros de dados, sobre cujo financiamento há dúvidas, e as ações têm sido muito voláteis.",
+    "sources": [
+     {
+      "title": "Investing.com, 09/12/2026",
+      "url": "https://www.investing.com/news/stock-market-news/broadcom-surges-as-ai-chip-growth-drives-strongerthanexpected-outlook-5077469"
+     }
+    ],
+    "tag": "Chips",
+    "thesis": "As receitas do último trimestre subiram 97%, para 35,4 mil milhões de dólares, e as de chips para inteligência artificial 245%. A empresa aumentou o dividendo trimestral 11%, para 0,72 dólares, e autorizou até 20 mil milhões em recompra de ações.",
+    "ticker": "AVGO"
+   },
+   {
+    "market": "Madrid (Espanha)",
+    "name": "Iberdrola",
+    "risks": "Juros mais altos encarecem a dívida de uma empresa que investe muito, e o negócio depende de decisões dos reguladores.",
+    "sources": [
+     {
+      "title": "Iberdrola, 21/10/2026",
+      "url": "https://www.iberdrola.com/press-room/news/detail/iberdrola-sets-total-interim-dividend-for-2026"
+     }
+    ],
+    "tag": "Utilities",
+    "thesis": "Fixou o dividendo intercalar de 2026 em 0,275 euros brutos por ação, mais 8,7%. Para o receber é preciso ter as ações a 11 de janeiro, com pagamento a 1 de fevereiro de 2027.",
+    "ticker": "IBE"
+   },
+   {
+    "market": "Madrid (Espanha)",
+    "name": "Inditex",
+    "risks": "A perturbação no Médio Oriente encarece o transporte, o euro pesa nas vendas e as famílias podem cortar no vestuário.",
+    "sources": [
+     {
+      "title": "Oui Speak Fashion, 02/12/2026",
+      "url": "https://ouispeakfashion.com/inditex-nine-months-2026-results/"
+     }
+    ],
+    "tag": "Consumo",
+    "thesis": "Nos nove meses até outubro, as vendas subiram 8,4%, para 30,5 mil milhões de euros, e o lucro 7,8%, para 5 mil milhões. De 1 a 28 de novembro as vendas cresceram 8% a câmbio constante.",
+    "ticker": "ITX"
+   },
+   {
+    "market": "Tóquio (Japão) e NYSE",
+    "name": "Mitsubishi UFJ Financial Group",
+    "risks": "O iene pode anular ganhos para quem investe em euros, e atrasos em projetos de centros de dados podem afetar o crédito dos grandes bancos.",
+    "sources": [
+     {
+      "title": "BigGo Finance, 11/2026",
+      "url": "https://finance.biggo.com/news/b3f99258-bb57-4a61-a1cf-d2c65311bb28"
+     },
+     {
+      "title": "FxBrokerTrust, 10/12/2026",
+      "url": "https://www.fxbrokertrust.com/insights/japan-wholesale-inflation-hits-77-in-november-matching-year-high"
+     }
+    ],
+    "tag": "Banca",
+    "thesis": "O lucro do primeiro semestre fiscal subiu 26,1%, para 1,63 biliões de ienes, ajudado por juros mais altos no Japão. O banco subiu a meta anual para 2,8 biliões e aprovou uma recompra de ações até 200 mil milhões de ienes.",
+    "ticker": "MUFG"
+   },
+   {
+    "market": "Cripto",
+    "name": "Solana",
+    "risks": "É muito volátil, pode perder-se grande parte do valor investido e não paga dividendos.",
+    "sources": [
+     {
+      "title": "Blockchain.News, 10/12/2026",
+      "url": "https://blockchain.news/news/20261210-price-prediction-target-sol-etf-outflows-and-a-bearish-tape"
+     },
+     {
+      "title": "TokenPost, 10/12/2026",
+      "url": "https://tokenpost.com/news/investing/71988"
+     }
+    ],
+    "tag": "Cripto",
+    "thesis": "Cotava perto dos 61 dólares, depois de a Standard Chartered rever em baixa o seu objetivo para o final de 2026. Os fundos cotados dos EUA perderam 9,4 milhões de dólares a 9/12, mas desde o lançamento ainda somam entradas líquidas de 1377 milhões.",
+    "ticker": "SOL"
+   }
+  ],
+  "legenda": "O dinheiro ficou mais caro nos Estados Unidos e no Canadá, e a Europa pode seguir o mesmo caminho a 17 de dezembro. Se tens crédito à habitação com taxa variável, vale a pena fazer contas antes da próxima revisão. Lá fora, há ataques em Riade, preços quase parados na China e pressão sobre os juros no Japão. Hoje sai ainda a inflação americana, às 13h30 de Lisboa.\n\n#economia #juros #euribor #inflação #finanças #mercados #investing #economy #centralbanks #portugal",
+  "next": "amanhã de manhã",
+  "slides": [
+   {
+    "foto": "central bank building columns",
+    "tag": "Juros",
+    "texto": "A Fed passou para 4% a 4,25% e o Banco do Canadá para 2,75%. A inflação continua alta, e o crédito vai ficar caro durante mais tempo.",
+    "tipo": "noticia",
+    "titulo": "Estados Unidos e Canadá sobem juros"
+   },
+   {
+    "foto": "house keys on kitchen table",
+    "tag": "Casa",
+    "texto": "O BCE decide a 17/12 e espera-se subida para 2,75%. Em 150 mil euros a 30 anos, cada 0,25 pontos na Euribor são cerca de 20 € por mês.",
+    "tipo": "noticia",
+    "titulo": "A tua prestação olha agora para o BCE"
+   },
+   {
+    "foto": "fuel pump nozzle filling car",
+    "tag": "Médio Oriente",
+    "texto": "O ataque dos Houthis fez 13 feridos. O petróleo ronda os 90 dólares: se os ataques alastrarem, abastecer pode voltar a ficar mais caro.",
+    "tipo": "noticia",
+    "titulo": "Míssil atinge torre em Riade"
+   },
+   {
+    "foto": "shipping containers at chinese port",
+    "tag": "China",
+    "texto": "A inflação ficou em 0,6% em novembro, com famílias cautelosas. Pequim dá sinais de que não prepara grandes estímulos.",
+    "tipo": "noticia",
+    "titulo": "Na China, os preços quase não sobem"
+   },
+   {
+    "foto": "tokyo city lights at night",
+    "tag": "Japão",
+    "texto": "Os preços entre empresas subiram 7,7% num ano, com a energia à cabeça. A decisão do Banco do Japão chega a 18 de dezembro.",
+    "tipo": "noticia",
+    "titulo": "Japão perto de nova subida de juros"
+   }
+  ],
+  "sources": [
+   {
+    "title": "AP (via WSB-TV), 10/12/2026",
+    "url": "https://www.wsbtv.com/news/business/asian-stocks-climb/TYIJN2SOBM3L7OH3UXEVTVGW7U/"
+   },
+   {
+    "title": "Banco do Canadá, 09/12/2026",
+    "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+   },
+   {
+    "title": "Suno Notícias, 09/12/2026",
+    "url": "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/"
+   },
+   {
+    "title": "Contas Poupança, 09/12/2026",
+    "url": "https://contaspoupanca.pt/investimentos/2026-12-09-fed-sobe-juros-para-425-o-que-muda-para-a-prestacao-da-casa-e-para-os-seus-investimentos-83144b82"
+   },
+   {
+    "title": "ECO, 09/12/2026",
+    "url": "https://eco.sapo.pt/2026/12/09/euribor-sobe-a-tres-e-a-seis-meses-e-desce-a-12-meses-10/"
+   },
+   {
+    "title": "Al Jazeera, 09/12/2026",
+    "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
+   },
+   {
+    "title": "HDFC Sky, 10/12/2026",
+    "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-10-2026-brent-edges-down-0-14percent-to-89-60-as-supply-surplus-looms-stronger-dollar-weighs"
+   },
+   {
+    "title": "Caetano, preços dos combustíveis, 07/12/2026",
+    "url": "https://caetano.pt/blog/preco-dos-combustiveis-esta-semana/"
+   },
+   {
+    "title": "Reuters (via DZRH), 09/12/2026",
+    "url": "https://www.dzrh.com.ph/post/chinas-producer-price-inflation-eases-in-november-amid-lower-oil-prices-soft-demand"
+   },
+   {
+    "title": "Trivium China, 07/12/2026",
+    "url": "https://triviumchina.com/2026/12/07/politburo-indicates-shift-from-stimulus-to-stabilization/"
+   },
+   {
+    "title": "FxBrokerTrust, 10/12/2026",
+    "url": "https://www.fxbrokertrust.com/insights/japan-wholesale-inflation-hits-77-in-november-matching-year-high"
+   }
+  ],
+  "summary": "Pedir dinheiro emprestado ficou mais caro nos Estados Unidos e no Canadá na mesma quarta-feira, porque a inflação ainda não deu tréguas. A Reserva Federal americana subiu a taxa para 4% a 4,25% e deixou no ar mais subidas em 2027, apesar da pressão de Donald Trump para fazer o contrário. Para quem tem casa em Portugal, o que mexe diretamente na prestação é o Banco Central Europeu, que decide a 17 de dezembro e de quem os mercados esperam nova subida. As bolsas asiáticas reagiram esta manhã com calma e o petróleo mantém-se perto dos 90 dólares, mesmo com mísseis a atingirem um arranha-céus em Riade.",
+  "themes": [
+   {
+    "t": "Juros sobem nos EUA e no Canadá, o Brasil espera",
+    "txt": "A Fed subiu 0,25 pontos por unanimidade e o Banco do Canadá fez o mesmo, para 2,75%, na segunda subida seguida. O Brasil manteve a taxa em 13,75% e reviu em alta a previsão de inflação. A mensagem é parecida: crédito caro durante mais tempo, mas também mais razões para exigir um juro decente pelas poupanças."
+   },
+   {
+    "t": "Prestação da casa: a data que conta é 17 de dezembro",
+    "txt": "A decisão americana não altera diretamente a Euribor, que segue o BCE, e os mercados esperam que o banco central europeu passe de 2,5% para 2,75%. A Euribor a seis meses estava em 3,113% na quarta-feira. Num empréstimo de 150 mil euros a 30 anos, cada 0,25 pontos a mais pesa cerca de 20 euros por mês."
+   },
+   {
+    "t": "Mísseis em Riade, petróleo ainda calmo",
+    "txt": "Um míssil dos Houthis atingiu na quarta-feira a Kingdom Tower, um dos edifícios mais conhecidos da capital saudita, e fez 13 feridos. O Brent ronda os 90 dólares, travado pelo aumento das reservas americanas e pelo receio de excesso de oferta em 2027. Por cá, esta semana a gasolina subiu para 1,843 euros por litro e o gasóleo desceu para 1,980."
+   },
+   {
+    "t": "China: preços quase parados e menos estímulos",
+    "txt": "A inflação ao consumidor abrandou para 0,6% em novembro, sinal de que as famílias continuam a gastar com cautela. A cúpula do Partido Comunista deu a entender que prefere estabilizar a economia a lançar grandes estímulos. Para a Europa, isso significa menos procura chinesa pelos seus produtos e fábricas chinesas a continuarem a olhar para fora."
+   },
+   {
+    "t": "Japão: a conta da energia chega às empresas",
+    "txt": "Os preços entre empresas subiram 7,7% num ano, acima do esperado, puxados pela eletricidade, pelo gás e por um iene fraco. Os economistas contam que o Banco do Japão suba os juros para 1,5% a 18 de dezembro. Juros japoneses mais altos podem atrair de volta dinheiro que hoje está investido pelo mundo fora."
+   },
+   {
+    "t": "Inteligência artificial: alívio na Ásia, dúvidas na conta",
+    "txt": "Seul subiu cerca de 2% e Tóquio quase 1%, com os fabricantes de chips à frente, depois de a Broadcom melhorar as previsões de vendas ligadas à inteligência artificial. Ao mesmo tempo, a Nvidia revelou várias investigações nos EUA ligadas ao controlo de exportações. O tema pesa nos fundos que seguem as grandes bolsas, mesmo de quem nunca comprou uma ação tecnológica."
+   }
+  ]
+ },
+ {
   "asOf": "2026-12-09T07:30:00Z",
   "capa_foto": "federal reserve building",
   "capa_titulo": "Fed sobe juros hoje e a Ásia treme",
@@ -5741,160 +5939,6 @@
    {
     "t": "Cripto",
     "txt": "A bitcoin ronda os 80 mil dólares e os ETF de bitcoin somaram vários dias de saídas. Nos EUA, o OCC aprovou o Ripple National Trust Bank, que vai apoiar a stablecoin RLUSD."
-   }
-  ]
- },
- {
-  "asOf": "2026-10-27T08:10:52Z",
-  "id": "2026-10-27",
-  "ideas": [
-   {
-    "market": "NYSE",
-    "name": "Verizon",
-    "risks": "As receitas do trimestre (34,3 mil milhões) ficaram abaixo do esperado e o setor tem muita dívida e concorrência forte nos preços.",
-    "sources": [
-     {
-      "title": "HDFC Sky, 27/10/2026",
-      "url": "https://hdfcsky.com/news/first-citizens-cemex-beat-estimates-verizon-raises-outlook-as-eqt-announces-13b-gas-deal"
-     }
-    ],
-    "tag": "Telecomunicações",
-    "thesis": "Ganhou 406 mil clientes de telemóvel com contrato no 3.º trimestre, quase o dobro dos 209 mil esperados, e subiu a meta de 2026 para 1,1 a 1,2 milhões. Subiu também a meta de lucro ajustado por ação para 5,04–5,06 dólares e assinou um acordo de fibra com a AWS de mais de 2 mil milhões.",
-    "ticker": "VZ"
-   },
-   {
-    "market": "NYSE",
-    "name": "Southern Company",
-    "risks": "Com o juro a 10 anos perto dos 5%, as utilities perdem atratividade e o crescimento do dividendo é lento.",
-    "sources": [
-     {
-      "title": "24/7 Wall St., 26/10/2026",
-      "url": "https://247wallst.com/investing/2026/10/26/these-5-dividend-stocks-raised-their-payouts-are-they-worth-buying-in-november/"
-     }
-    ],
-    "tag": "Utilities",
-    "thesis": "Subiu o dividendo trimestral de 0,74 para 0,76 dólares (cerca de +2,7%), com rendimento perto de 3,3%. A data ex-dividendo é 16/11 e o pagamento a 7/12; complementa a NEE e a WTRG que já tens.",
-    "ticker": "SO"
-   },
-   {
-    "market": "NYSE",
-    "name": "EQT Corporation",
-    "risks": "A ação caiu 2,8% com o anúncio; o negócio só fecha no 1.º trimestre de 2027 e os lucros dependem do preço do gás.",
-    "sources": [
-     {
-      "title": "HDFC Sky, 27/10/2026",
-      "url": "https://hdfcsky.com/news/first-citizens-cemex-beat-estimates-verizon-raises-outlook-as-eqt-announces-13b-gas-deal"
-     },
-     {
-      "title": "TheStreet, 26/10/2026",
-      "url": "https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-oct-26-2026"
-     }
-    ],
-    "tag": "Gás natural",
-    "thesis": "Vai comprar a Range Resources só com ações, num negócio de cerca de 13 mil milhões de dólares (0,987 ações EQT por cada ação Range). Aponta para 325 milhões de sinergias por ano em dois anos e cerca de 20 mil milhões de fluxo de caixa livre em cinco anos; apresenta contas hoje depois do fecho.",
-    "ticker": "EQT"
-   },
-   {
-    "market": "Bolsa de Londres (ADR na NYSE)",
-    "name": "HSBC",
-    "risks": "As receitas ficaram abaixo do esperado e o banco depende muito da economia de Hong Kong e da China.",
-    "sources": [
-     {
-      "title": "GuruFocus, 27/10/2026",
-      "url": "https://www.gurufocus.com/news/9143910/hsbc-reports-q3-earnings-declares-dividend-and-1b-buyback-ticker-hsbc"
-     },
-     {
-      "title": "HSBC · aviso à SEC, 14/10/2026",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001089113/000165495426008935/a9341y.htm"
-     }
-    ],
-    "tag": "Bancos",
-    "thesis": "Lucro antes de impostos de 9,6 mil milhões de dólares no 3.º trimestre (+32%) e rentabilidade (RoTE) de 17,7%. Declarou um dividendo intercalar de 0,10 dólares, para quem tiver ações a 6/11 (pago a 17/12), e uma nova recompra de mil milhões.",
-    "ticker": "HSBA"
-   },
-   {
-    "market": "Cripto",
-    "name": "Solana",
-    "risks": "É um ativo muito volátil, podes perder grande parte do valor, não paga dividendos e uma melhoria técnica não garante procura.",
-    "sources": [
-     {
-      "title": "Zerocap, 26/10/2026",
-      "url": "https://zerocap.com/insights/weekly-crypto-market-wrap/weekly-crypto-market-wrap-26-october-2026/"
-     },
-     {
-      "title": "Fixygen, 26/10/2026",
-      "url": "https://www.fixygen.ua/news/20261026/bitcoin-fell-to-80000-ethereum-lost-nearly-4-over-week-fixygen-review.html"
-     }
-    ],
-    "tag": "Cripto",
-    "thesis": "Entrou em funcionamento a atualização Alpenglow, que reduz o tempo de confirmação das transações de cerca de 12,8 segundos para cerca de 150 milissegundos. A SOL valia cerca de 100,9 dólares a 25/10, com uma queda de 2,9% na semana.",
-    "ticker": "SOL"
-   }
-  ],
-  "next": "amanhã de manhã",
-  "sources": [
-   {
-    "title": "AP via KRMG · índices dos EUA (26/10/2026)",
-    "url": "https://krmg.com/2026/10/26/how-major-us-stock-indexes-fared-monday-10-26-2026/"
-   },
-   {
-    "title": "TheStreet · Stock Market Today (26/10/2026)",
-    "url": "https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-oct-26-2026"
-   },
-   {
-    "title": "Yahoo Finance · Stock market today (26/10/2026)",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-october-26-dow-sp-500-nasdaq-101153035.html"
-   },
-   {
-    "title": "Gotrade · NVIDIA (27/10/2026)",
-    "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-october-27-2026/"
-   },
-   {
-    "title": "ECO · Euribor desce em todos os prazos (26/10/2026)",
-    "url": "https://eco.sapo.pt/2026/10/26/euribor-desce-em-todos-os-prazos-em-semana-de-bce/"
-   },
-   {
-    "title": "Fortune via inkl · preço do petróleo (26/10/2026)",
-    "url": "https://www.inkl.com/news/current-price-of-oil-as-of-oct-26-2026"
-   },
-   {
-    "title": "Zerocap · Weekly Crypto Market Wrap (26/10/2026)",
-    "url": "https://zerocap.com/insights/weekly-crypto-market-wrap/weekly-crypto-market-wrap-26-october-2026/"
-   },
-   {
-    "title": "Fixygen · revisão semanal cripto (26/10/2026)",
-    "url": "https://www.fixygen.ua/news/20261026/bitcoin-fell-to-80000-ethereum-lost-nearly-4-over-week-fixygen-review.html"
-   },
-   {
-    "title": "HDFC Sky · Verizon, EQT e resultados (27/10/2026)",
-    "url": "https://hdfcsky.com/news/first-citizens-cemex-beat-estimates-verizon-raises-outlook-as-eqt-announces-13b-gas-deal"
-   },
-   {
-    "title": "24/7 Wall St. · dividendos aumentados (26/10/2026)",
-    "url": "https://247wallst.com/investing/2026/10/26/these-5-dividend-stocks-raised-their-payouts-are-they-worth-buying-in-november/"
-   }
-  ],
-  "summary": "Wall Street começou a semana a subir: o S&P 500 ganhou 0,70% para 7676,77 pontos e o Nasdaq 0,82%, com o pedido de entrada em bolsa da Anthropic a reanimar as ações de IA. O juro a 10 anos dos EUA ficou perto dos 4,98% e o Brent recuou para a zona dos 110–115 dólares, com esperanças de alívio na tensão entre os EUA e o Irão. A Euribor desceu em todos os prazos e a de 6 meses voltou a ficar abaixo dos 3%. Hoje começa a reunião da Fed (decisão a 28/10), o BCE decide a 29/10 e o BCP apresenta contas amanhã às 17h.",
-  "themes": [
-   {
-    "t": "Fed e BCE",
-    "txt": "Os mercados só dão cerca de 10% de hipóteses de subida dos juros da Fed nesta reunião; Kyle Rodda (Capital.com) diz que os investidores vão procurar sinais de uma subida em dezembro. O BCE deve manter as taxas a 29/10, depois de as ter subido em junho e setembro."
-   },
-   {
-    "t": "Casa e Euribor",
-    "txt": "A 26/10, a Euribor a 3 meses desceu para 2,638%, a 6 meses para 2,978% e a 12 meses para 3,225%. A de 6 meses, a mais usada nos créditos à habitação em Portugal, quebrou quatro sessões seguidas acima de 3%."
-   },
-   {
-    "t": "IA e financiamento",
-    "txt": "A Anthropic entregou o pedido público de entrada no Nasdaq. A Meta quer levantar até 95 mil milhões de dólares para infraestrutura de IA e caiu cerca de 1,9%, o que reacende as dúvidas sobre o financiamento do investimento em IA."
-   },
-   {
-    "t": "Energia e gás",
-    "txt": "O Brent recuou depois de mediadores do Catar e um ministro saudita visitarem Teerão, mas continua cerca de 13% acima de há um mês. No gás natural, a EQT vai comprar a Range Resources, cujas ações subiram cerca de 16%."
-   },
-   {
-    "t": "Cripto",
-    "txt": "A bitcoin está perto dos 80 mil dólares, com a terceira semana seguida de quedas. Os ETF de bitcoin tiveram entradas líquidas de cerca de 301 milhões na semana de 19 a 23/10; os de ether perderam cerca de 221 milhões."
    }
   ]
  }
