@@ -1,5 +1,191 @@
 [
  {
+  "asOf": "2026-12-11T07:30:00Z",
+  "capa_foto": "fuel nozzle filling car tank",
+  "capa_titulo": "Gasóleo mais barato, bolsas em queda",
+  "id": "2026-12-11",
+  "ideas": [
+   {
+    "market": "Itália",
+    "name": "Enel",
+    "risks": "Dívida líquida de 66 mil milhões de euros, impostos extra em Itália e dependência da regulação e da chuva para as barragens.",
+    "sources": [
+     {
+      "title": "Investing.com, 12/11/2026",
+      "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-enel-posts-9month-eps-growth-in-q3-2026-93CH-5022904"
+     }
+    ],
+    "tag": "Dividendos",
+    "thesis": "A elétrica italiana manteve a previsão de 0,74 € de lucro por ação em 2026 e a taxa de dividendo rondava os 5% na altura dos resultados do 3.º trimestre.",
+    "ticker": "ENEL"
+   },
+   {
+    "market": "Estados Unidos",
+    "name": "Duke Energy",
+    "risks": "Os juros mais altos encarecem o plano, o regulador da Florida atrasou a tarifa para centros de dados e a procura da inteligência artificial pode ficar aquém.",
+    "sources": [
+     {
+      "title": "24/7 Wall St., 05/12/2026",
+      "url": "https://247wallst.com/investing/2026/12/05/the-power-companies-wiring-the-data-center-boom-90000-across-these-3-utilities-pays-more-than-3000-a-year/"
+     }
+    ],
+    "tag": "Utility",
+    "thesis": "Tem 15,4 GW de pedidos de centros de dados em fase avançada e um plano de investimento de 103 mil milhões de dólares; o dividendo trimestral é de 1,085 $, cerca de 3,3% ao ano.",
+    "ticker": "DUK"
+   },
+   {
+    "market": "Reino Unido",
+    "name": "Unilever",
+    "risks": "Matérias-primas mais caras, consumo fraco ou atrasos na reorganização e no negócio alimentar com a McCormick podem estragar as contas.",
+    "sources": [
+     {
+      "title": "GuruFocus, 11/11/2026",
+      "url": "https://www.gurufocus.com/news/9192734/deutsche-bank-resets-unilever-stock-target-amid-market-turmoil"
+     }
+    ],
+    "tag": "Defensiva",
+    "thesis": "O Deutsche Bank passou-a a «comprar» em novembro, vendo-a como abrigo face às dúvidas sobre a IA: as vendas do 3.º trimestre cresceram 5,2% e há um plano de poupança de mil milhões de euros até 2029.",
+    "ticker": "ULVR"
+   },
+   {
+    "market": "Japão",
+    "name": "Toyota",
+    "risks": "Uma subida de juros no Japão pode valorizar o iene e cortar os lucros da exportação, além das tarifas e dos custos ligados ao Médio Oriente.",
+    "sources": [
+     {
+      "title": "Ad-hoc-news, 08/12/2026",
+      "url": "https://ad-hoc-news.de/boerse/news/corporate-news/toyota-motor-stock-toyota-completes-2-725-yen-share-tender-offer/70657597"
+     }
+    ],
+    "tag": "Recompra",
+    "thesis": "Concluiu a 7/12 a compra de 108,75 milhões de ações próprias a 2.725 ienes; os acionistas ofereceram mais do dobro do que a empresa queria comprar, e o programa de recompra pode chegar a 1,3 biliões de ienes até agosto de 2027.",
+    "ticker": "7203"
+   },
+   {
+    "market": "Cripto",
+    "name": "XRP",
+    "risks": "É muito volátil, pode perder-se grande parte do valor e não paga dividendos.",
+    "sources": [
+     {
+      "title": "FXStreet, 11/12/2026",
+      "url": "https://fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-riple-bitcoin-pi-asian-wrap-11-december-202612110612"
+     }
+    ],
+    "tag": "Cripto",
+    "thesis": "Rondava os 0,78 $ na sexta-feira, e os fundos cotados de XRP perderam 31,69 milhões de dólares até quinta, a maior saída semanal desde março: um teste para ver se há compradores a este preço.",
+    "ticker": "XRP"
+   }
+  ],
+  "legenda": "O gasóleo deve descer cerca de 7,5 cêntimos na próxima semana. Já as bolsas não tiveram descanso: Wall Street caiu quase 3% e a Ásia seguiu atrás, com dúvidas sobre quem paga a corrida à inteligência artificial. Em Israel mudou o governo e o petróleo recuou.\n\n#economia #mercados #combustiveis #gasoleo #bolsa #poupanca #financas #economy #markets #AI",
+  "next": "segunda-feira de manhã",
+  "slides": [
+   {
+    "foto": "stock market screen red numbers",
+    "tag": "Bolsas",
+    "texto": "O S&P 500 perdeu 2,9% na quinta e Seul mais de 4% na sexta. Um grande centro de dados parou por falta de financiamento. Quem tem PPR ou fundos de ações pode ver o valor recuar.",
+    "tipo": "noticia",
+    "titulo": "Wall Street cai quase 3% com dúvidas sobre a IA"
+   },
+   {
+    "foto": "diesel pump nozzle gas station",
+    "tag": "Combustíveis",
+    "texto": "É a estimativa para a semana de 14 de dezembro: num depósito de 50 litros são cerca de 3,75 € a menos. A gasolina quase não deve mexer.",
+    "tipo": "noticia",
+    "titulo": "Gasóleo deve descer 7,5 cêntimos na segunda"
+   },
+   {
+    "foto": "Israeli flag against blue sky",
+    "tag": "Israel",
+    "texto": "O parlamento aprovou por 58 contra 50 o governo minoritário de Gadi Eisenkot. A mudança conta para o rumo do Médio Oriente, de onde vem a pressão sobre o preço da energia.",
+    "tipo": "ultima_hora",
+    "titulo": "Israel muda de governo e Netanyahu sai do poder"
+   },
+   {
+    "foto": "oil tanker ship at sea",
+    "tag": "Irão",
+    "texto": "Passou por 213 contra 208, mas falta o Senado, que rejeitou a anterior. O Brent recuou para perto de 89 dólares: se durar, alivia combustíveis e transportes.",
+    "tipo": "noticia",
+    "titulo": "Câmara dos EUA vota pelo fim da guerra com o Irão"
+   },
+   {
+    "foto": "container ship at busy port",
+    "tag": "Comércio",
+    "texto": "O acordo acabava a 10 de janeiro. Trump anunciou a extensão antes de se reunir com Xi no G20. Afasta, para já, tarifas que encareceriam muitos produtos.",
+    "tipo": "noticia",
+    "titulo": "EUA vão prolongar as tréguas comerciais com a China"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Spectrum News (AP), 10/12/2026",
+    "url": "https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high"
+   },
+   {
+    "title": "Reuters via Investing.com, 09/12/2026",
+    "url": "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953"
+   },
+   {
+    "title": "InvestingLive (Ásia-Pacífico), 11/12/2026",
+    "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/"
+   },
+   {
+    "title": "Boursorama, 11/12/2026",
+    "url": "https://boursorama.com/bourse/actualites/l-europe-vue-dans-le-rouge-apres-de-nouvelles-turbulences-dans-l-ia-e8d9b01e61264e91849eed6a8ec060b7"
+   },
+   {
+    "title": "Political.org, 10/12/2026",
+    "url": "https://political.org/2026/12/10/oil-slips-as-us-house-votes-to-curb-iran-war-and-gadi-eisenkot-ousts-netanyahu-in-israel/"
+   },
+   {
+    "title": "Al Jazeera, 11/12/2026",
+    "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans"
+   },
+   {
+    "title": "Al Jazeera, 10/12/2026",
+    "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
+   },
+   {
+    "title": "Egyptian Streets, 10/12/2026",
+    "url": "https://egyptianstreets.com/2026/12/10/egypt-raises-fuel-prices-by-up-to-19-in-second-increase-of-2026/"
+   },
+   {
+    "title": "Diário de Coimbra, 10/12/2026",
+    "url": "https://www.diariocoimbra.pt/2026/12/10/gasoleo-desce-75-centimos-na-proxima-semana-gasolina-quase-estavel/"
+   },
+   {
+    "title": "Dinheiro Vivo, 10/12/2026",
+    "url": "https://dinheirovivo.dn.pt/economia/exportaes-disparam-172-em-outubro-mas-dfice-comercial-agrava-se-em-722-milhes-de-euros"
+   }
+  ],
+  "summary": "Há uma boa notícia para quem anda de carro e uma menos boa para quem tem poupanças em ações. O gasóleo deve descer cerca de 7,5 cêntimos por litro na próxima semana, enquanto Wall Street teve na quinta-feira o pior dia em quase três semanas, com o S&P 500 a cair 2,9%. A queda juntou o receio de mais subidas de juros nos Estados Unidos a uma dúvida cada vez maior: quem vai pagar os centros de dados da inteligência artificial. Na sexta a onda chegou à Ásia, com Tóquio a perder cerca de 3% e Seul mais de 4%. Em Israel, mudou o governo, e nos Estados Unidos há um novo voto contra a guerra com o Irão, o que ajudou o petróleo a recuar.",
+  "themes": [
+   {
+    "t": "A fatura da inteligência artificial assusta as bolsas",
+    "txt": "A Nscale, empresa apoiada pela Nvidia, parou a obra de um grande centro de dados nos Estados Unidos enquanto procura financiamento. Com os juros mais altos, pedir emprestado para construir fica mais caro, e os investidores venderam tecnologia de Nova Iorque a Taiwan. A Europa, que já tinha caído na quinta, apontava para nova abertura em baixa."
+   },
+   {
+    "t": "Atestar o gasóleo deve ficar mais barato",
+    "txt": "Para a semana de 14 de dezembro, a estimativa é de menos 7,5 cêntimos no gasóleo, cerca de 3,75 € num depósito de 50 litros. A gasolina deve ficar quase igual. O preço final varia de posto para posto."
+   },
+   {
+    "t": "Médio Oriente: dois sinais que mexem com o petróleo",
+    "txt": "Gadi Eisenkot tomou posse à frente de um governo minoritário em Israel, pondo fim à era Netanyahu. A Câmara dos Representantes dos EUA votou o fim da guerra com o Irão, mas falta o Senado, que rejeitou a última tentativa. O Brent recuou para perto de 89 dólares, a caminho de uma perda semanal de quase 3%."
+   },
+   {
+    "t": "China e Estados Unidos prolongam as tréguas",
+    "txt": "Trump anunciou que vai estender o acordo comercial que terminava a 10 de janeiro, sem dizer por quanto tempo. O próximo passo é o encontro com Xi Jinping na cimeira do G20, em Miami. Para o consumidor, afasta por agora o risco de tarifas muito mais altas e de falhas no fornecimento de peças."
+   },
+   {
+    "t": "Egito: combustíveis até 19% mais caros",
+    "txt": "O Egito subiu a gasolina, o gasóleo e o gás de cozinha, pela segunda vez este ano. Transportes e bens de consumo podem encarecer a seguir, num país onde a inflação já pesa muito nas famílias. É um retrato de como o choque da energia continua a chegar a casa das pessoas."
+   },
+   {
+    "t": "Portugal vende mais lá fora, mas compra ainda mais",
+    "txt": "As exportações de bens subiram 17,2% em outubro, o melhor ritmo em mais de dois anos. As importações cresceram 19,3% e o défice do mês chegou a cerca de 3,7 mil milhões de euros. É bom sinal para quem trabalha nas empresas exportadoras, mas o país continua a depender muito do que compra fora."
+   }
+  ]
+ },
+ {
   "asOf": "2026-12-10T07:35:00Z",
   "capa_foto": "euro coins and house keys",
   "capa_titulo": "O dinheiro ficou mais caro. E agora?",
@@ -5775,170 +5961,6 @@
    {
     "t": "Cripto",
     "txt": "A bitcoin voltou a subir acima dos 81 mil dólares, depois de ter ficado abaixo dos 80 mil na terça-feira. Os ETF de bitcoin dos EUA somaram 176 milhões de dólares de entradas na terça, o segundo dia seguido (CoinDesk)."
-   }
-  ]
- },
- {
-  "asOf": "2026-10-28T08:20:00Z",
-  "id": "2026-10-28",
-  "ideas": [
-   {
-    "market": "NYSE",
-    "name": "Coca-Cola",
-    "risks": "Já é uma ação cara para o crescimento que tem e o dólar forte ou custos de matérias-primas podem pesar nas margens.",
-    "sources": [
-     {
-      "title": "Investrade, 27/10/2026",
-      "url": "https://investrade.com/market-review-october-27-2026/"
-     }
-    ],
-    "tag": "Dividendos",
-    "thesis": "Lucro ajustado por ação de 0,91 dólares no trimestre, acima dos 0,88 esperados, e subiu a previsão para 2026: crescimento do lucro por ação de pelo menos 11%. É uma empresa defensiva e conhecida pelos dividendos.",
-    "ticker": "KO"
-   },
-   {
-    "market": "Nasdaq",
-    "name": "Broadcom",
-    "risks": "Depende do investimento em IA continuar a crescer e o financiamento acentua a ligação a poucos clientes grandes.",
-    "sources": [
-     {
-      "title": "AP via KRMG, 28/10/2026",
-      "url": "https://krmg.com/2026/10/27/asian-stocks-rise-after-a-rally-on-wall-street-while-oil-prices-edge-higher"
-     },
-     {
-      "title": "Investrade, 27/10/2026",
-      "url": "https://investrade.com/market-review-october-27-2026/"
-     }
-    ],
-    "tag": "IA",
-    "thesis": "Subiu cerca de 4% a 27/10 depois de anunciar um financiamento de 63 mil milhões de dólares que dá à Anthropic acesso aos seus chips de IA. A DA Davidson subiu a recomendação para Compra, com preço-alvo de 400 dólares.",
-    "ticker": "AVGO"
-   },
-   {
-    "market": "NYSE",
-    "name": "United Parcel Service",
-    "risks": "É muito sensível à economia e ao consumo, e a concorrência e os custos de mão de obra apertam as margens.",
-    "sources": [
-     {
-      "title": "Investrade, 27/10/2026",
-      "url": "https://investrade.com/market-review-october-27-2026/"
-     }
-    ],
-    "tag": "Transportes",
-    "thesis": "Lucro ajustado por ação de 1,69 dólares (esperado 1,62) e receitas de 22,9 mil milhões (+6,7%). Subiu a previsão do lucro por ação de 2026 para 7,28 dólares.",
-    "ticker": "UPS"
-   },
-   {
-    "market": "Nasdaq",
-    "name": "First Citizens BancShares",
-    "risks": "A margem financeira desceu de 3,26% para 3,07% e a ação já subiu bastante no dia.",
-    "sources": [
-     {
-      "title": "HDFC Sky, 27/10/2026",
-      "url": "https://hdfcsky.com/news/first-citizens-cemex-beat-estimates-verizon-raises-outlook-as-eqt-announces-13b-gas-deal"
-     }
-    ],
-    "tag": "Bancos",
-    "thesis": "Lucro ajustado por ação de 55,37 dólares, contra 45,98 esperados, com receita de 2,397 mil milhões (+6,9%). A ação subiu cerca de 8%.",
-    "ticker": "FCNCA"
-   },
-   {
-    "market": "NYSE",
-    "name": "Cemex",
-    "risks": "A dívida líquida ainda é de 5,42 mil milhões e o setor da construção é muito cíclico.",
-    "sources": [
-     {
-      "title": "HDFC Sky, 27/10/2026",
-      "url": "https://hdfcsky.com/news/first-citizens-cemex-beat-estimates-verizon-raises-outlook-as-eqt-announces-13b-gas-deal"
-     }
-    ],
-    "tag": "Materiais",
-    "thesis": "Lucro ajustado de 0,28 dólares por ADS (esperado 0,24) e receita de 4,59 mil milhões, acima dos 4,45 esperados. O EBITDA operacional subiu 12% para 990 milhões.",
-    "ticker": "CX"
-   },
-   {
-    "market": "Cripto",
-    "name": "XRP (Ripple)",
-    "risks": "É um ativo muito volátil, podes perder grande parte do valor e não paga dividendos; a aprovação não garante procura pela moeda.",
-    "sources": [
-     {
-      "title": "KuCoin, 27/10/2026",
-      "url": "https://kucoin.com/news/articles/crypto-daily-market-report-october-27-2026"
-     },
-     {
-      "title": "Motley Fool, 27/10/2026",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/10/27/crypto-market-today-oct-27-bitcoin-bounces-back-but-whales-are-turning-bearish-for-the-first-time-since-june/"
-     }
-    ],
-    "tag": "Cripto",
-    "thesis": "O OCC aprovou formalmente o Ripple National Trust Bank, que vai apoiar a stablecoin RLUSD e a custódia institucional de ativos digitais. A XRP ronda 1,30 dólares e acumula uma queda de cerca de 33% no ano.",
-    "ticker": "XRP"
-   }
-  ],
-  "next": "amanhã de manhã",
-  "sources": [
-   {
-    "title": "AP via KRMG · índices dos EUA (27/10/2026)",
-    "url": "https://krmg.com/2026/10/27/how-major-us-stock-indexes-fared-tuesday-10-27-2026/"
-   },
-   {
-    "title": "Investrade · Market Review (27/10/2026)",
-    "url": "https://investrade.com/market-review-october-27-2026/"
-   },
-   {
-    "title": "AP via KRMG · Ásia e petróleo (28/10/2026)",
-    "url": "https://krmg.com/2026/10/27/asian-stocks-rise-after-a-rally-on-wall-street-while-oil-prices-edge-higher"
-   },
-   {
-    "title": "O Caça Promoções · Euribor (27/10/2026)",
-    "url": "https://www.ocacapromocoes.pt/taxas-euribor-hoje-27-de-outubro-descem-a-3-sobem-a-6-e-a-12-meses/"
-   },
-   {
-    "title": "ECO · Euribor em semana de BCE (26/10/2026)",
-    "url": "https://eco.sapo.pt/2026/10/26/euribor-desce-em-todos-os-prazos-em-semana-de-bce/"
-   },
-   {
-    "title": "Economic Times via FVBB · petróleo (27/10/2026)",
-    "url": "https://fvbb.com/ns/oil-price-today-october-27-crude-oil-below/326941"
-   },
-   {
-    "title": "Motley Fool · Crypto Market Today (27/10/2026)",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/10/27/crypto-market-today-oct-27-bitcoin-bounces-back-but-whales-are-turning-bearish-for-the-first-time-since-june/"
-   },
-   {
-    "title": "KuCoin · Crypto Daily Market Report (27/10/2026)",
-    "url": "https://kucoin.com/news/articles/crypto-daily-market-report-october-27-2026"
-   },
-   {
-    "title": "HDFC Sky · resultados e EQT (27/10/2026)",
-    "url": "https://hdfcsky.com/news/first-citizens-cemex-beat-estimates-verizon-raises-outlook-as-eqt-announces-13b-gas-deal"
-   },
-   {
-    "title": "Gotrade · NVIDIA (27/10/2026)",
-    "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-october-27-2026/"
-   }
-  ],
-  "summary": "Wall Street voltou a subir na terça-feira: o S&P 500 ganhou 0,6% para 7722,60 pontos e o Nasdaq 1,2%, com as ações de IA a liderar depois de a Broadcom anunciar um financiamento de 63 mil milhões de dólares para a Anthropic. O juro a 10 anos dos EUA ficou em 4,99% e o Brent recuou com esperanças de alívio no conflito com o Irão. A Euribor a 6 meses subiu ligeiramente para 2,990%, de volta ao patamar dos 3%. Hoje a Fed anuncia a decisão de juros, o BCE decide a 29/10 e o BCP apresenta contas às 17h.",
-  "themes": [
-   {
-    "t": "Fed e BCE",
-    "txt": "A Fed decide hoje e não se espera alteração; o CME FedWatch dá 83% de probabilidade de nova subida em dezembro (Investrade). O BCE reúne-se a 28 e 29/10 e os analistas esperam uma pausa, depois das subidas de junho e setembro."
-   },
-   {
-    "t": "Casa e Euribor",
-    "txt": "A 27/10, a Euribor a 3 meses desceu para 2,618%, mas a de 6 meses subiu para 2,990% e a de 12 meses para 3,262%. A de 6 meses pesa cerca de 40% no stock de crédito à habitação com taxa variável em Portugal."
-   },
-   {
-    "t": "IA em alta",
-    "txt": "A Broadcom subiu cerca de 4% com o financiamento de 63 mil milhões para a Anthropic e a DA Davidson subiu-a para Compra com preço-alvo de 400 dólares. Samsung e SK Hynix tiveram ganhos fortes na Ásia."
-   },
-   {
-    "t": "Petróleo",
-    "txt": "O Brent ficou a cerca de 114 dólares no fecho dos EUA (-1,7%), com esperanças de resolução do conflito com o Irão, mas os ataques dos Houthis à Arábia Saudita limitam a descida. O setor da energia caiu mais de 2% em Wall Street."
-   },
-   {
-    "t": "Cripto",
-    "txt": "A bitcoin ronda os 80 mil dólares e os ETF de bitcoin somaram vários dias de saídas. Nos EUA, o OCC aprovou o Ripple National Trust Bank, que vai apoiar a stablecoin RLUSD."
    }
   ]
  }
