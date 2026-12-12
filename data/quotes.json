@@ -1,57 +1,57 @@
 {
  "prices": {
   "VUAA": {
-   "p": 136.7,
-   "prev": 138.24,
+   "p": 137.86,
+   "prev": 138.2,
    "cur": "USD",
-   "ma200": 142.6299,
+   "ma200": 142.6082,
    "h52": 151.72
   },
   "O": {
-   "p": 58.59,
-   "prev": 59.3,
+   "p": 58.79,
+   "prev": 58.59,
    "cur": "USD",
    "ma200": 61.071,
    "h52": 67.56
   },
   "NEE": {
-   "p": 82.43,
-   "prev": 84.91,
+   "p": 80.03,
+   "prev": 82.43,
    "cur": "USD",
    "ma200": 86.8284,
    "h52": 97.88
   },
   "CMCSA": {
-   "p": 26.28,
-   "prev": 27.17,
+   "p": 26.375,
+   "prev": 26.29,
    "cur": "USD",
    "ma200": 25.3592,
    "h52": 32.48
   },
   "NVDA": {
-   "p": 125.57,
-   "prev": 132.82,
+   "p": 127.44,
+   "prev": 125.435,
    "cur": "USD",
    "ma200": 200.5216,
    "h52": 239.24
   },
   "WTRG": {
-   "p": 47.66,
-   "prev": 47.36,
+   "p": 47.55,
+   "prev": 47.665,
    "cur": "USD",
    "ma200": 40.3889,
    "h52": 48.03
   },
   "SPCX": {
-   "p": 139.22,
-   "prev": 137.98,
+   "p": 144.86,
+   "prev": 139.18,
    "cur": "USD",
    "ma200": 143.5863,
    "h52": 211.39
   },
   "CNQ": {
-   "p": 46.64,
-   "prev": 47.71,
+   "p": 44.26,
+   "prev": 46.63,
    "cur": "USD",
    "ma200": 47.2549,
    "h52": 56.11
@@ -59,52 +59,52 @@
  },
  "watch": {
   "JPM": {
-   "p": 279.5,
-   "prev": 283.75,
+   "p": 284.05,
+   "prev": 283.9,
    "cur": "EUR"
   }
  },
- "fx": 1.0835,
+ "fx": 1.0762,
  "cand": {
   "VWCE": {
-   "p": 163.04,
-   "prev": 165.22,
+   "p": 165.22,
+   "prev": 167.18,
    "cur": "EUR",
-   "ma200": 162.3827,
+   "ma200": 162.3176,
    "h52": 173.56
   },
   "SPYD": {
-   "p": 81.11,
-   "prev": 81.88,
+   "p": 81.88,
+   "prev": 82.52,
    "cur": "EUR",
-   "ma200": 74.1744,
+   "ma200": 74.136,
    "h52": 84.25
   }
  },
  "vigia": {
-  "asOf": "2026-12-10T10:26:53Z",
+  "asOf": "2026-12-11T11:36:44Z",
   "itens": {
    "2317": {
     "n": "HON HAI PRECISION INDUSTRY",
-    "p": 213.0,
+    "p": 206.0,
     "cur": "TWD",
-    "ma200": 239.36,
+    "ma200": 239.255,
     "h52": 309.0,
     "div": 26,
     "motivos": [
      "dividendos há 26 anos seguidos",
-     "11% abaixo da média de 200 dias",
-     "31% abaixo do máximo de 52 semanas",
+     "14% abaixo da média de 200 dias",
+     "33% abaixo do máximo de 52 semanas",
      "analistas a favor (20 opiniões)",
-     "P/L de 9",
+     "P/L de 8",
      "lucros a crescer 34%"
     ]
    },
    "ABBV": {
     "n": "AbbVie Inc.",
-    "p": 291.54,
+    "p": 293.04,
     "cur": "USD",
-    "ma200": 246.2835,
+    "ma200": 246.6141,
     "h52": 300.28,
     "div": 13,
     "motivos": [
@@ -116,9 +116,9 @@
    },
    "ADC": {
     "n": "Agree Realty Corporation",
-    "p": 72.81,
+    "p": 72.03,
     "cur": "USD",
-    "ma200": 73.9998,
+    "ma200": 73.9621,
     "h52": 81.92,
     "div": 32,
     "motivos": [
@@ -129,95 +129,110 @@
    },
    "AMAT": {
     "n": "Applied Materials, Inc.",
-    "p": 325.98,
+    "p": 296.9,
     "cur": "USD",
-    "ma200": 445.6609,
+    "ma200": 445.1706,
     "h52": 723.0,
     "div": 21,
     "motivos": [
      "dividendos há 21 anos seguidos",
-     "27% abaixo da média de 200 dias",
-     "55% abaixo do máximo de 52 semanas",
+     "33% abaixo da média de 200 dias",
+     "59% abaixo do máximo de 52 semanas",
      "analistas a favor (35 opiniões)",
-     "P/L de 13",
+     "P/L de 12",
      "lucros a crescer 43%"
     ]
    },
    "AMD": {
     "n": "Advanced Micro Devices, Inc.",
-    "p": 437.85,
+    "p": 407.45,
     "cur": "USD",
-    "ma200": 443.7441,
+    "ma200": 444.727,
     "h52": 649.42,
     "div": 0,
     "motivos": [
-     "33% abaixo do máximo de 52 semanas",
+     "8% abaixo da média de 200 dias",
+     "37% abaixo do máximo de 52 semanas",
      "analistas a favor (49 opiniões)",
      "lucros a crescer 94%"
     ]
    },
    "APA": {
     "n": "APA Corporation",
-    "p": 44.89,
+    "p": 43.58,
     "cur": "USD",
-    "ma200": 40.279,
+    "ma200": 40.3577,
     "h52": 52.82,
     "div": 44,
     "motivos": [
      "dividendos há 44 anos seguidos",
-     "P/L de 8",
+     "P/L de 7",
      "lucros a crescer 251%"
+    ]
+   },
+   "ARM": {
+    "n": "Arm Holdings plc",
+    "p": 152.12,
+    "cur": "USD",
+    "ma200": 237.1099,
+    "h52": 439.46,
+    "div": 0,
+    "motivos": [
+     "36% abaixo da média de 200 dias",
+     "65% abaixo do máximo de 52 semanas",
+     "analistas a favor (40 opiniões)"
     ]
    },
    "ASML": {
     "n": "ASML Holding N.V. - New York Re",
-    "p": 1309.24,
+    "p": 1247.01,
     "cur": "USD",
-    "ma200": 1594.8374,
+    "ma200": 1593.4399,
     "h52": 1989.4399,
     "div": 19,
     "motivos": [
      "dividendos há 19 anos seguidos",
-     "18% abaixo da média de 200 dias",
-     "34% abaixo do máximo de 52 semanas",
+     "22% abaixo da média de 200 dias",
+     "37% abaixo do máximo de 52 semanas",
      "analistas a favor (16 opiniões)",
+     "P/L de 19",
      "lucros a crescer 136%"
     ]
    },
    "AVGO": {
     "n": "Broadcom Inc.",
-    "p": 316.37,
+    "p": 322.66,
     "cur": "USD",
-    "ma200": 366.9643,
+    "ma200": 366.916,
     "h52": 481.57,
     "div": 16,
     "motivos": [
      "dividendos há 16 anos seguidos",
-     "14% abaixo da média de 200 dias",
-     "34% abaixo do máximo de 52 semanas",
+     "12% abaixo da média de 200 dias",
+     "33% abaixo do máximo de 52 semanas",
      "analistas a favor (47 opiniões)",
-     "P/L de 16",
+     "P/L de 11",
      "lucros a crescer 85%"
     ]
    },
    "BA": {
     "n": "Boeing Company (The)",
-    "p": 162.4,
+    "p": 158.04,
     "cur": "USD",
-    "ma200": 207.249,
+    "ma200": 206.8874,
     "h52": 252.15,
     "div": 0,
     "motivos": [
-     "22% abaixo da média de 200 dias",
-     "36% abaixo do máximo de 52 semanas",
+     "24% abaixo da média de 200 dias",
+     "37% abaixo do máximo de 52 semanas",
      "analistas a favor (27 opiniões)"
     ]
    },
    "BAYN": {
     "n": "Bayer AG                      N",
-    "p": 54.68,
+    "p": 53.52,
     "cur": "EUR",
-    "ma200": 44.9963,
+    "ma200": 45.0683,
     "h52": 57.08,
     "div": 26,
     "motivos": [
@@ -228,9 +243,9 @@
    },
    "BCP": {
     "n": "B.C.P.-BCO COMERCIAL PORTUGUES",
-    "p": 1.09,
+    "p": 1.052,
     "cur": "EUR",
-    "ma200": 1.0226,
+    "ma200": 1.0237,
     "h52": 1.222,
     "div": 2,
     "motivos": [
@@ -241,9 +256,9 @@
    },
    "CAPCOM": {
     "n": "CAPCOM CO LTD",
-    "p": 4570.0,
+    "p": 4543.0,
     "cur": "JPY",
-    "ma200": 3730.4025,
+    "ma200": 3737.4175,
     "h52": 4656.0,
     "div": 25,
     "motivos": [
@@ -254,44 +269,44 @@
    },
    "CAT": {
     "n": "Caterpillar, Inc.",
-    "p": 574.87,
+    "p": 530.2,
     "cur": "USD",
-    "ma200": 792.796,
+    "ma200": 791.614,
     "h52": 1064.9,
     "div": 44,
     "motivos": [
      "dividendos há 44 anos seguidos",
-     "27% abaixo da média de 200 dias",
-     "46% abaixo do máximo de 52 semanas",
+     "33% abaixo da média de 200 dias",
+     "50% abaixo do máximo de 52 semanas",
      "analistas a favor (26 opiniões)",
-     "P/L de 18",
+     "P/L de 16",
      "lucros a crescer 46%"
     ]
    },
    "CBG": {
     "n": "CLOSE BROTHERS GROUP PLC ORD 25",
-    "p": 3.044,
+    "p": 3.008,
     "cur": "GBP",
-    "ma200": 4.1159,
+    "ma200": 4.1061,
     "h52": 5.35,
     "div": 0,
     "motivos": [
-     "26% abaixo da média de 200 dias",
-     "43% abaixo do máximo de 52 semanas",
+     "27% abaixo da média de 200 dias",
+     "44% abaixo do máximo de 52 semanas",
      "analistas a favor (6 opiniões)",
      "P/L de 4"
     ]
    },
    "CRM": {
     "n": "Salesforce, Inc.",
-    "p": 174.77,
+    "p": 169.42,
     "cur": "USD",
-    "ma200": 197.8145,
+    "ma200": 197.7029,
     "h52": 266.23,
     "div": 2,
     "motivos": [
-     "12% abaixo da média de 200 dias",
-     "34% abaixo do máximo de 52 semanas",
+     "14% abaixo da média de 200 dias",
+     "36% abaixo do máximo de 52 semanas",
      "analistas a favor (52 opiniões)",
      "P/L de 11",
      "lucros a crescer 13%"
@@ -299,23 +314,24 @@
    },
    "DELL": {
     "n": "Dell Technologies Inc.",
-    "p": 354.01,
+    "p": 329.99,
     "cur": "USD",
-    "ma200": 361.238,
+    "ma200": 362.2706,
     "h52": 588.4,
     "div": 4,
     "motivos": [
-     "40% abaixo do máximo de 52 semanas",
+     "9% abaixo da média de 200 dias",
+     "44% abaixo do máximo de 52 semanas",
      "analistas a favor (25 opiniões)",
-     "P/L de 10",
+     "P/L de 9",
      "lucros a crescer 287%"
     ]
    },
    "DPZ": {
     "n": "Domino's Pizza Inc",
-    "p": 369.92,
+    "p": 366.04,
     "cur": "USD",
-    "ma200": 335.8596,
+    "ma200": 335.6701,
     "h52": 438.42,
     "div": 14,
     "motivos": [
@@ -326,9 +342,9 @@
    },
    "EDP": {
     "n": "EDP, SA",
-    "p": 5.14,
+    "p": 5.078,
     "cur": "EUR",
-    "ma200": 4.6261,
+    "ma200": 4.6302,
     "h52": 5.206,
     "div": 26,
     "motivos": [
@@ -340,35 +356,35 @@
    },
    "ELV": {
     "n": "Elevance Health, Inc.",
-    "p": 387.73,
+    "p": 377.63,
     "cur": "USD",
-    "ma200": 380.2662,
+    "ma200": 380.5018,
     "h52": 446.28,
     "div": 15,
     "motivos": [
      "dividendos há 15 anos seguidos",
-     "P/L de 13",
+     "P/L de 12",
      "lucros a crescer 18%"
     ]
    },
    "ENB": {
     "n": "Enbridge Inc",
-    "p": 48.58,
+    "p": 47.81,
     "cur": "USD",
-    "ma200": 51.9335,
+    "ma200": 51.9105,
     "h52": 58.04,
     "div": 36,
     "motivos": [
      "dividendos há 36 anos seguidos",
-     "6% abaixo da média de 200 dias",
+     "8% abaixo da média de 200 dias",
      "lucros a crescer 96%"
     ]
    },
    "ENI": {
     "n": "ENI",
-    "p": 24.58,
+    "p": 23.69,
     "cur": "EUR",
-    "ma200": 23.5172,
+    "ma200": 23.5353,
     "h52": 27.65,
     "div": 24,
     "motivos": [
@@ -379,63 +395,66 @@
    },
    "ETR": {
     "n": "Entergy Corporation",
-    "p": 107.02,
+    "p": 104.49,
     "cur": "USD",
-    "ma200": 108.9112,
+    "ma200": 108.9024,
     "h52": 117.91,
     "div": 38,
     "motivos": [
      "dividendos há 38 anos seguidos",
+     "4% abaixo da média de 200 dias",
      "analistas a favor (21 opiniões)",
      "lucros a crescer 29%"
     ]
    },
    "F": {
     "n": "Ford Motor Company",
-    "p": 11.52,
+    "p": 11.41,
     "cur": "USD",
-    "ma200": 13.0956,
+    "ma200": 13.0805,
     "h52": 17.44,
     "div": 14,
     "motivos": [
      "dividendos há 14 anos seguidos",
-     "12% abaixo da média de 200 dias",
-     "34% abaixo do máximo de 52 semanas",
+     "13% abaixo da média de 200 dias",
+     "35% abaixo do máximo de 52 semanas",
      "P/L de 6"
     ]
    },
    "FCNCA": {
     "n": "First Citizens BancShares, Inc.",
-    "p": 2019.26,
+    "p": 1961.46,
     "cur": "USD",
-    "ma200": 2080.9925,
+    "ma200": 2080.8213,
     "h52": 2382.5,
     "div": 40,
     "motivos": [
      "dividendos há 40 anos seguidos",
+     "6% abaixo da média de 200 dias",
      "P/L de 9",
      "lucros a crescer 19%"
     ]
    },
    "GALP": {
     "n": "GALP ENERGIA-NOM",
-    "p": 18.87,
+    "p": 18.095,
     "cur": "EUR",
-    "ma200": 20.0959,
+    "ma200": 20.0891,
     "h52": 23.18,
     "div": 19,
     "motivos": [
      "dividendos há 19 anos seguidos",
-     "6% abaixo da média de 200 dias",
+     "10% abaixo da média de 200 dias",
+     "22% abaixo do máximo de 52 semanas",
      "analistas a favor (18 opiniões)",
      "P/L de 8"
     ]
    },
    "GIS": {
     "n": "General Mills, Inc.",
-    "p": 32.05,
+    "p": 31.91,
     "cur": "USD",
-    "ma200": 35.9541,
+    "ma200": 35.8909,
     "h52": 49.01,
     "div": 43,
     "motivos": [
@@ -447,99 +466,99 @@
    },
    "GLW": {
     "n": "Corning Incorporated",
-    "p": 108.51,
+    "p": 101.04,
     "cur": "USD",
-    "ma200": 154.9805,
+    "ma200": 154.6836,
     "h52": 255.69,
     "div": 19,
     "motivos": [
      "dividendos há 19 anos seguidos",
-     "30% abaixo da média de 200 dias",
-     "58% abaixo do máximo de 52 semanas",
+     "35% abaixo da média de 200 dias",
+     "60% abaixo do máximo de 52 semanas",
      "analistas a favor (18 opiniões)",
      "lucros a crescer 56%"
     ]
    },
    "GOOGL": {
     "n": "Alphabet Inc.",
-    "p": 282.54,
+    "p": 271.98,
     "cur": "USD",
-    "ma200": 335.428,
+    "ma200": 335.2234,
     "h52": 402.62,
     "div": 2,
     "motivos": [
-     "16% abaixo da média de 200 dias",
-     "30% abaixo do máximo de 52 semanas",
+     "19% abaixo da média de 200 dias",
+     "32% abaixo do máximo de 52 semanas",
      "analistas a favor (55 opiniões)",
      "P/L de 18"
     ]
    },
    "HRL": {
     "n": "Hormel Foods Corporation",
-    "p": 19.41,
+    "p": 19.06,
     "cur": "USD",
-    "ma200": 22.4744,
+    "ma200": 22.4431,
     "h52": 26.51,
     "div": 39,
     "motivos": [
      "dividendos há 39 anos seguidos",
-     "14% abaixo da média de 200 dias",
-     "27% abaixo do máximo de 52 semanas",
+     "15% abaixo da média de 200 dias",
+     "28% abaixo do máximo de 52 semanas",
      "P/L de 12"
     ]
    },
    "HYNIX": {
     "n": "SK hynix",
-    "p": 1268000.0,
+    "p": 1165000.0,
     "cur": "KRW",
-    "ma200": 1552470.0,
+    "ma200": 1553825.0,
     "h52": 2919000.0,
     "div": 12,
     "motivos": [
      "dividendos há 12 anos seguidos",
-     "18% abaixo da média de 200 dias",
-     "57% abaixo do máximo de 52 semanas",
+     "25% abaixo da média de 200 dias",
+     "60% abaixo do máximo de 52 semanas",
      "analistas a favor (39 opiniões)",
      "P/L de 2",
      "lucros a crescer 205%"
     ]
    },
-   "IBS": {
-    "n": "Ibersol-SGPS",
-    "p": 8.81,
-    "cur": "EUR",
-    "ma200": 10.4123,
-    "h52": 12.38,
-    "div": 4,
+   "ISRG": {
+    "n": "Intuitive Surgical, Inc.",
+    "p": 395.64,
+    "cur": "USD",
+    "ma200": 422.878,
+    "h52": 592.85,
+    "div": 0,
     "motivos": [
-     "15% abaixo da média de 200 dias",
-     "29% abaixo do máximo de 52 semanas",
-     "P/L de 19"
+     "6% abaixo da média de 200 dias",
+     "33% abaixo do máximo de 52 semanas",
+     "analistas a favor (31 opiniões)"
     ]
    },
    "JMT": {
     "n": "J.MARTINS,SGPS",
-    "p": 18.63,
+    "p": 18.67,
     "cur": "EUR",
-    "ma200": 18.6035,
+    "ma200": 18.5894,
     "h52": 22.46,
     "div": 14,
     "motivos": [
      "dividendos há 14 anos seguidos",
      "analistas a favor (21 opiniões)",
-     "P/L de 15"
+     "P/L de 14"
     ]
    },
    "JPM": {
     "n": "JP Morgan Chase & Co.",
-    "p": 312.69,
+    "p": 303.18,
     "cur": "USD",
-    "ma200": 325.766,
+    "ma200": 325.7654,
     "h52": 365.18,
     "div": 42,
     "motivos": [
      "dividendos há 42 anos seguidos",
-     "4% abaixo da média de 200 dias",
+     "7% abaixo da média de 200 dias",
      "analistas a favor (24 opiniões)",
      "P/L de 12",
      "lucros a crescer 10%"
@@ -547,9 +566,9 @@
    },
    "KO": {
     "n": "Coca-Cola Company (The)",
-    "p": 96.08,
+    "p": 95.18,
     "cur": "USD",
-    "ma200": 84.9033,
+    "ma200": 84.9768,
     "h52": 99.48,
     "div": 64,
     "motivos": [
@@ -560,9 +579,9 @@
    },
    "LLY": {
     "n": "Eli Lilly and Company",
-    "p": 1407.6899,
+    "p": 1369.98,
     "cur": "USD",
-    "ma200": 1139.9144,
+    "ma200": 1141.6202,
     "h52": 1443.5,
     "div": 54,
     "motivos": [
@@ -573,38 +592,38 @@
    },
    "LRCX": {
     "n": "Lam Research Corporation",
-    "p": 191.72,
+    "p": 177.87,
     "cur": "USD",
-    "ma200": 281.0175,
+    "ma200": 280.6594,
     "h52": 433.33,
     "div": 12,
     "motivos": [
      "dividendos há 12 anos seguidos",
-     "32% abaixo da média de 200 dias",
-     "56% abaixo do máximo de 52 semanas",
+     "37% abaixo da média de 200 dias",
+     "59% abaixo do máximo de 52 semanas",
      "analistas a favor (30 opiniões)",
-     "P/L de 16",
+     "P/L de 15",
      "lucros a crescer 77%"
     ]
    },
    "LUNR": {
     "n": "Intuitive Machines, Inc.",
-    "p": 10.25,
+    "p": 9.87,
     "cur": "USD",
-    "ma200": 18.6759,
+    "ma200": 18.6458,
     "h52": 45.7,
     "div": 0,
     "motivos": [
-     "45% abaixo da média de 200 dias",
+     "47% abaixo da média de 200 dias",
      "78% abaixo do máximo de 52 semanas",
      "analistas a favor (11 opiniões)"
     ]
    },
    "MA": {
     "n": "Mastercard Incorporated",
-    "p": 676.7,
+    "p": 663.34,
     "cur": "USD",
-    "ma200": 552.6755,
+    "ma200": 553.4453,
     "h52": 677.43,
     "div": 20,
     "motivos": [
@@ -615,37 +634,37 @@
    },
    "MARA": {
     "n": "MARA Holdings, Inc.",
-    "p": 5.52,
+    "p": 5.08,
     "cur": "USD",
-    "ma200": 10.4205,
+    "ma200": 10.403,
     "h52": 14.85,
     "div": 0,
     "motivos": [
-     "47% abaixo da média de 200 dias",
-     "63% abaixo do máximo de 52 semanas",
+     "51% abaixo da média de 200 dias",
+     "66% abaixo do máximo de 52 semanas",
      "lucros a crescer 382%"
     ]
    },
    "MBG": {
     "n": "Mercedes-Benz Group AG        N",
-    "p": 36.14,
+    "p": 36.35,
     "cur": "EUR",
-    "ma200": 46.1276,
+    "ma200": 46.0305,
     "h52": 61.93,
     "div": 15,
     "motivos": [
      "dividendos há 15 anos seguidos",
-     "22% abaixo da média de 200 dias",
-     "42% abaixo do máximo de 52 semanas",
+     "21% abaixo da média de 200 dias",
+     "41% abaixo do máximo de 52 semanas",
      "P/L de 6",
      "lucros a crescer 34%"
     ]
    },
    "META": {
     "n": "Meta Platforms, Inc.",
-    "p": 651.17,
+    "p": 649.34,
     "cur": "USD",
-    "ma200": 627.3041,
+    "ma200": 627.2824,
     "h52": 777.59,
     "div": 2,
     "motivos": [
@@ -656,9 +675,9 @@
    },
    "MO": {
     "n": "Altria Group, Inc.",
-    "p": 78.56,
+    "p": 77.32,
     "cur": "USD",
-    "ma200": 70.5784,
+    "ma200": 70.6165,
     "h52": 79.28,
     "div": 64,
     "motivos": [
@@ -669,9 +688,9 @@
    },
    "MRK": {
     "n": "Merck & Company, Inc.",
-    "p": 141.91,
+    "p": 139.48,
     "cur": "USD",
-    "ma200": 130.4628,
+    "ma200": 130.5479,
     "h52": 156.45,
     "div": 64,
     "motivos": [
@@ -682,43 +701,44 @@
    },
    "MRVL": {
     "n": "Marvell Technology, Inc.",
-    "p": 153.88,
+    "p": 145.17,
     "cur": "USD",
-    "ma200": 192.6195,
+    "ma200": 192.9408,
     "h52": 316.43,
     "div": 14,
     "motivos": [
      "dividendos há 14 anos seguidos",
-     "20% abaixo da média de 200 dias",
-     "51% abaixo do máximo de 52 semanas",
+     "25% abaixo da média de 200 dias",
+     "54% abaixo do máximo de 52 semanas",
      "analistas a favor (38 opiniões)",
-     "P/L de 18"
+     "P/L de 17"
     ]
    },
    "MSFT": {
     "n": "Microsoft Corporation",
-    "p": 457.89,
+    "p": 441.6,
     "cur": "USD",
-    "ma200": 448.2319,
+    "ma200": 448.4369,
     "h52": 555.8,
     "div": 23,
     "motivos": [
      "dividendos há 23 anos seguidos",
+     "21% abaixo do máximo de 52 semanas",
      "analistas a favor (54 opiniões)",
-     "P/L de 19",
+     "P/L de 18",
      "lucros a crescer 32%"
     ]
    },
    "MSTR": {
     "n": "Strategy Inc",
-    "p": 70.1,
+    "p": 64.33,
     "cur": "USD",
-    "ma200": 128.5358,
+    "ma200": 128.1792,
     "h52": 195.94,
     "div": 0,
     "motivos": [
-     "45% abaixo da média de 200 dias",
-     "64% abaixo do máximo de 52 semanas",
+     "50% abaixo da média de 200 dias",
+     "67% abaixo do máximo de 52 semanas",
      "analistas a favor (15 opiniões)",
      "P/L de 4",
      "lucros a crescer 432%"
@@ -726,24 +746,24 @@
    },
    "MU": {
     "n": "Micron Technology, Inc.",
-    "p": 739.08,
+    "p": 709.77,
     "cur": "USD",
-    "ma200": 789.5684,
+    "ma200": 790.9722,
     "h52": 1213.5601,
     "div": 5,
     "motivos": [
-     "6% abaixo da média de 200 dias",
-     "39% abaixo do máximo de 52 semanas",
+     "10% abaixo da média de 200 dias",
+     "42% abaixo do máximo de 52 semanas",
      "analistas a favor (45 opiniões)",
-     "P/L de 4",
+     "P/L de 3",
      "lucros a crescer 1060%"
     ]
    },
    "NFLX": {
     "n": "Netflix, Inc.",
-    "p": 59.94,
+    "p": 59.99,
     "cur": "USD",
-    "ma200": 78.8054,
+    "ma200": 78.6919,
     "h52": 107.79,
     "div": 0,
     "motivos": [
@@ -756,49 +776,49 @@
    },
    "NINTENDO": {
     "n": "NINTENDO CO LTD",
-    "p": 9042.0,
+    "p": 8763.0,
     "cur": "JPY",
-    "ma200": 8157.505,
+    "ma200": 8159.075,
     "h52": 11730.0,
     "div": 25,
     "motivos": [
      "dividendos há 25 anos seguidos",
-     "23% abaixo do máximo de 52 semanas",
+     "25% abaixo do máximo de 52 semanas",
      "analistas a favor (27 opiniões)"
     ]
    },
    "NKE": {
     "n": "Nike, Inc.",
-    "p": 35.25,
+    "p": 34.09,
     "cur": "USD",
-    "ma200": 42.4195,
+    "ma200": 42.273,
     "h52": 67.78,
     "div": 39,
     "motivos": [
      "dividendos há 39 anos seguidos",
-     "17% abaixo da média de 200 dias",
-     "48% abaixo do máximo de 52 semanas"
+     "19% abaixo da média de 200 dias",
+     "50% abaixo do máximo de 52 semanas"
     ]
    },
    "NOC": {
     "n": "Northrop Grumman Corporation",
-    "p": 572.13,
+    "p": 573.97,
     "cur": "USD",
-    "ma200": 572.2261,
+    "ma200": 571.5776,
     "h52": 768.02,
     "div": 44,
     "motivos": [
      "dividendos há 44 anos seguidos",
-     "26% abaixo do máximo de 52 semanas",
+     "25% abaixo do máximo de 52 semanas",
      "analistas a favor (25 opiniões)",
      "P/L de 19"
     ]
    },
    "NOS": {
     "n": "NOS, SGPS, SA",
-    "p": 6.135,
+    "p": 6.075,
     "cur": "EUR",
-    "ma200": 5.2697,
+    "ma200": 5.2748,
     "h52": 6.14,
     "div": 22,
     "motivos": [
@@ -809,28 +829,28 @@
    },
    "NOVO-B": {
     "n": "Novo Nordisk B A/S",
-    "p": 288.8,
+    "p": 285.4,
     "cur": "DKK",
-    "ma200": 278.2675,
+    "ma200": 278.4632,
     "h52": 401.35,
     "div": 25,
     "motivos": [
      "dividendos há 25 anos seguidos",
-     "28% abaixo do máximo de 52 semanas",
+     "29% abaixo do máximo de 52 semanas",
      "P/L de 13"
     ]
    },
    "ORCL": {
     "n": "Oracle Corporation",
-    "p": 99.35,
+    "p": 96.76,
     "cur": "USD",
-    "ma200": 150.2113,
+    "ma200": 149.9557,
     "h52": 248.15,
     "div": 17,
     "motivos": [
      "dividendos há 17 anos seguidos",
-     "34% abaixo da média de 200 dias",
-     "60% abaixo do máximo de 52 semanas",
+     "35% abaixo da média de 200 dias",
+     "61% abaixo do máximo de 52 semanas",
      "analistas a favor (41 opiniões)",
      "P/L de 9",
      "lucros a crescer 55%"
@@ -838,14 +858,14 @@
    },
    "PBR": {
     "n": "Petroleo Brasileiro S.A. Petrob",
-    "p": 16.42,
+    "p": 16.24,
     "cur": "USD",
-    "ma200": 19.4846,
+    "ma200": 19.4822,
     "h52": 26.16,
     "div": 8,
     "motivos": [
-     "16% abaixo da média de 200 dias",
-     "37% abaixo do máximo de 52 semanas",
+     "17% abaixo da média de 200 dias",
+     "38% abaixo do máximo de 52 semanas",
      "analistas a favor (13 opiniões)",
      "P/L de 4",
      "lucros a crescer 22%"
@@ -853,36 +873,38 @@
    },
    "PEP": {
     "n": "Pepsico, Inc.",
-    "p": 136.46,
+    "p": 134.17,
     "cur": "USD",
-    "ma200": 143.702,
+    "ma200": 143.527,
     "h52": 170.49,
     "div": 54,
     "motivos": [
      "dividendos há 54 anos seguidos",
-     "5% abaixo da média de 200 dias",
+     "7% abaixo da média de 200 dias",
+     "21% abaixo do máximo de 52 semanas",
      "P/L de 16",
      "lucros a crescer 17%"
     ]
    },
    "PNR": {
     "n": "Pentair plc.",
-    "p": 70.53,
+    "p": 68.21,
     "cur": "USD",
-    "ma200": 71.7668,
+    "ma200": 71.6037,
     "h52": 108.14,
     "div": 36,
     "motivos": [
      "dividendos há 36 anos seguidos",
-     "35% abaixo do máximo de 52 semanas",
+     "5% abaixo da média de 200 dias",
+     "37% abaixo do máximo de 52 semanas",
      "P/L de 13"
     ]
    },
    "PROX": {
     "n": "PROXIMUS",
-    "p": 6.41,
+    "p": 6.47,
     "cur": "EUR",
-    "ma200": 6.3976,
+    "ma200": 6.3933,
     "h52": 8.47,
     "div": 21,
     "motivos": [
@@ -894,9 +916,9 @@
    },
    "PSX": {
     "n": "Phillips 66",
-    "p": 249.67,
+    "p": 246.03,
     "cur": "USD",
-    "ma200": 212.6547,
+    "ma200": 213.1253,
     "h52": 297.29,
     "div": 14,
     "motivos": [
@@ -908,78 +930,79 @@
    },
    "QCOM": {
     "n": "QUALCOMM Incorporated",
-    "p": 160.97,
+    "p": 151.96,
     "cur": "USD",
-    "ma200": 172.0471,
+    "ma200": 172.0778,
     "h52": 251.02,
     "div": 23,
     "motivos": [
      "dividendos há 23 anos seguidos",
-     "6% abaixo da média de 200 dias",
-     "36% abaixo do máximo de 52 semanas",
+     "12% abaixo da média de 200 dias",
+     "39% abaixo do máximo de 52 semanas",
      "P/L de 13"
     ]
    },
    "RDDT": {
     "n": "Reddit, Inc.",
-    "p": 96.29,
+    "p": 93.52,
     "cur": "USD",
-    "ma200": 148.974,
+    "ma200": 148.6933,
     "h52": 258.93,
     "div": 0,
     "motivos": [
-     "35% abaixo da média de 200 dias",
-     "63% abaixo do máximo de 52 semanas",
-     "P/L de 11",
+     "37% abaixo da média de 200 dias",
+     "64% abaixo do máximo de 52 semanas",
+     "P/L de 10",
      "lucros a crescer 75%"
     ]
    },
    "RIO": {
     "n": "Rio Tinto Plc",
-    "p": 81.4,
+    "p": 78.31,
     "cur": "USD",
-    "ma200": 94.5231,
+    "ma200": 94.4108,
     "h52": 112.04,
     "div": 36,
     "motivos": [
      "dividendos há 36 anos seguidos",
-     "14% abaixo da média de 200 dias",
-     "27% abaixo do máximo de 52 semanas",
+     "17% abaixo da média de 200 dias",
+     "30% abaixo do máximo de 52 semanas",
      "P/L de 10",
      "lucros a crescer 47%"
     ]
    },
    "RIOT": {
     "n": "Riot Platforms, Inc.",
-    "p": 18.88,
+    "p": 17.81,
     "cur": "USD",
-    "ma200": 19.6044,
+    "ma200": 19.608,
     "h52": 28.69,
     "div": 0,
     "motivos": [
-     "4% abaixo da média de 200 dias",
-     "34% abaixo do máximo de 52 semanas",
+     "9% abaixo da média de 200 dias",
+     "38% abaixo do máximo de 52 semanas",
      "analistas a favor (22 opiniões)"
     ]
    },
    "RYAAY": {
     "n": "Ryanair Holdings plc",
-    "p": 56.68,
+    "p": 55.67,
     "cur": "USD",
-    "ma200": 58.2135,
+    "ma200": 58.1559,
     "h52": 73.82,
     "div": 2,
     "motivos": [
-     "23% abaixo do máximo de 52 semanas",
+     "4% abaixo da média de 200 dias",
+     "25% abaixo do máximo de 52 semanas",
      "analistas a favor (6 opiniões)",
      "P/L de 13"
     ]
    },
    "SAP": {
     "n": "SAP SE                        I",
-    "p": 186.82,
+    "p": 182.44,
     "cur": "EUR",
-    "ma200": 168.6107,
+    "ma200": 168.6944,
     "h52": 215.75,
     "div": 27,
     "motivos": [
@@ -990,9 +1013,9 @@
    },
    "SHEL": {
     "n": "Shell PLC",
-    "p": 99.71,
+    "p": 97.87,
     "cur": "USD",
-    "ma200": 91.1618,
+    "ma200": 91.2398,
     "h52": 108.69,
     "div": 41,
     "motivos": [
@@ -1003,38 +1026,38 @@
    },
    "SIE": {
     "n": "SIEMENS AG                    N",
-    "p": 266.5,
+    "p": 256.85,
     "cur": "EUR",
-    "ma200": 261.7595,
+    "ma200": 261.908,
     "h52": 289.85,
     "div": 26,
     "motivos": [
      "dividendos há 26 anos seguidos",
      "analistas a favor (24 opiniões)",
-     "P/L de 20",
+     "P/L de 19",
      "lucros a crescer 35%"
     ]
    },
    "SNDK": {
     "n": "Sandisk Corporation",
-    "p": 93.42,
+    "p": 85.43,
     "cur": "USD",
-    "ma200": 161.5132,
+    "ma200": 161.5451,
     "h52": 291.875,
     "div": 0,
     "motivos": [
-     "42% abaixo da média de 200 dias",
-     "68% abaixo do máximo de 52 semanas",
+     "47% abaixo da média de 200 dias",
+     "71% abaixo do máximo de 52 semanas",
      "analistas a favor (24 opiniões)",
-     "P/L de 3",
+     "P/L de 2",
      "lucros a crescer 6910%"
     ]
    },
    "SO": {
     "n": "Southern Company (The)",
-    "p": 94.54,
+    "p": 93.93,
     "cur": "USD",
-    "ma200": 92.9148,
+    "ma200": 92.9048,
     "h52": 99.11,
     "div": 44,
     "motivos": [
@@ -1045,45 +1068,45 @@
    },
    "SOFI": {
     "n": "SoFi Technologies, Inc.",
-    "p": 13.33,
+    "p": 12.65,
     "cur": "USD",
-    "ma200": 16.7451,
+    "ma200": 16.7119,
     "h52": 29.28,
     "div": 0,
     "motivos": [
-     "20% abaixo da média de 200 dias",
-     "54% abaixo do máximo de 52 semanas",
-     "P/L de 15",
+     "24% abaixo da média de 200 dias",
+     "57% abaixo do máximo de 52 semanas",
+     "P/L de 14",
      "lucros a crescer 64%"
     ]
    },
    "STM": {
     "n": "STMicroelectronics N.V.",
-    "p": 41.83,
+    "p": 39.62,
     "cur": "USD",
-    "ma200": 51.8184,
+    "ma200": 51.8437,
     "h52": 79.91,
     "div": 27,
     "motivos": [
      "dividendos há 27 anos seguidos",
-     "19% abaixo da média de 200 dias",
-     "48% abaixo do máximo de 52 semanas",
+     "24% abaixo da média de 200 dias",
+     "50% abaixo do máximo de 52 semanas",
      "analistas a favor (13 opiniões)",
-     "P/L de 15",
+     "P/L de 14",
      "lucros a crescer 21%"
     ]
    },
    "STX": {
     "n": "Seagate Technology Holdings PLC",
-    "p": 537.92,
+    "p": 504.57,
     "cur": "USD",
-    "ma200": 710.1152,
+    "ma200": 710.5288,
     "h52": 1094.04,
     "div": 15,
     "motivos": [
      "dividendos há 15 anos seguidos",
-     "24% abaixo da média de 200 dias",
-     "51% abaixo do máximo de 52 semanas",
+     "29% abaixo da média de 200 dias",
+     "54% abaixo do máximo de 52 semanas",
      "analistas a favor (24 opiniões)",
      "P/L de 8",
      "lucros a crescer 212%"
@@ -1091,23 +1114,23 @@
    },
    "TCEHY": {
     "n": "Tencent Holding Ltd.",
-    "p": 44.49,
+    "p": 43.99,
     "cur": "USD",
-    "ma200": 57.2026,
+    "ma200": 57.0882,
     "h52": 82.4,
     "div": 16,
     "motivos": [
      "dividendos há 16 anos seguidos",
-     "22% abaixo da média de 200 dias",
-     "46% abaixo do máximo de 52 semanas",
+     "23% abaixo da média de 200 dias",
+     "47% abaixo do máximo de 52 semanas",
      "P/L de 10"
     ]
    },
    "TENCENT": {
     "n": "TENCENT",
-    "p": 349.4,
+    "p": 347.2,
     "cur": "HKD",
-    "ma200": 448.098,
+    "ma200": 447.144,
     "h52": 633.0,
     "div": 18,
     "motivos": [
@@ -1120,9 +1143,9 @@
    },
    "TOYOTA": {
     "n": "TOYOTA MOTOR CORP",
-    "p": 3373.0,
+    "p": 3365.0,
     "cur": "JPY",
-    "ma200": 3128.925,
+    "ma200": 3127.42,
     "h52": 3944.0,
     "div": 27,
     "motivos": [
@@ -1133,43 +1156,44 @@
    },
    "TSM": {
     "n": "Taiwan Semiconductor Manufactur",
-    "p": 341.43,
+    "p": 324.26,
     "cur": "USD",
-    "ma200": 403.0102,
+    "ma200": 402.6929,
     "h52": 485.8,
     "div": 22,
     "motivos": [
      "dividendos há 22 anos seguidos",
-     "15% abaixo da média de 200 dias",
-     "30% abaixo do máximo de 52 semanas",
-     "P/L de 15",
+     "19% abaixo da média de 200 dias",
+     "33% abaixo do máximo de 52 semanas",
+     "P/L de 14",
      "lucros a crescer 69%"
     ]
    },
    "UBER": {
     "n": "Uber Technologies, Inc.",
-    "p": 61.57,
+    "p": 60.55,
     "cur": "USD",
-    "ma200": 71.9572,
+    "ma200": 71.8958,
     "h52": 87.59,
     "div": 0,
     "motivos": [
-     "14% abaixo da média de 200 dias",
-     "30% abaixo do máximo de 52 semanas",
+     "16% abaixo da média de 200 dias",
+     "31% abaixo do máximo de 52 semanas",
      "analistas a favor (47 opiniões)",
      "P/L de 14"
     ]
    },
    "UNH": {
     "n": "UnitedHealth Group Incorporated",
-    "p": 359.68,
+    "p": 346.02,
     "cur": "USD",
-    "ma200": 372.791,
+    "ma200": 373.1001,
     "h52": 436.35,
     "div": 36,
     "motivos": [
      "dividendos há 36 anos seguidos",
-     "4% abaixo da média de 200 dias",
+     "7% abaixo da média de 200 dias",
+     "21% abaixo do máximo de 52 semanas",
      "analistas a favor (26 opiniões)",
      "P/L de 15",
      "lucros a crescer 76%"
@@ -1177,22 +1201,23 @@
    },
    "UNP": {
     "n": "Union Pacific Corporation",
-    "p": 293.05,
+    "p": 284.58,
     "cur": "USD",
-    "ma200": 277.4546,
+    "ma200": 277.5562,
     "h52": 310.62,
     "div": 46,
     "motivos": [
      "dividendos há 46 anos seguidos",
      "analistas a favor (24 opiniões)",
+     "P/L de 20",
      "lucros a crescer 16%"
     ]
    },
    "V": {
     "n": "Visa Inc.",
-    "p": 439.72,
+    "p": 430.51,
     "cur": "USD",
-    "ma200": 355.6237,
+    "ma200": 356.2113,
     "h52": 439.72,
     "div": 18,
     "motivos": [
@@ -1203,27 +1228,27 @@
    },
    "VALE": {
     "n": "VALE S.A.",
-    "p": 10.26,
+    "p": 9.94,
     "cur": "USD",
-    "ma200": 14.4891,
+    "ma200": 14.4512,
     "h52": 17.82,
     "div": 24,
     "motivos": [
      "dividendos há 24 anos seguidos",
-     "29% abaixo da média de 200 dias",
-     "42% abaixo do máximo de 52 semanas",
+     "31% abaixo da média de 200 dias",
+     "44% abaixo do máximo de 52 semanas",
      "P/L de 6"
     ]
    },
    "VG": {
     "n": "Venture Global, Inc.",
-    "p": 11.46,
+    "p": 11.4,
     "cur": "USD",
-    "ma200": 13.0824,
+    "ma200": 13.0928,
     "h52": 17.53,
     "div": 1,
     "motivos": [
-     "12% abaixo da média de 200 dias",
+     "13% abaixo da média de 200 dias",
      "35% abaixo do máximo de 52 semanas",
      "analistas a favor (19 opiniões)",
      "P/L de 7",
@@ -1232,49 +1257,37 @@
    },
    "VICI": {
     "n": "VICI Properties Inc.",
-    "p": 24.32,
+    "p": 23.88,
     "cur": "USD",
-    "ma200": 26.3939,
+    "ma200": 26.3621,
     "h52": 30.36,
     "div": 8,
     "motivos": [
-     "8% abaixo da média de 200 dias",
+     "9% abaixo da média de 200 dias",
+     "21% abaixo do máximo de 52 semanas",
      "analistas a favor (24 opiniões)",
      "P/L de 8"
     ]
    },
-   "VOD": {
-    "n": "VODAFONE GROUP PLC ORD USD0.20 ",
-    "p": 1.114,
-    "cur": "GBP",
-    "ma200": 1.1498,
-    "h52": 1.3175,
-    "div": 33,
-    "motivos": [
-     "dividendos há 33 anos seguidos",
-     "3% abaixo da média de 200 dias",
-     "P/L de 11"
-    ]
-   },
    "VOW3": {
     "n": "VOLKSWAGEN AG                 V",
-    "p": 63.22,
+    "p": 64.08,
     "cur": "EUR",
-    "ma200": 78.2012,
+    "ma200": 78.0539,
     "h52": 108.6,
     "div": 26,
     "motivos": [
      "dividendos há 26 anos seguidos",
-     "19% abaixo da média de 200 dias",
-     "42% abaixo do máximo de 52 semanas",
+     "18% abaixo da média de 200 dias",
+     "41% abaixo do máximo de 52 semanas",
      "P/L de 3"
     ]
    },
    "VZ": {
     "n": "Verizon Communications Inc.",
-    "p": 48.4,
+    "p": 48.01,
     "cur": "USD",
-    "ma200": 47.1052,
+    "ma200": 47.0991,
     "h52": 51.45,
     "div": 42,
     "motivos": [
@@ -1285,49 +1298,49 @@
    },
    "WDC": {
     "n": "Western Digital Corporation",
-    "p": 315.12,
+    "p": 296.74,
     "cur": "USD",
-    "ma200": 423.8512,
+    "ma200": 423.8802,
     "h52": 746.23,
     "div": 1,
     "motivos": [
-     "26% abaixo da média de 200 dias",
-     "58% abaixo do máximo de 52 semanas",
+     "30% abaixo da média de 200 dias",
+     "60% abaixo do máximo de 52 semanas",
      "analistas a favor (24 opiniões)",
-     "P/L de 8",
+     "P/L de 7",
      "lucros a crescer 51%"
     ]
    },
    "WISE": {
     "n": "WISE GROUP PLC CLS A ORD USD0.0",
-    "p": 9.24,
+    "p": 9.012,
     "cur": "GBP",
-    "ma200": 9.0904,
+    "ma200": 9.0916,
     "h52": 10.905,
     "div": 0,
     "motivos": [
      "analistas a favor (15 opiniões)",
-     "P/L de 19",
+     "P/L de 18",
      "lucros a crescer 8%"
     ]
    },
    "ZTS": {
     "n": "Zoetis Inc.",
-    "p": 83.38,
+    "p": 81.82,
     "cur": "USD",
-    "ma200": 87.6563,
+    "ma200": 87.4207,
     "h52": 131.1,
     "div": 13,
     "motivos": [
      "dividendos há 13 anos seguidos",
-     "5% abaixo da média de 200 dias",
-     "36% abaixo do máximo de 52 semanas",
+     "6% abaixo da média de 200 dias",
+     "38% abaixo do máximo de 52 semanas",
      "P/L de 13"
     ]
    }
   }
  },
- "asOf": "2026-12-11T11:08:55Z",
- "source": "Durante a sessão via Yahoo Finance",
+ "asOf": "2026-12-11T21:00:00Z",
+ "source": "Fecho via Yahoo Finance",
  "erros": []
 }
