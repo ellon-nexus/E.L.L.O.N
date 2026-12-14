@@ -1,5 +1,195 @@
 [
  {
+  "asOf": "2026-12-14T07:45:00Z",
+  "capa_foto": "european central bank building",
+  "capa_titulo": "Semana decisiva para juros e prestações",
+  "id": "2026-12-14",
+  "ideas": [
+   {
+    "market": "Nasdaq (EUA)",
+    "name": "Broadcom",
+    "risks": "A ação está mais de um terço abaixo do máximo de junho, depende de poucos clientes de IA e pode sofrer se o investimento em centros de dados abrandar.",
+    "sources": [
+     {
+      "title": "SiliconANGLE, 09/12/2026",
+      "url": "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/"
+     }
+    ],
+    "tag": "Tecnologia",
+    "thesis": "No último trimestre a Broadcom faturou 35,44 mil milhões de dólares (+97%), com 22,3 mil milhões em chips de IA (+245%), e subiu a previsão de receita de IA para 2027 para 125 mil milhões. Anunciou ainda uma recompra de ações de 20 mil milhões e um dividendo 11% mais alto.",
+    "ticker": "AVGO"
+   },
+   {
+    "market": "Nasdaq (EUA)",
+    "name": "Costco",
+    "risks": "Parte do lucro vem de itens pontuais, a ação já negoceia a preços exigentes e um abrandamento do consumo ou novas tarifas podem travar o crescimento.",
+    "sources": [
+     {
+      "title": "Costco (comunicado), 10/12/2026",
+      "url": "https://finviz.com/news/432541/costco-wholesale-corporation-reports-first-quarter-fiscal-year-2027-operating-results"
+     }
+    ],
+    "tag": "Consumo",
+    "thesis": "A Costco vendeu 74,36 mil milhões de dólares no trimestre (+12,7%) e as vendas comparáveis subiram 11,0% (7,7% sem combustível e câmbio). O lucro por ação foi de 5,66 dólares e inclui ganhos pontuais com reembolsos de tarifas e impostos.",
+    "ticker": "COST"
+   },
+   {
+    "market": "Bolsa de Madrid (Espanha)",
+    "name": "Banco Santander",
+    "risks": "O lucro inclui uma mais-valia de 1,9 mil milhões com a venda do banco na Polónia, as imparidades subiram 13% (sobretudo Argentina) e juros altos podem aumentar o incumprimento.",
+    "sources": [
+     {
+      "title": "Santander, 10/2026",
+      "url": "https://www.santander.com/en/press-room/press-releases/2026/10/q3-2026-santander-bank-results"
+     }
+    ],
+    "tag": "Bancos",
+    "thesis": "O Santander lucrou 12.405 milhões de euros em nove meses (+20%), com margem financeira de 34.614 milhões (+10%) e rentabilidade de 16,0%. Um BCE a subir juros tende a favorecer bancos com muito crédito a taxa variável.",
+    "ticker": "SAN"
+   },
+   {
+    "market": "Nasdaq (EUA)",
+    "name": "United Airlines",
+    "risks": "O ganho depende de o petróleo continuar baixo; se a guerra com o Irão se agravar, o combustível volta a subir, e juros altos pesam no consumo.",
+    "sources": [
+     {
+      "title": "Magica, 12/12/2026",
+      "url": "https://magica.com/news/wall-street-rebound-oil-ai-financing"
+     }
+    ],
+    "tag": "Viagens",
+    "thesis": "A United subiu 10,8% e a American Airlines 9,3% na sexta-feira, no dia em que o Brent caiu 6% para 84,77 dólares, o valor mais baixo em quatro meses. Combustível mais barato melhora as margens das companhias aéreas.",
+    "ticker": "UAL"
+   },
+   {
+    "market": "Criptomoedas",
+    "name": "Bitcoin",
+    "risks": "É muito volátil, pode perder-se grande parte do valor investido e não paga dividendos.",
+    "sources": [
+     {
+      "title": "Cointelegraph, 11/12/2026",
+      "url": "https://cointelegraph.com/news/bitcoin-45k-oil-tumbles-tech-stocks-rebound"
+     }
+    ],
+    "tag": "Cripto",
+    "thesis": "O Bitcoin chegou a cair para cerca de 45.620 dólares na sexta-feira, abaixo do preço realizado de 51.419 dólares da CryptoQuant; os analistas vigiam os 45.000 e os 50.000 dólares. A subida de juros da Fed e a queda das ações de tecnologia pesaram no preço.",
+    "ticker": "BTC"
+   }
+  ],
+  "legenda": "Os juros voltam a ser o tema da semana: a Fed já subiu e o BCE deve seguir na quinta-feira. Para quem tem crédito à habitação a taxa variável, isto pode significar prestações mais altas. Pelo lado positivo, o petróleo caiu para o valor mais baixo em quatro meses. Segue a Conjuntura Diária para perceberes o que muda no teu bolso.\n\n#conjunturadiaria #economia #juros #euribor #BCE #Fed #petroleo #finanças #markets #economy",
+  "next": "amanhã de manhã",
+  "slides": [
+   {
+    "foto": "european central bank building",
+    "tag": "Juros",
+    "texto": "Os mercados dão cerca de 93% de probabilidade a uma subida do BCE de 2,50% para 2,75% a 17 de dezembro. Quem tem crédito à habitação a taxa variável pode ver a prestação aumentar.",
+    "tipo": "noticia",
+    "titulo": "BCE deve subir os juros na quinta-feira"
+   },
+   {
+    "foto": "oil refinery at dusk",
+    "tag": "Petróleo",
+    "texto": "O Brent desceu 6% na sexta-feira, para 84,77 dólares, com a esperança de que a guerra EUA-Irão acabe. Menos petróleo caro alivia combustíveis e bilhetes de avião.",
+    "tipo": "noticia",
+    "titulo": "Brent cai para o mínimo de quatro meses"
+   },
+   {
+    "foto": "federal reserve building",
+    "tag": "Fed",
+    "texto": "A Reserva Federal subiu 25 pontos-base, para 4,00%–4,25%, por 12 votos a 0. A inflação nos EUA está em 3,7% e há cerca de 73% de hipóteses de nova subida em janeiro.",
+    "tipo": "noticia",
+    "titulo": "Fed sobe juros e admite mais subidas"
+   },
+   {
+    "foto": "computer chip close up",
+    "tag": "Tecnologia",
+    "texto": "A Broadcom faturou 35,4 mil milhões de dólares (+97%) e prevê 38,7 mil milhões no próximo trimestre. A IA continua a puxar o setor, mas há dúvidas sobre o retorno de tanto investimento.",
+    "tipo": "noticia",
+    "titulo": "Broadcom: vendas de chips de IA disparam 245%"
+   },
+   {
+    "foto": "mumbai skyline financial district",
+    "tag": "Índia",
+    "texto": "O banco central indiano subiu a taxa diretora para 6,00% para travar os preços. A rupia ronda 92,85 por dólar, o que encarece importações como o petróleo.",
+    "tipo": "noticia",
+    "titulo": "Índia sobe juros em 0,5 pontos para 6%"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Magica: Wall Street, petróleo e IA (EUA), 12/12/2026",
+    "url": "https://magica.com/news/wall-street-rebound-oil-ai-financing"
+   },
+   {
+    "title": "Morningstar: BCE e juros em 2027 (Europa)",
+    "url": "https://global.morningstar.com/en-eu/economy/will-ecb-raise-interest-rates-again-2027"
+   },
+   {
+    "title": "ComparaJá: Euribor médias de novembro (Portugal)",
+    "url": "https://www.comparaja.pt/credito-habitacao/noticias/euribor-medias-de-novembro-2026-voltam-a-subir"
+   },
+   {
+    "title": "CaixaBank Research: economia portuguesa (Portugal)",
+    "url": "https://www.caixabankresearch.com/en/economics-markets/recent-developments/economia-portuguesa-avanza-patron-crecimiento-mas-equilibrado"
+   },
+   {
+    "title": "TMGM: resumo da manhã, RBI e OCDE (Ásia)",
+    "url": "https://www.tmgm.com/en/analysis/market-insight/morning-brief-2026-12-03"
+   },
+   {
+    "title": "The Daily Guardian: mercados emergentes da América Latina",
+    "url": "https://thedailyguardian.com/world/emerging-markets-latam-assets-head-for-second-weekly-decline-as-rate-outlook-weighs-782960/"
+   },
+   {
+    "title": "Al Jazeera: Câmara dos EUA e guerra no Irão (Médio Oriente)",
+    "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans"
+   },
+   {
+    "title": "Unite.AI: relatório trimestral da Nvidia",
+    "url": "https://www.unite.ai/nvidia-files-delayed-10-q-with-reporting-controls-still-ineffective/"
+   },
+   {
+    "title": "SiliconANGLE: resultados da Broadcom",
+    "url": "https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/"
+   },
+   {
+    "title": "Cointelegraph: Bitcoin e mercados",
+    "url": "https://cointelegraph.com/news/bitcoin-45k-oil-tumbles-tech-stocks-rebound"
+   },
+   {
+    "title": "Santander: resultados de nove meses (Europa)",
+    "url": "https://www.santander.com/en/press-room/press-releases/2026/10/q3-2026-santander-bank-results"
+   }
+  ],
+  "summary": "Esta é a semana em que os juros voltam a mandar na vida de muita gente. Depois de a Reserva Federal norte-americana ter subido a taxa para 4,00%–4,25%, o Banco Central Europeu deve fazer o mesmo na quinta-feira, levando a taxa de depósito de 2,50% para 2,75%, o que tende a encarecer prestações da casa a taxa variável. Ao mesmo tempo, o petróleo desceu para o valor mais baixo em quatro meses (Brent a 84,77 dólares), o que dá algum alívio nos combustíveis e nas viagens. Em Portugal, a economia cresce 2,4% num ano, mas a inflação continua nos 3,4%.",
+  "themes": [
+   {
+    "t": "Juros: Fed subiu, BCE deve seguir",
+    "txt": "A Fed subiu os juros em 25 pontos-base por 12 votos a 0 e os mercados já contam com nova subida em janeiro. Na Europa, as apostas apontam para uma subida do BCE a 17 de dezembro, com inflação de 3,7% na zona euro em novembro. Quem tem crédito à habitação a taxa variável deve preparar-se: a Euribor a 12 meses fechou novembro nos 3,331% e já vinha a subir."
+   },
+   {
+    "t": "Petróleo em queda e guerra com o Irão",
+    "txt": "O Brent caiu 6% na sexta-feira para 84,77 dólares, o mínimo em quatro meses, com a esperança de que a guerra entre os EUA e o Irão acabe. A Câmara dos Representantes aprovou por 213 votos a 208 pôr fim à guerra, mas o Senado ainda não agiu e a Casa Branca opõe-se. Um petróleo mais barato alivia bombas de gasolina, bilhetes de avião e custos das empresas, mas tudo depende de a paz se confirmar."
+   },
+   {
+    "t": "Índia trava inflação com juros a 6%",
+    "txt": "O banco central da Índia subiu a taxa diretora em 50 pontos-base para 6,00%, numa votação de 5 a 1. A rupia ronda os 92,85 por dólar, o que encarece o petróleo e outras importações para as famílias indianas. A OCDE prevê um crescimento mundial de 3,2% em 2026, com a China nos 4,6% e a zona euro apenas em 1,0%."
+   },
+   {
+    "t": "Brasil: inflação teimosa e pacote fiscal",
+    "txt": "A inflação no Brasil ficou acima do esperado e acima do teto da meta, o que dificulta cortes de juros. O Congresso avança com o pacote fiscal de Lula, tentado acalmar investidores. As ações e moedas latino-americanas fecharam a segunda semana consecutiva em baixa."
+   },
+   {
+    "t": "Portugal cresce, mas o custo de vida pesa",
+    "txt": "O PIB português subiu 0,3% no terceiro trimestre e 2,4% em termos homólogos, e a previsão para 2026 é de 2,3%. O desemprego estava em 5,7% em outubro, mas a criação de emprego abrandou para 0,7%. A inflação de novembro foi de 3,4%, pelo que os salários e a poupança ainda perdem terreno em muitos orçamentos."
+   },
+   {
+    "t": "Inteligência artificial: lucros enormes, dúvidas também",
+    "txt": "A Broadcom teve receita de 35,44 mil milhões de dólares (+97%) e prevê quase 38,7 mil milhões no trimestre seguinte, graças aos chips de IA. Ao mesmo tempo, a Nvidia entregou um relatório trimestral atrasado, com fragilidades nos controlos internos e investigações em curso. O mercado pergunta se o dinheiro gasto em IA vai render o suficiente, e isso mexe com bolsas e fundos de pensões."
+   }
+  ]
+ },
+ {
   "asOf": "2026-12-11T07:30:00Z",
   "capa_foto": "fuel nozzle filling car tank",
   "capa_titulo": "Gasóleo mais barato, bolsas em queda",
@@ -5823,144 +6013,6 @@
    {
     "t": "Cripto",
     "txt": "A bitcoin ronda os 80 mil dólares, a ether os 2.300 e a XRP os 1,27 dólares, num dia de risco em baixa e de 356 milhões de dólares em liquidações. A Strategy anunciou um ganho contabilístico recorde de cerca de 21 mil milhões, mas quase parou de comprar bitcoin."
-   }
-  ]
- },
- {
-  "asOf": "2026-10-29T07:26:25Z",
-  "id": "2026-10-29",
-  "ideas": [
-   {
-    "market": "NYSE",
-    "name": "GE Vernova",
-    "risks": "A compra de 9 mil milhões aumenta o risco de integração e a ação depende do investimento em redes elétricas e na procura de energia para IA.",
-    "sources": [
-     {
-      "title": "Investrade, 28/10/2026",
-      "url": "https://investrade.com/market-review-october-28-2026/"
-     }
-    ],
-    "tag": "Energia",
-    "thesis": "Lucro por ação de 4,81 dólares no terceiro trimestre (esperado: 4,01), receitas de 12,64 mil milhões e encomendas de 29 mil milhões. Vai comprar a Trench Group por 9 mil milhões e subiu a previsão de receitas de 2026 para 46,5-47,5 mil milhões.",
-    "ticker": "GEV"
-   },
-   {
-    "market": "NYSE",
-    "name": "Eli Lilly",
-    "risks": "É o resultado de um único estudo, a concorrência nos medicamentos para a obesidade é forte e há risco de pressão sobre preços.",
-    "sources": [
-     {
-      "title": "Investrade, 28/10/2026",
-      "url": "https://investrade.com/market-review-october-28-2026/"
-     }
-    ],
-    "tag": "Saúde",
-    "thesis": "O retatrutide superou o Ozempic num estudo em diabetes, segundo o resumo do Investrade. O setor da saúde foi o que mais subiu no dia (+1,04%).",
-    "ticker": "LLY"
-   },
-   {
-    "market": "NYSE",
-    "name": "Phillips 66",
-    "risks": "O negócio de refinação é muito cíclico e depende das margens e do preço do petróleo, que podem inverter-se com o fim do conflito no Irão.",
-    "sources": [
-     {
-      "title": "Investrade, 28/10/2026",
-      "url": "https://investrade.com/market-review-october-28-2026/"
-     }
-    ],
-    "tag": "Energia",
-    "thesis": "Lucro ajustado por ação de 14,08 dólares no terceiro trimestre, contra 11,73 esperados. Com o WTI acima dos 100 dólares, as refinarias estão a beneficiar de margens fortes.",
-    "ticker": "PSX"
-   },
-   {
-    "market": "Nasdaq",
-    "name": "Cheesecake Factory",
-    "risks": "Restauração é sensível ao consumo e aos custos de trabalho e alimentos; a ação já reflete um bom trimestre.",
-    "sources": [
-     {
-      "title": "Investrade, 28/10/2026",
-      "url": "https://investrade.com/market-review-october-28-2026/"
-     }
-    ],
-    "tag": "Consumo",
-    "thesis": "As vendas comparáveis subiram 15,2%, contra 9,8% esperados, e a empresa superou as estimativas e subiu a previsão. A Brinker (Chili's) também bateu as previsões, com vendas comparáveis de +9,1%.",
-    "ticker": "CAKE"
-   },
-   {
-    "market": "Cripto",
-    "name": "Bitcoin",
-    "risks": "É um ativo muito volátil, podes perder grande parte do valor e não paga dividendos; os fluxos dos ETF podem inverter-se depressa.",
-    "sources": [
-     {
-      "title": "CoinDesk, 28/10/2026",
-      "url": "https://coindesk.com/markets/2026/10/28/bitcoin-rebounds-above-usd81-000-as-asian-chip-rally-spills-into-crypto-pepe-jumps-9"
-     },
-     {
-      "title": "Motley Fool, 28/10/2026",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/10/28/crypto-market-today-oct-28-bitcoin-and-altcoins-gain-as-fed-decision-clears-the-way-for-big-tech-earnings/"
-     }
-    ],
-    "tag": "Cripto",
-    "thesis": "A bitcoin subiu acima dos 81 mil dólares a 28/10 e os ETF de bitcoin dos EUA tiveram 176 milhões de dólares de entradas na terça, o segundo dia seguido. Mantém uma queda de 3,4% em sete dias.",
-    "ticker": "BTC"
-   }
-  ],
-  "next": "amanhã de manhã",
-  "sources": [
-   {
-    "title": "AP via KRMG · índices dos EUA (28/10/2026)",
-    "url": "https://krmg.com/2026/10/28/how-major-us-stock-indexes-fared-wednesday-10-28-2026/"
-   },
-   {
-    "title": "Investrade, 28/10/2026",
-    "url": "https://investrade.com/market-review-october-28-2026/"
-   },
-   {
-    "title": "JRL Charts · Fed (28/10/2026)",
-    "url": "https://jrlcharts.com/2026/10/28/fed-holds-rates-at-4-as-wall-street-bets-on-december-hike/"
-   },
-   {
-    "title": "ECO · Euribor (28/10/2026)",
-    "url": "https://eco.sapo.pt/2026/10/28/euribor-mantem-se-a-tres-meses-cai-a-seis-e-sobe-a-12-meses/"
-   },
-   {
-    "title": "CoinDesk · bitcoin (28/10/2026)",
-    "url": "https://coindesk.com/markets/2026/10/28/bitcoin-rebounds-above-usd81-000-as-asian-chip-rally-spills-into-crypto-pepe-jumps-9"
-   },
-   {
-    "title": "Motley Fool · Crypto Market Today (28/10/2026)",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/10/28/crypto-market-today-oct-28-bitcoin-and-altcoins-gain-as-fed-decision-clears-the-way-for-big-tech-earnings/"
-   },
-   {
-    "title": "Observador · lucro do BCP (28/10/2026)",
-    "url": "https://observador.pt/2026/10/28/millennium-bcp-lucra-874-milhoes-nos-primeiros-nove-meses-do-ano-mais-126-apesar-de-contexto-muito-dificil/"
-   },
-   {
-    "title": "StockAnalysis · CNQ histórico",
-    "url": "https://stockanalysis.com/stocks/cnq/history/"
-   }
-  ],
-  "summary": "Wall Street fechou em alta ligeira na quarta-feira: o S&P 500 ganhou 0,3% para 7743,98 pontos e o Nasdaq 0,3%. A Fed manteve os juros em 3,75%-4,00% por 10 votos contra 2, com dois membros a quererem logo uma subida, e os mercados dão cerca de 78% de probabilidade a uma subida em dezembro. O juro a 10 anos dos EUA subiu para 5,03% e o petróleo reagiu em alta. Hoje decide o BCE, com pausa esperada, e a Amazon e a Intel apresentam resultados depois do fecho.",
-  "themes": [
-   {
-    "t": "Fed em pausa, dezembro em aberto",
-    "txt": "A Fed manteve a taxa em 3,75%-4,00%, depois da subida de setembro. Cook e Hammack votaram a favor de uma subida imediata e o CME FedWatch dá cerca de 78% de probabilidade a uma subida em dezembro (JRL Charts)."
-   },
-   {
-    "t": "Casa e Euribor",
-    "txt": "A 28/10, a Euribor a 3 meses ficou em 2,618%, a de 6 meses desceu para 2,960% e a de 12 meses subiu para 3,290%. A de 6 meses pesa cerca de 40% no crédito à habitação com taxa variável. O BCE decide hoje e os mercados esperam que mantenha as taxas (ECO)."
-   },
-   {
-    "t": "Resultados em força",
-    "txt": "A GE Vernova, a Phillips 66 e a Cheesecake Factory bateram as previsões, enquanto a Enphase caiu com uma previsão fraca para o trimestre. Hoje, depois do fecho, a Amazon e a Intel apresentam contas."
-   },
-   {
-    "t": "Petróleo e juros longos",
-    "txt": "O petróleo WTI subiu 2,9% para 102,78 dólares e o Brent ficou nos 111,29. O juro a 10 anos dos EUA subiu para 5,034%, e o setor imobiliário foi o que mais caiu em Wall Street (-1,11%)."
-   },
-   {
-    "t": "Cripto",
-    "txt": "A bitcoin voltou a subir acima dos 81 mil dólares, depois de ter ficado abaixo dos 80 mil na terça-feira. Os ETF de bitcoin dos EUA somaram 176 milhões de dólares de entradas na terça, o segundo dia seguido (CoinDesk)."
    }
   ]
  }

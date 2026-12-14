@@ -1,31 +1,31 @@
 {
- "asOf": "2026-12-11",
+ "asOf": "2026-12-14",
  "events": [
   {
    "d": "2026-12-15",
    "k": "ex",
    "src": {
-    "title": "Canadian Natural, relatório do 3.º trimestre de 2026",
-    "url": "https://www.cnrl.com/wp-content/uploads/2026/11/26-Q3-Interim-Report.pdf"
+    "title": "Canadian Natural Resources, comunicado do dividendo (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001017413/000101741326000052/a11052026dividend.htm"
    },
    "t": "CNQ",
-   "txt": "Data de registo e ex-dividendo nos EUA do dividendo trimestral de 0,625 dólares canadianos por ação."
+   "txt": "Data de registo e ex-dividendo do dividendo trimestral de 0,625 CAD por ação."
   },
   {
    "d": "2026-12-15",
    "k": "pay",
    "src": {
-    "title": "NextEra Energy · dividendo",
+    "title": "NextEra Energy, comunicado de resultados (22/10/2026)",
     "url": "https://www.investor.nexteraenergy.com/news-and-events/news-releases/2026/10-22-2026-195230923"
    },
    "t": "NEE",
-   "txt": "Pagamento do dividendo de 0,6232 $ por ação."
+   "txt": "Pagamento do dividendo trimestral de 0,6232 $ por ação."
   },
   {
    "d": "2026-12-15",
    "k": "pay",
    "src": {
-    "title": "Realty Income (PR Newswire via Finviz), 10/11/2026",
+    "title": "Realty Income, dividendo mensal",
     "url": "https://finviz.com/news/420493/137th-common-stock-monthly-dividend-increase-declared-by-realty-income"
    },
    "t": "O",
@@ -35,17 +35,17 @@
    "d": "2026-12-21",
    "k": "ex",
    "src": {
-    "title": "State Street, calendário de distribuições 2026",
+    "title": "SSGA, calendário de dividendos 2026",
     "url": "https://www.ssga.com/library-content/products/fund-docs/dividend-distributions/emea/2026-dividend-calender.pdf"
    },
    "t": "SPYD",
-   "txt": "Data ex da distribuição do SPDR S&P US Dividend Aristocrats (valor ainda não indicado)."
+   "txt": "Ex-dividendo da distribuição trimestral do ETF; valor ainda não divulgado."
   },
   {
    "d": "2026-12-23",
    "k": "pay",
    "src": {
-    "title": "NVIDIA, comunicado na SEC",
+    "title": "Nvidia, resultados do 3.º trimestre do ano fiscal 2027 (SEC)",
     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm"
    },
    "t": "NVDA",
@@ -55,41 +55,53 @@
    "d": "2026-12-31",
    "k": "ex",
    "src": {
-    "title": "Realty Income (PR Newswire via 6ix), 08/12/2026",
+    "title": "Realty Income, dividendo mensal",
     "url": "https://6ix.com/news/138th-common-stock-monthly-dividend-increase-declared-by-realty-income"
    },
    "t": "O",
-   "txt": "Data de registo e ex-dividendo do dividendo mensal, que sobe para 0,2745 $ por ação."
+   "txt": "Registo e ex-dividendo do dividendo mensal de 0,2745 $ por ação."
   },
   {
    "d": "2026-12-31",
+   "est": true,
    "k": "pay",
    "src": {
-    "title": "State Street, calendário de distribuições 2026",
+    "title": "SSGA, calendário de dividendos 2026",
     "url": "https://www.ssga.com/library-content/products/fund-docs/dividend-distributions/emea/2026-dividend-calender.pdf"
    },
    "t": "SPYD",
-   "txt": "Pagamento da distribuição do SPDR S&P US Dividend Aristocrats."
+   "txt": "Pagamento da distribuição trimestral do ETF (valor por divulgar)."
   },
   {
    "d": "2027-01-05",
    "k": "pay",
    "src": {
-    "title": "Canadian Natural, relatório do 3.º trimestre de 2026",
-    "url": "https://www.cnrl.com/wp-content/uploads/2026/11/26-Q3-Interim-Report.pdf"
+    "title": "Canadian Natural Resources, comunicado do dividendo (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001017413/000101741326000052/a11052026dividend.htm"
    },
    "t": "CNQ",
-   "txt": "Pagamento do dividendo trimestral de 0,625 dólares canadianos por ação."
+   "txt": "Pagamento do dividendo trimestral de 0,625 CAD por ação."
   },
   {
    "d": "2027-01-15",
    "k": "pay",
    "src": {
-    "title": "Realty Income (PR Newswire via 6ix), 08/12/2026",
+    "title": "Realty Income, dividendo mensal",
     "url": "https://6ix.com/news/138th-common-stock-monthly-dividend-increase-declared-by-realty-income"
    },
    "t": "O",
-   "txt": "Pagamento do dividendo mensal de 0,2745 $ por ação (registo a 31/12)."
+   "txt": "Pagamento do dividendo mensal de 0,2745 $ por ação."
+  },
+  {
+   "d": "2027-02-01",
+   "est": true,
+   "k": "earnings",
+   "src": {
+    "title": "Earnings Whispers, Realty Income",
+    "url": "https://www.earningswhispers.com/stocks/O"
+   },
+   "t": "O",
+   "txt": "Resultados do 4.º trimestre de 2026 previstos após o fecho de Wall Street; data ainda não confirmada pela empresa."
   }
  ]
 }
