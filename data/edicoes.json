@@ -1,5 +1,207 @@
 [
  {
+  "asOf": "2026-12-15T08:00:00Z",
+  "capa_foto": "stock exchange trading screens",
+  "capa_titulo": "Bolsas asiáticas afundam com a IA sob pressão",
+  "id": "2026-12-15",
+  "ideas": [
+   {
+    "market": "NYSE (EUA)",
+    "name": "Oracle",
+    "risks": "Tem muita dívida, o fluxo de caixa livre está negativo e depende de grandes clientes de IA; se estes cortarem contratos, o impacto é forte.",
+    "sources": [
+     {
+      "title": "Investing.com via Yahoo Finance, 14/12/2026",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-climbs-q2-earnings-215354095.html"
+     },
+     {
+      "title": "TheStreet, 14/12/2026",
+      "url": "https://www.thestreet.com/latest-news/oracle-orcl-q2-2027-earnings-call-stock-updates"
+     }
+    ],
+    "tag": "Tecnologia",
+    "thesis": "No segundo trimestre do ano fiscal de 2027 a Oracle faturou 22,09 mil milhões de dólares (+38%), com lucro ajustado de 2,04 dólares por ação contra 1,89 esperados, e a nuvem para IA cresceu 146%. As ações subiram cerca de 4% a 5% fora de horas, depois de terem caído quase para metade este ano.",
+    "ticker": "ORCL"
+   },
+   {
+    "market": "Bolsa de Madrid (Espanha)",
+    "name": "Iberdrola",
+    "risks": "Utilities são sensíveis a juros altos e a regulação das tarifas elétricas; o aumento do custo da dívida pode pesar nos resultados.",
+    "sources": [
+     {
+      "title": "Rigzone, 21/10/2026",
+      "url": "https://www.rigzone.com/news/iberdrola_raises_dividend_by_nearly_9_percent-22-oct-2026-184904-article/?rss=true"
+     },
+     {
+      "title": "Ad-hoc-news, 14/12/2026",
+      "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/iberdrola-stock-flexible-remuneration-schedule-starts-december-15/70669423"
+     }
+    ],
+    "tag": "Utilities",
+    "thesis": "A Iberdrola declarou um dividendo intercalar de 0,275 euros por ação para 2026, mais 8,7% do que em 2025, e pagou 4.532 milhões de euros em dividendos em 2025. Os lucros dos primeiros nove meses de 2026 foram de 5,81 mil milhões de euros.",
+    "ticker": "IBE"
+   },
+   {
+    "market": "NYSE (EUA)",
+    "name": "Bristol Myers Squibb",
+    "risks": "A queda pode refletir um problema real nos medicamentos em desenvolvimento, e a empresa tem concorrência forte e patentes a expirar.",
+    "sources": [
+     {
+      "title": "AP, 15/12/2026",
+      "url": "https://www.wsls.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
+     }
+    ],
+    "tag": "Saúde",
+    "thesis": "As ações caíram 8,4% na segunda-feira, depois de resultados decepcionantes do milvexiano num estudo em doentes com AVC. Quedas fortes por um único estudo podem abrir uma discussão sobre se o preço já exagera o problema.",
+    "ticker": "BMY"
+   },
+   {
+    "market": "Bolsa de Seul (Coreia do Sul)",
+    "name": "SK Hynix",
+    "risks": "Setor muito cíclico e dependente de poucos clientes; pode cair ainda mais se o investimento em IA abrandar ou se as tensões comerciais voltarem.",
+    "sources": [
+     {
+      "title": "AP, 15/12/2026",
+      "url": "https://www.wsls.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
+     },
+     {
+      "title": "investingLive, 15/12/2026",
+      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-kospi-sinks-4-below-5-000"
+     }
+    ],
+    "tag": "Semicondutores",
+    "thesis": "A fabricante de memórias para IA caiu com o Kospi, que perdeu 4,3% para 4.911,69 pontos, e está no centro das dúvidas sobre o investimento em IA. Quem acompanha o setor olha para a Samsung e a SK Hynix como termómetro da procura de chips.",
+    "ticker": "000660"
+   },
+   {
+    "market": "Criptomoedas",
+    "name": "Solana",
+    "risks": "É muito volátil, pode perder-se grande parte do valor investido e não paga dividendos.",
+    "sources": [
+     {
+      "title": "KuCoin News, 12/12/2026",
+      "url": "https://www.kucoin.com/news/flash/bitcoin-and-ethereum-etfs-see-outflows-solana-gains-11m-inflows-on-dec-11"
+     }
+    ],
+    "tag": "Cripto",
+    "thesis": "Em 11 de dezembro os fundos de Solana nos EUA tiveram entradas de 11 milhões de dólares, enquanto os de Bitcoin perderam 77,34 milhões e os de Ethereum 42,37 milhões. É um sinal de que alguns investidores institucionais estão a diversificar dentro das criptomoedas.",
+    "ticker": "SOL"
+   }
+  ],
+  "legenda": "As bolsas asiáticas abriram a semana em queda, com a Coreia do Sul a perder mais de 4%, por causa das dúvidas sobre a inteligência artificial e dos juros altos. Em Portugal, o gasóleo deve ficar cerca de 6,5 cêntimos mais barato esta semana. Na quinta-feira o BCE decide se volta a subir os juros, o que pode mexer com as prestações da casa. Segue a Conjuntura Diária para perceberes o que muda no teu dia a dia.\n\n#conjunturadiaria #economia #bolsa #juros #BCE #petroleo #combustiveis #markets #economy #investing",
+  "next": "amanhã de manhã",
+  "slides": [
+   {
+    "foto": "stock market screens at night",
+    "tag": "Bolsas",
+    "texto": "O Kospi sul-coreano perdeu 4,3%, para 4.911 pontos, e o Nikkei 1,1%. O medo é que a IA não renda tão depressa quanto o investimento feito, o que mexe com fundos e poupanças.",
+    "tipo": "noticia",
+    "titulo": "Kospi cai 4% e arrasta a Ásia"
+   },
+   {
+    "foto": "fuel pump gas station",
+    "tag": "Combustíveis",
+    "texto": "O ACP estima o gasóleo a 1,915 € por litro e a gasolina a 1,835 € de 14 a 20 de dezembro, depois da queda do petróleo. Encher o depósito fica um pouco mais barato.",
+    "tipo": "noticia",
+    "titulo": "Gasóleo desce 6,5 cêntimos esta semana"
+   },
+   {
+    "foto": "new york stock exchange facade",
+    "tag": "Wall Street",
+    "texto": "A taxa das obrigações a 10 anos nos EUA ronda os 4,85% e a Fed admite mais subidas em 2027. Juros altos encarecem crédito e pesam nas ações de tecnologia.",
+    "tipo": "noticia",
+    "titulo": "S&P 500 cai 1,15% e juros mantêm-se altos"
+   },
+   {
+    "foto": "data center server racks",
+    "tag": "Tecnologia",
+    "texto": "A faturação chegou aos 22,1 mil milhões de dólares e a nuvem para IA cresceu 146%. As ações subiram cerca de 4% fora de horas, mas a dívida da empresa continua a preocupar.",
+    "tipo": "noticia",
+    "titulo": "Oracle vende 38% mais com a nuvem de IA"
+   },
+   {
+    "foto": "oil tanker at sea",
+    "tag": "Médio Oriente",
+    "texto": "Benjamin Netanyahu foi afastado e os EUA votaram pôr fim ao envolvimento na guerra com o Irão. O Brent ronda os 85 dólares e, se ficar assim, os combustíveis tendem a aliviar.",
+    "tipo": "noticia",
+    "titulo": "Novo governo em Israel e petróleo a 85 $"
+   }
+  ],
+  "sources": [
+   {
+    "title": "AP: bolsas asiáticas (Ásia), 15/12/2026",
+    "url": "https://www.wsls.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/"
+   },
+   {
+    "title": "investingLive: Kospi (Ásia)",
+    "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-kospi-sinks-4-below-5-000"
+   },
+   {
+    "title": "Economia e Finanças: combustíveis (Portugal)",
+    "url": "https://economiafinancas.com/2026/combustiveis-regressam-as-descidas-de-preco-entre-14-e-20-de-dezembro-de-2026/"
+   },
+   {
+    "title": "TheStreet: Oracle (EUA)",
+    "url": "https://www.thestreet.com/latest-news/oracle-orcl-q2-2027-earnings-call-stock-updates"
+   },
+   {
+    "title": "Babypips: resumo diário dos mercados",
+    "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-14"
+   },
+   {
+    "title": "Morningstar: BCE (Europa)",
+    "url": "https://global.morningstar.com/en-eu/economy/will-ecb-raise-interest-rates-again-2027"
+   },
+   {
+    "title": "Spazio Crypto: BCE e Bitcoin (Europa)",
+    "url": "https://en.spaziocrypto.com/macroeconomics/ecb-december-17-meeting-rates-euro-bitcoin/"
+   },
+   {
+    "title": "Daily Maverick: Israel (Médio Oriente)",
+    "url": "https://www.dailymaverick.co.za/article/2026-12-11-israels-benjamin-netanyahu-ousted-by-ex-army-chief-gadi-eisenkot/"
+   },
+   {
+    "title": "Rio Times: Brasil (América Latina)",
+    "url": "https://riotimesonline.com/brazil-central-bank-minutes-rate-week-december-2026"
+   },
+   {
+    "title": "Finviz: Realty Income (EUA)",
+    "url": "https://finviz.com/news/431405/138th-common-stock-monthly-dividend-increase-declared-by-realty-income"
+   }
+  ],
+  "summary": "A semana começou com um abanão nas bolsas: Wall Street fechou em baixa e, esta manhã, a Coreia do Sul chegou a perder mais de 4% por causa das empresas de chips. O medo é duplo: que o dinheiro gasto em inteligência artificial demore a render e que os juros continuem a subir, com a Reserva Federal norte-americana a admitir mais aumentos em 2027. Para quem vive em Portugal, a boa notícia vem das bombas de gasolina: o gasóleo deve ficar cerca de 6,5 cêntimos mais barato esta semana, a seguir à queda do petróleo. A má notícia é que o Banco Central Europeu decide na quinta-feira e uma subida de juros tende a encarecer as prestações da casa a taxa variável.",
+  "themes": [
+   {
+    "t": "Ásia treme com o negócio dos chips",
+    "txt": "O Kospi sul-coreano caiu 4,3%, para 4.911 pontos, com a Samsung a perder 4,5%, e o Nikkei japonês recuou 1,1%. Taiwan e Hong Kong também fecharam no vermelho. Estas empresas fabricam a memória e os chips que alimentam a inteligência artificial, por isso qualquer dúvida sobre esse negócio rapidamente se sente nas poupanças e nos fundos de pensões ligados à bolsa."
+   },
+   {
+    "t": "Gasóleo mais barato nas bombas portuguesas",
+    "txt": "Segundo a estimativa do ACP, o gasóleo deve custar em média 1,915 euros por litro de 14 a 20 de dezembro, menos 6,5 cêntimos, e a gasolina 1,835 euros, menos 1,1 cêntimos. A descida segue o petróleo, que caiu cerca de 6% na semana passada. O Governo também ajustou o desconto no imposto dos combustíveis, o que explica parte da diferença entre os dois produtos."
+   },
+   {
+    "t": "Oracle mostra que a IA ainda vende, mas o dinheiro pesa",
+    "txt": "A Oracle apresentou, depois do fecho de Wall Street, uma faturação de 22,1 mil milhões de dólares (+38%), com a nuvem para IA a crescer 146%, e as ações subiram cerca de 4% fora de horas. Mesmo assim, a empresa valia perto de metade do que valia no início do ano, por causa da dívida e do dinheiro que está a gastar em centros de dados. É o retrato do momento: muita procura, mas investidores a exigir provas de lucro."
+   },
+   {
+    "t": "Juros altos, dólar forte e ouro a recuar",
+    "txt": "O S&P 500 perdeu 1,15% na segunda-feira e a taxa das obrigações norte-americanas a 10 anos ronda os 4,85%, depois de a Fed ter subido os juros e deixado em aberto mais subidas em 2027. O dólar está no valor mais alto em 21 meses e o ouro caiu cerca de 1,8%, para perto de 3.670 dólares. O dólar caro torna mais cara a gasolina e as matérias-primas pagas em dólares para muitos países."
+   },
+   {
+    "t": "Quinta-feira decide o preço do crédito na Europa",
+    "txt": "O BCE reúne-se esta semana e os economistas ouvidos pela Reuters esperam uma subida da taxa de depósito para 2,75%, com a inflação da zona euro nos 3,7% em novembro e a energia ainda 18,1% mais cara do que há um ano. Christine Lagarde sai em fevereiro e o nome indicado para lhe suceder é o do espanhol Pablo Hernández de Cos. Para as famílias, o que conta é a Euribor, que já está em máximos de vários meses."
+   },
+   {
+    "t": "Israel muda de governo e o petróleo agradece",
+    "txt": "Benjamin Netanyahu foi afastado no dia 10 por Gadi Eisenkot, que lidera um governo minoritário, e a Câmara dos Representantes dos EUA votou por 213 a 208 pôr fim ao envolvimento na guerra com o Irão. A esperança de menos conflito empurrou o Brent para cerca de 85 dólares. Mas o Senado ainda não votou e a situação continua frágil, por isso o preço pode voltar a subir."
+   },
+   {
+    "t": "Brasil: semana de trabalho mais curta e juros altos",
+    "txt": "No Brasil, a semana de trabalho passa de 44 para 42 horas a partir de 16 de dezembro, uma mudança que afeta milhões de trabalhadores e os custos das empresas. O banco central manteve a taxa Selic em 13,75%, o que mantém o crédito caro. As bolsas latino-americanas caíram depois da subida de juros da Fed."
+   }
+  ]
+ },
+ {
   "asOf": "2026-12-14T07:45:00Z",
   "capa_foto": "european central bank building",
   "capa_titulo": "Semana decisiva para juros e prestações",
@@ -5855,164 +6057,6 @@
    {
     "t": "Cripto: Binance recupera depois de um roubo de 6,3 mil milhões",
     "txt": "A Binance, a maior plataforma de criptomoedas, foi alvo de um roubo de cerca de 6,3 mil milhões de dólares numa carteira de uso diário e diz que cobrirá todas as perdas com fundos próprios, tendo reservado mais de 6,3 mil milhões. Os levantamentos já foram reabertos e é esperado hoje um relatório de reservas. A empresa de segurança TRM Labs e a Chainalysis atribuem o ataque a um grupo ligado à Coreia do Norte. A bitcoin ronda os 78 mil dólares."
-   }
-  ]
- },
- {
-  "asOf": "2026-10-30T07:45:00Z",
-  "id": "2026-10-30",
-  "ideas": [
-   {
-    "market": "NYSE",
-    "name": "Eli Lilly",
-    "risks": "A previsão de lucro por ação desceu para 35 a 36 dólares por causa de custos de investigação adquirida e a ação está muito valorizada.",
-    "sources": [
-     {
-      "title": "Lilly via Yahoo Finance, 29/10/2026",
-      "url": "https://finance.yahoo.com/healthcare/articles/lilly-reports-third-quarter-2026-104500507.html"
-     },
-     {
-      "title": "Yahoo Finance, 29/10/2026",
-      "url": "https://finance.yahoo.com/healthcare/articles/merck-rises-5-earnings-beat-150657003.html"
-     }
-    ],
-    "tag": "Saúde",
-    "thesis": "A receita do 3.º trimestre subiu 39% para 24,4 mil milhões de dólares, com o Mounjaro a vender 10,7 mil milhões (+65%). A empresa subiu a previsão de receita de 2026 para 91 a 92 mil milhões e a ação subiu cerca de 7% a 29/10.",
-    "ticker": "LLY"
-   },
-   {
-    "market": "NYSE",
-    "name": "Merck",
-    "risks": "A margem operacional desceu de 37,7% para 30,7%, o lucro por ação caiu face ao ano anterior e há mais de 2 mil milhões de dólares de pressão de genéricos em 2027.",
-    "sources": [
-     {
-      "title": "24/7 Wall St via Yahoo Finance, 29/10/2026",
-      "url": "https://finance.yahoo.com/healthcare/articles/merck-rises-5-earnings-beat-150657003.html"
-     }
-    ],
-    "tag": "Saúde",
-    "thesis": "Lucro ajustado por ação de 2,49 dólares contra 2,09 esperados e receita de 18,09 mil milhões. Subiu a previsão do lucro de 2026 para 2,77 a 2,82 dólares e a ação ganhou cerca de 5%, para perto de 147 dólares.",
-    "ticker": "MRK"
-   },
-   {
-    "market": "Nasdaq",
-    "name": "Microsoft",
-    "risks": "O investimento em IA continua a pesar no fluxo de caixa do setor e há notícias de um programa de saídas voluntárias que pode abranger cerca de 60.000 pessoas.",
-    "sources": [
-     {
-      "title": "Investing.com, 29/10/2026",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-drop-as-alphabet-slides-on-soft-earnings-microsoft-firms-4981271"
-     }
-    ],
-    "tag": "IA",
-    "thesis": "Os resultados ficaram acima das estimativas e a empresa aponta para um crescimento do Azure de 49% a 50% em moeda constante. Perdeu só 0,2% no dia em que a Alphabet caiu cerca de 13%.",
-    "ticker": "MSFT"
-   },
-   {
-    "market": "Nasdaq",
-    "name": "Alphabet",
-    "risks": "A queda pode continuar se o investimento em IA não render e o mercado deixar de perdoar fluxos de caixa negativos.",
-    "sources": [
-     {
-      "title": "HDFC Sky, 30/10/2026",
-      "url": "https://hdfcsky.com/news/nasdaq-falls-1-4percent-as-ai-spending-concerns-and-mixed-earnings-drive-broader-us-decline"
-     },
-     {
-      "title": "Investing.com, 29/10/2026",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-drop-as-alphabet-slides-on-soft-earnings-microsoft-firms-4981271"
-     }
-    ],
-    "tag": "IA",
-    "thesis": "Caiu cerca de 13% a 29/10, a pior sessão desde que entrou em bolsa em 2004, depois de a receita publicitária crescer ao ritmo mais lento em cinco trimestres. O fluxo de caixa livre foi negativo em 9,07 mil milhões de dólares e o investimento previsto para o ano é de 195 a 205 mil milhões. Pode interessar a quem quer estudar uma queda forte numa empresa grande.",
-    "ticker": "GOOGL"
-   },
-   {
-    "market": "Cripto",
-    "name": "Bitcoin",
-    "risks": "É um ativo muito volátil, podes perder grande parte do valor e não paga dividendos; os preços em fontes diferentes não coincidem.",
-    "sources": [
-     {
-      "title": "Motley Fool, 29/10/2026",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/10/29/crypto-market-today-oct-29-bitcoin-slides-below-usd80k-as-big-tech-earnings-uncertainty-and-market-volatility-intensify/"
-     },
-     {
-      "title": "KuCoin · Strategy, 29/10/2026",
-      "url": "https://www.kucoin.com/news/flash/microstrategy-posts-record-21b-operating-income-on-bitcoin-gain-btc-per-share-falls-3-7"
-     },
-     {
-      "title": "KuCoin · relatório diário, 29/10/2026",
-      "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-october-29-2026"
-     }
-    ],
-    "tag": "Cripto",
-    "thesis": "Ronda os 80 mil dólares (80.298 a 29/10), com 356 milhões de dólares em liquidações de futuros num dia de risco em baixa. A Strategy tem 848.517 bitcoins, mas as compras semanais caíram 84% em duas semanas.",
-    "ticker": "BTC"
-   }
-  ],
-  "next": "segunda-feira de manhã",
-  "sources": [
-   {
-    "title": "Investing.com · Nasdaq cai (29/10/2026)",
-    "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-drop-as-alphabet-slides-on-soft-earnings-microsoft-firms-4981271"
-   },
-   {
-    "title": "HDFC Sky · Nasdaq cai (30/10/2026)",
-    "url": "https://hdfcsky.com/news/nasdaq-falls-1-4percent-as-ai-spending-concerns-and-mixed-earnings-drive-broader-us-decline"
-   },
-   {
-    "title": "IC Markets · futuros (30/10/2026)",
-    "url": "https://www.icmarkets.com.au/blog/friday-30th-oct-2026-u-s-stock-futures-slide-as-amazon-and-intel-plunge-on-earnings-concerns/"
-   },
-   {
-    "title": "HDFC Sky · mercados globais (30/10/2026)",
-    "url": "https://hdfcsky.com/news/global-markets-today-october-30-2026-asian-stocks-tumble-on-ai-spending-fears-oil-surges-india-stares-at-lower-open"
-   },
-   {
-    "title": "ECO · Euribor e prestação (30/10/2026)",
-    "url": "https://eco.sapo.pt/2026/10/30/euribor-cede-mas-prestacao-da-casa-volta-a-subir-em-novembro"
-   },
-   {
-    "title": "Motley Fool · cripto (29/10/2026)",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/10/29/crypto-market-today-oct-29-bitcoin-slides-below-usd80k-as-big-tech-earnings-uncertainty-and-market-volatility-intensify/"
-   },
-   {
-    "title": "KuCoin · relatório cripto (29/10/2026)",
-    "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-october-29-2026"
-   },
-   {
-    "title": "KuCoin · Strategy (29/10/2026)",
-    "url": "https://www.kucoin.com/news/flash/microstrategy-posts-record-21b-operating-income-on-bitcoin-gain-btc-per-share-falls-3-7"
-   },
-   {
-    "title": "Yahoo Finance · Merck (29/10/2026)",
-    "url": "https://finance.yahoo.com/healthcare/articles/merck-rises-5-earnings-beat-150657003.html"
-   },
-   {
-    "title": "Yahoo Finance · Lilly (29/10/2026)",
-    "url": "https://finance.yahoo.com/healthcare/articles/lilly-reports-third-quarter-2026-104500507.html"
-   }
-  ],
-  "summary": "Wall Street fechou em baixa na quinta-feira: o Nasdaq caiu 1,4% e o S&P 500 0,3%, com a Alphabet a afundar cerca de 13% por causa dos gastos em IA. Depois do fecho, a Amazon caiu cerca de 6% e a Intel mais de 20%, os futuros do Nasdaq 100 recuam cerca de 2% e a Ásia caiu forte, com o Kospi a perder 5%. A Fed manteve os juros e o BCE fez uma pausa, enquanto o petróleo sobe com os ataques à Arábia Saudita. Hoje há ainda os resultados da Coinbase.",
-  "themes": [
-   {
-    "t": "Tecnológicas em queda",
-    "txt": "A Alphabet caiu cerca de 13% depois de a receita publicitária crescer ao ritmo mais lento em cinco trimestres e de o investimento do trimestre chegar a 51,4 mil milhões de dólares. A Microsoft quase não se mexeu (-0,2%) e as ações de Amazon e Intel afundam fora de horas."
-   },
-   {
-    "t": "Fed e BCE",
-    "txt": "A Fed manteve os juros, com dois membros a pedir uma subida de 0,25 pontos. O PIB dos EUA cresceu 3,4% no 3.º trimestre e a inflação PCE de setembro foi de 3,6%. O BCE pausou a 29/10 e o mercado ainda conta com mais uma subida até ao fim do ano."
-   },
-   {
-    "t": "Casa e Euribor",
-    "txt": "Mesmo com uma ligeira descida das Euribor em outubro, a prestação da casa volta a subir em novembro. Num crédito de 150 mil euros a 30 anos, quem revê a 12 meses paga cerca de 89 euros a mais."
-   },
-   {
-    "t": "Petróleo",
-    "txt": "O Brent ronda os 112 a 116 dólares e vai a caminho de uma subida de cerca de 14% em outubro. Os ataques dos Houthis a refinarias sauditas e as dúvidas sobre as negociações entre os EUA e o Irão pesam no mercado."
-   },
-   {
-    "t": "Cripto",
-    "txt": "A bitcoin ronda os 80 mil dólares, a ether os 2.300 e a XRP os 1,27 dólares, num dia de risco em baixa e de 356 milhões de dólares em liquidações. A Strategy anunciou um ganho contabilístico recorde de cerca de 21 mil milhões, mas quase parou de comprar bitcoin."
    }
   ]
  }
