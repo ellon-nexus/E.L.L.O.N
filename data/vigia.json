@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-25T02:37:17Z",
+ "asOf": "2026-12-26T02:22:46Z",
  "falhas": [
   "EA (EA): sem histórico",
   "PSKY (PSKY): sem histórico",
@@ -287,14 +287,14 @@
    "cur": "EUR",
    "div": 2,
    "h52": 1.222,
-   "ma200": 1.0328,
+   "ma200": 1.0342,
    "motivos": [
     "P/L de 11",
     "lucros a crescer 20%"
    ],
    "n": "B.C.P.-BCO COMERCIAL PORTUGUES",
    "nrec": 19,
-   "p": 1.0735,
+   "p": 1.0815,
    "pe": 11.061676,
    "rec": null,
    "y": "BCP.LS"
@@ -322,7 +322,7 @@
    "cur": "JPY",
    "div": 25,
    "h52": 4690.0,
-   "ma200": 3799.8425,
+   "ma200": 3799.8125,
    "motivos": [
     "dividendos há 25 anos seguidos",
     "analistas a favor (17 opiniões)",
@@ -330,8 +330,8 @@
    ],
    "n": "CAPCOM CO LTD",
    "nrec": 17,
-   "p": 4667.0,
-   "pe": 34.35154,
+   "p": 4661.0,
+   "pe": 34.307377,
    "rec": 1.64706,
    "y": "9697.T"
   },
@@ -361,15 +361,15 @@
    "cur": "GBP",
    "div": 0,
    "h52": 5.35,
-   "ma200": 4.0449,
+   "ma200": 4.0392,
    "motivos": [
-    "27% abaixo da média de 200 dias",
-    "45% abaixo do máximo de 52 semanas",
+    "25% abaixo da média de 200 dias",
+    "43% abaixo do máximo de 52 semanas",
     "P/L de 4"
    ],
    "n": "CLOSE BROTHERS GROUP PLC ORD 25",
    "nrec": 6,
-   "p": 2.946,
+   "p": 3.026,
    "pe": 3.9923477,
    "rec": null,
    "y": "CBG.L"
@@ -408,7 +408,7 @@
    "nrec": 53,
    "p": 156.67,
    "pe": 9.731236,
-   "rec": 1.69091,
+   "rec": 1.7037,
    "y": "CRM"
   },
   "DELL": {
@@ -453,7 +453,7 @@
    "cur": "EUR",
    "div": 26,
    "h52": 5.206,
-   "ma200": 4.6569,
+   "ma200": 4.6605,
    "motivos": [
     "dividendos há 26 anos seguidos",
     "analistas a favor (23 opiniões)",
@@ -462,7 +462,7 @@
    ],
    "n": "EDP, SA",
    "nrec": 23,
-   "p": 5.018,
+   "p": 5.08,
    "pe": 15.597654,
    "rec": 1.82609,
    "y": "EDP.LS"
@@ -472,11 +472,11 @@
    "cur": "EUR",
    "div": 2,
    "h52": 14.67,
-   "ma200": 13.5067,
+   "ma200": 13.5101,
    "motivos": [],
    "n": "EDP RENEWABLES, SA",
    "nrec": 24,
-   "p": 14.02,
+   "p": 14.05,
    "pe": 27.533361,
    "rec": 2.04167,
    "y": "EDPR.LS"
@@ -514,7 +514,7 @@
    "nrec": 5,
    "p": 49.29,
    "pe": 22.32888,
-   "rec": 2.20833,
+   "rec": 2.25,
    "y": "ENB"
   },
   "ENI": {
@@ -558,13 +558,13 @@
    "cur": "GBP",
    "div": 2,
    "h52": 7.0,
-   "ma200": 5.707,
+   "ma200": 5.7228,
    "motivos": [
     "P/L de 13"
    ],
    "n": "EASYJET PLC ORD 27 2/7P",
    "nrec": 14,
-   "p": 6.97,
+   "p": 6.958,
    "pe": 12.551637,
    "rec": 2.92857,
    "y": "EZJ.L"
@@ -628,7 +628,7 @@
    "cur": "EUR",
    "div": 19,
    "h52": 23.18,
-   "ma200": 20.0258,
+   "ma200": 20.0175,
    "motivos": [
     "dividendos há 19 anos seguidos",
     "5% abaixo da média de 200 dias",
@@ -637,7 +637,7 @@
    ],
    "n": "GALP ENERGIA-NOM",
    "nrec": 19,
-   "p": 19.1,
+   "p": 19.035,
    "pe": 7.9105177,
    "rec": 2.0,
    "y": "GALP.LS"
@@ -672,14 +672,13 @@
     "dividendos há 19 anos seguidos",
     "30% abaixo da média de 200 dias",
     "58% abaixo do máximo de 52 semanas",
-    "analistas a favor (18 opiniões)",
     "lucros a crescer 56%"
    ],
    "n": "Corning Incorporated",
    "nrec": 18,
    "p": 107.11,
    "pe": 23.537193,
-   "rec": 1.47368,
+   "rec": null,
    "y": "GLW"
   },
   "GOOGL": {
@@ -697,7 +696,7 @@
    "n": "Alphabet Inc.",
    "nrec": 56,
    "p": 292.91,
-   "pe": 19.02212,
+   "pe": 18.938486,
    "rec": 1.40984,
    "y": "GOOGL"
   },
@@ -780,13 +779,13 @@
    "cur": "EUR",
    "div": 26,
    "h52": 23.94,
-   "ma200": 20.929,
+   "ma200": 20.9499,
    "motivos": [
     "dividendos há 26 anos seguidos"
    ],
    "n": "ACCIONES IBERDROLA",
    "nrec": 24,
-   "p": 23.88,
+   "p": 23.9,
    "pe": 21.309414,
    "rec": 2.54167,
    "y": "IBE.MC"
@@ -813,14 +812,14 @@
    "cur": "EUR",
    "div": 4,
    "h52": 12.38,
-   "ma200": 10.3327,
+   "ma200": 10.3241,
    "motivos": [
     "11% abaixo da média de 200 dias",
     "26% abaixo do máximo de 52 semanas"
    ],
    "n": "Ibersol-SGPS",
    "nrec": 3,
-   "p": 9.2,
+   "p": 9.14,
    "pe": 23.616352,
    "rec": 1.0,
    "y": "IBS.LS"
@@ -864,14 +863,14 @@
    "cur": "EUR",
    "div": 14,
    "h52": 22.46,
-   "ma200": 18.4764,
+   "ma200": 18.4608,
    "motivos": [
     "dividendos há 14 anos seguidos",
     "P/L de 15"
    ],
    "n": "J.MARTINS,SGPS",
    "nrec": 21,
-   "p": 19.25,
+   "p": 19.34,
    "pe": 14.952837,
    "rec": null,
    "y": "JMT.LS"
@@ -1108,7 +1107,7 @@
    "n": "Meta Platforms, Inc.",
    "nrec": 59,
    "p": 736.89,
-   "pe": 20.72362,
+   "pe": 20.723978,
    "rec": 1.39683,
    "y": "META"
   },
@@ -1252,14 +1251,14 @@
    "cur": "JPY",
    "div": 25,
    "h52": 10855.0,
-   "ma200": 8173.395,
+   "ma200": 8173.49,
    "motivos": [
     "dividendos há 25 anos seguidos"
    ],
    "n": "NINTENDO CO LTD",
    "nrec": 26,
-   "p": 9433.0,
-   "pe": 27.717216,
+   "p": 9452.0,
+   "pe": 27.773045,
    "rec": 2.03704,
    "y": "7974.T"
   },
@@ -1304,8 +1303,8 @@
    "cresc": 0.333,
    "cur": "EUR",
    "div": 22,
-   "h52": 6.58,
-   "ma200": 5.3096,
+   "h52": 6.625,
+   "ma200": 5.3158,
    "motivos": [
     "dividendos há 22 anos seguidos",
     "P/L de 14",
@@ -1313,7 +1312,7 @@
    ],
    "n": "NOS, SGPS, SA",
    "nrec": 13,
-   "p": 6.58,
+   "p": 6.625,
    "pe": 14.199979,
    "rec": 2.58333,
    "y": "NOS.LS"
@@ -1358,14 +1357,14 @@
    "cur": "EUR",
    "div": 26,
    "h52": 464.85,
-   "ma200": 391.3478,
+   "ma200": 391.8675,
    "motivos": [
     "dividendos há 26 anos seguidos",
     "lucros a crescer 5%"
    ],
    "n": "L'OREAL",
    "nrec": 24,
-   "p": 453.75,
+   "p": 456.0,
    "pe": 29.741697,
    "rec": 2.04167,
    "y": "OR.PA"
@@ -1539,7 +1538,7 @@
    "cur": "EUR",
    "div": 21,
    "h52": 8.47,
-   "ma200": 6.3692,
+   "ma200": 6.369,
    "motivos": [
     "dividendos há 21 anos seguidos",
     "P/L de 7",
@@ -1547,7 +1546,7 @@
    ],
    "n": "PROXIMUS",
    "nrec": 13,
-   "p": 7.065,
+   "p": 7.09,
    "pe": 7.414922,
    "rec": 2.83333,
    "y": "PROX.BR"
@@ -1687,13 +1686,13 @@
    "cur": "GBP",
    "div": 1,
    "h52": 15.704,
-   "ma200": 13.5114,
+   "ma200": 13.5222,
    "motivos": [
     "analistas a favor (20 opiniões)"
    ],
    "n": "ROLLS-ROYCE HOLDINGS PLC ORD SH",
    "nrec": 20,
-   "p": 14.944,
+   "p": 15.0,
    "pe": 29.483452,
    "rec": 1.45,
    "y": "RR.L"
@@ -1956,7 +1955,7 @@
    "cur": "USD",
    "div": 16,
    "h52": 82.4,
-   "ma200": 55.9631,
+   "ma200": 55.9627,
    "motivos": [
     "dividendos há 16 anos seguidos",
     "18% abaixo da média de 200 dias",
@@ -1965,8 +1964,8 @@
    ],
    "n": "Tencent Holding Ltd.",
    "nrec": 4,
-   "p": 45.91,
-   "pe": 10.251649,
+   "p": 45.83,
+   "pe": 10.233786,
    "rec": null,
    "y": "TCEHY"
   },
@@ -1987,7 +1986,7 @@
    "nrec": 41,
    "p": 358.8,
    "pe": 10.760467,
-   "rec": 1.32558,
+   "rec": 1.33333,
    "y": "0700.HK"
   },
   "TOYOTA": {
@@ -1995,7 +1994,7 @@
    "cur": "JPY",
    "div": 27,
    "h52": 3944.0,
-   "ma200": 3112.49,
+   "ma200": 3112.465,
    "motivos": [
     "dividendos há 27 anos seguidos",
     "analistas a favor (20 opiniões)",
@@ -2003,8 +2002,8 @@
    ],
    "n": "TOYOTA MOTOR CORP",
    "nrec": 20,
-   "p": 3545.0,
-   "pe": 10.933933,
+   "p": 3540.0,
+   "pe": 10.918512,
    "rec": 1.65,
    "y": "7203.T"
   },
@@ -2232,14 +2231,14 @@
    "cur": "GBP",
    "div": 33,
    "h52": 1.3175,
-   "ma200": 1.155,
+   "ma200": 1.156,
    "motivos": [
     "dividendos há 33 anos seguidos",
     "P/L de 12"
    ],
    "n": "VODAFONE GROUP PLC ORD USD0.20 ",
    "nrec": 16,
-   "p": 1.267,
+   "p": 1.2705,
    "pe": 12.226807,
    "rec": 2.73333,
    "y": "VOD.L"
@@ -2323,7 +2322,7 @@
    "cur": "GBP",
    "div": 0,
    "h52": 10.905,
-   "ma200": 9.1123,
+   "ma200": 9.1168,
    "motivos": [
     "analistas a favor (15 opiniões)",
     "P/L de 20",
@@ -2331,7 +2330,7 @@
    ],
    "n": "WISE GROUP PLC CLS A ORD USD0.0",
    "nrec": 15,
-   "p": 9.7,
+   "p": 9.772,
    "pe": 19.552605,
    "rec": 1.84211,
    "y": "WISE.L"
