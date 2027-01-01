@@ -64,7 +64,7 @@
    "cur": "EUR"
   }
  },
- "fx": 1.0552,
+ "fx": 1.0544,
  "cand": {
   "VWCE": {
    "p": 173.14,
@@ -1315,6 +1315,6 @@
   }
  },
  "asOf": "2026-12-31T21:00:00Z",
- "source": "Durante a sessão via Yahoo Finance",
+ "source": "Fecho via Yahoo Finance",
  "erros": []
 }
